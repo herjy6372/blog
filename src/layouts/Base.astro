@@ -77,8 +77,8 @@ const navItems = [
     <header class="site-header">
       <div class="container">
         <a class="brand" href={href(lang)}>
-          <img src={asset('favicon.png')} alt="" width="30" height="30" />
-          <span>{ui.siteName}</span>
+          <img src={asset('logo.png')} alt="" width="220" height="124" />
+          <span class="brand-text">{ui.siteName}</span>
         </a>
         <nav class="nav" aria-label={lang === 'ko' ? '주 메뉴' : 'Main'}>
           {navItems.map(([key, p]) => (
