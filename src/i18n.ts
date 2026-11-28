@@ -9,7 +9,7 @@ const ko = {
   langName: '한국어',
   otherLangLabel: 'EN',
   otherLangName: 'English',
-  siteName: '허진영 개발 블로그',
+  siteName: 'TeraBlack의 개발 블로그',
   siteDescription: 'Flutter 앱과 웹사이트를 혼자 기획하고 만들며 배운 것을 기록합니다.',
   author: '허진영',
   nav: { home: '홈', projects: '프로젝트', posts: '글', about: '소개', changelog: '업데이트 기록' },
@@ -87,7 +87,7 @@ const ko = {
     portfolio: '포트폴리오 사이트',
   },
   changelog: { title: '업데이트 기록', sub: '앱별 주요 버전의 변경 내역입니다. 최신 버전이 위에 있습니다.' },
-  footer: { note: '정적 사이트 · GitHub Pages', rss: 'RSS' },
+  footer: { owner: 'TeraBlack', note: '정적 사이트 · GitHub Pages', rss: 'RSS' },
   notFound: { title: '페이지를 찾을 수 없습니다', body: '주소가 바뀌었거나 없는 페이지입니다.', home: '홈으로' },
 };
 
@@ -96,7 +96,7 @@ const en: typeof ko = {
   langName: 'English',
   otherLangLabel: '한국어',
   otherLangName: '한국어',
-  siteName: 'Heo Jinyoung · Dev Blog',
+  siteName: 'TeraBlack Dev Blog',
   siteDescription: 'Notes from planning and building Flutter apps and websites on my own.',
   author: 'Heo Jinyoung',
   nav: { home: 'Home', projects: 'Projects', posts: 'Posts', about: 'About', changelog: 'Changelog' },
@@ -174,7 +174,7 @@ const en: typeof ko = {
     portfolio: 'Portfolio site',
   },
   changelog: { title: 'Changelog', sub: 'Notable versions of each app, newest first.' },
-  footer: { note: 'Static site · GitHub Pages', rss: 'RSS' },
+  footer: { owner: 'TeraBlack', note: 'Static site · GitHub Pages', rss: 'RSS' },
   notFound: { title: 'Page not found', body: 'The address may have changed, or the page does not exist.', home: 'Go home' },
 };
 
