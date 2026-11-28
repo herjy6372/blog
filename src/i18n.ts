@@ -87,7 +87,7 @@ const ko = {
     portfolio: '포트폴리오 사이트',
   },
   changelog: { title: '업데이트 기록', sub: '앱별 주요 버전의 변경 내역입니다. 최신 버전이 위에 있습니다.' },
-  footer: { note: '정적 사이트 · GitHub Pages', rss: 'RSS' },
+  footer: { owner: 'TeraBlack', note: '정적 사이트 · GitHub Pages', rss: 'RSS' },
   notFound: { title: '페이지를 찾을 수 없습니다', body: '주소가 바뀌었거나 없는 페이지입니다.', home: '홈으로' },
 };
 
@@ -174,7 +174,7 @@ const en: typeof ko = {
     portfolio: 'Portfolio site',
   },
   changelog: { title: 'Changelog', sub: 'Notable versions of each app, newest first.' },
-  footer: { note: 'Static site · GitHub Pages', rss: 'RSS' },
+  footer: { owner: 'TeraBlack', note: 'Static site · GitHub Pages', rss: 'RSS' },
   notFound: { title: 'Page not found', body: 'The address may have changed, or the page does not exist.', home: 'Go home' },
 };
 
