@@ -3,6 +3,31 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'bible-praise', version: '1.6.3', date: '2026-11-29',
+    ko: ['Firebase 라이브러리 메이저 업데이트 (firebase_core 5.2 · firebase_auth 7.1 · cloud_firestore 7.2)', '찬송가 악보 흑백 재인코딩으로 출시 파일 328.5MB → 304MB, 악보 보기 메모리 약 56% 절감', '서버 저장 규칙·외부 링크 보안 강화, 악보 넘기기 오류 수정', '성경 형광펜 수정 (불러오기 전에 칠하면 기존 형광펜이 지워질 수 있던 위험 제거, 검색 결과에도 형광펜 표시)', '로그인을 취소했을 때 오류 문구가 보이지 않게'],
+    en: ['Major Firebase library update (firebase_core 5.2 · firebase_auth 7.1 · cloud_firestore 7.2)', 'Hymn scores re-encoded in greyscale: release file 328.5 MB → 304 MB, about 56% less memory when viewing scores', 'Tighter server rules and external-link security; fixed a page-turn error', 'Bible highlight fixes (no risk of wiping highlights by painting before they load; highlights shown in search results)', 'No error message when sign-in is cancelled'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.2', date: '2026-11-28',
+    ko: ['서버 백업이 1MB 한도를 넘으면 미리 알리고 ‘파일로 백업’으로 안내'],
+    en: ['Warns before a cloud backup exceeds the 1 MB limit and points to “Backup to file”'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.1', date: '2026-11-28',
+    ko: ['앱 재설치·기기 이동으로 앱 폴더 경로가 바뀌어도 내 악보 파일을 다시 찾도록 수정'],
+    en: ['Your own score files are found again even after reinstalling or moving to a new device changes the app folder path'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.0', date: '2026-11-28',
+    ko: ['파일로 백업·복원: 로그인 없이 내 악보 파일까지 .zip 하나로 저장'],
+    en: ['Backup and restore to file: everything, including your own score files, in one .zip without signing in'],
+  },
+  {
+    project: 'mytodo', version: '1.6.4', date: '2026-11-27',
+    ko: ['달력 주말 색을 나라별로 표시 (한국·일본: 토요일 파랑·일요일 빨강, 필리핀·베트남: 일요일만 빨강, 미국: 구분 없음, 공휴일은 빨강)', '세계 시각: 큰 글씨에서 도시 아래 날짜가 잘리지 않게, 한 줄에 안 들어가면 다음 줄에 표시', '그래프형 목록: 큰 글씨에서 날짜 라벨이 겹치던 문제 수정 (월별 라벨은 26.11처럼 짧게)', '날짜형 목록: 큰 글씨에서 달력 요일 줄이 잘리던 문제 수정'],
+    en: ['Calendar weekend colours by country (Korea/Japan: blue Sat, red Sun; Philippines/Vietnam: red Sun only; US: none; holidays red)', 'World clock: dates under each city no longer clip in large text, wrapping to the next line when needed', 'Graph list: date labels no longer overlap in large text (monthly labels shortened, e.g. 26.11)', 'Date list: calendar weekday row no longer clips in large text'],
+  },
+  {
     project: 'mytodo', version: '1.6.3', date: '2026-11-24',
     ko: ['메모 글 서식: 크기·굵게·기울임·밑줄·취소선·글자색·형광·정렬·목록·체크리스트', '메모 그림 그리기: 펜·형광펜·지우개·글상자·이동, 실행 취소·다시 실행', '화면 폭에 따라 2~6칸으로 바뀌는 메모 목록, 가로 화면 배치'],
     en: ['Rich-text memos: size, bold, italic, underline, strikethrough, colour, highlight, alignment, lists, checklists', 'Drawing in memos: pen, highlighter, eraser, text box, move, undo/redo', 'Memo grid that adapts from 2 to 6 columns, landscape layout'],

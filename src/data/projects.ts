@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'mytodo',
     type: 'app',
-    version: '1.6.3',
+    version: '1.6.4',
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },
     shots: [
@@ -68,6 +68,7 @@ export const PROJECTS: Project[] = [
         '1분간 울리는 알람 화면과 1·5·10·30분 다시 울림',
         '메모 글 서식(flutter_quill)과 펜·형광펜·지우개 그림 그리기',
         '큰 글씨 모드·삭제 되돌리기·JSON 백업 파일로 전 연령 사용성 개선',
+        '나라별 달력 주말 색 (한국·일본: 토 파랑·일 빨강, 필리핀·베트남: 일요일만, 미국: 구분 없음)',
       ],
       troubles: [
         {
@@ -99,6 +100,7 @@ export const PROJECTS: Project[] = [
         'Full-screen alarm that rings for one minute, snooze 1/5/10/30 min',
         'Rich-text memos (flutter_quill) and drawing with pen, highlighter and eraser',
         'Large-text mode, undo delete and JSON backup files for users of all ages',
+        'Weekend colours on the calendar follow each country (Korea/Japan: blue Sat, red Sun; Philippines/Vietnam: Sunday only; US: none)',
       ],
       troubles: [
         {
@@ -119,7 +121,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'bible-praise',
     type: 'app',
-    version: '1.5.0',
+    version: '1.6.3',
     code: 'https://github.com/herjy6372/churchpraise-app',
     cover: { src: 'images/praise/compare-tablet.jpg', wide: true },
     shots: [
@@ -131,6 +133,7 @@ export const PROJECTS: Project[] = [
       { src: 'images/praise/reading-plan.jpg', ko: '2027 성경읽기표', en: '2027 reading plan' },
       { src: 'images/praise/hymns.jpg', ko: '새찬송가', en: 'Hymnal' },
       { src: 'images/praise/liturgy.jpg', ko: '예배문', en: 'Liturgy' },
+      { src: 'images/praise/file-backup.jpg', ko: '파일로 백업', en: 'Backup to file' },
       { src: 'images/praise/compare-tablet.jpg', ko: '태블릿 가로 비교 보기', en: 'Tablet landscape comparison', wide: true },
     ],
     tags: ['Flutter', 'Dart', 'pdfx', 'CustomPainter', 'MethodChannel', 'Isolate', 'Firebase Auth', 'Firestore'],
@@ -154,6 +157,8 @@ export const PROJECTS: Project[] = [
         'compute()(Isolate)로 큰 성경 JSON을 파싱해 화면 끊김 방지',
         '1,189장을 365일에 나눈 2027 성경읽기표와 진도 체크',
         '즐겨찾기·콘티·태그·형광펜을 Firestore로 백업·복원',
+        '로그인 없이 내 악보 파일까지 .zip 하나로 저장하는 파일 백업·복원',
+        '찬송가 악보 흑백 재인코딩으로 출시 파일 328.5MB → 304MB, 악보 보기 메모리 약 56% 절감',
       ],
       troubles: [
         {
@@ -185,6 +190,8 @@ export const PROJECTS: Project[] = [
         'Large Bible JSON parsed with compute() (an Isolate) to avoid dropped frames',
         'A 2027 reading plan spreading 1,189 chapters across 365 days',
         'Favourites, set lists, tags and highlights backed up to Firestore',
+        'Backup to a single .zip file without signing in, including your own score files',
+        'Hymn scores re-encoded in greyscale: release file 328.5 MB → 304 MB, about 56% less memory when viewing scores',
       ],
       troubles: [
         {
