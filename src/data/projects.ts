@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'mytodo',
     type: 'app',
-    version: '1.6.4',
+    version: '1.6.5',
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },
     shots: [

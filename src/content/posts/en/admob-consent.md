@@ -75,16 +75,24 @@ flutter run --dart-define=AD_CONSENT_DEBUG=eea
 Ad unit IDs are split by `kDebugMode`: Google's test ads while developing, real ads only in release builds. Repeatedly viewing or tapping your own real ads can get an AdMob account limited for policy violations.
 
 ```dart
-String get homeBannerId => Platform.isAndroid
-    ? (kDebugMode
-        ? 'ca-app-pub-3940256099942544/9214589741' // Google test
-        : 'ca-app-pub-XXXXXXXX/XXXXXXXX')          // real ad unit
-    : 'ca-app-pub-3940256099942544/2435281174';  // iOS: still test ID
+String get homeBannerId => _bannerId(
+      android: 'ca-app-pub-XXXXXXXX/XXXXXXXX',
+      ios: 'ca-app-pub-XXXXXXXX/XXXXXXXX',
+    );
+
+String _bannerId({required String android, required String ios}) {
+  if (kDebugMode) { // debug builds: Google test ads
+    return Platform.isAndroid
+        ? 'ca-app-pub-3940256099942544/9214589741'
+        : 'ca-app-pub-3940256099942544/2435281174';
+  }
+  return Platform.isAndroid ? android : ios; // release builds only: real ads
+}
 ```
 
 However many times `flutter run` hits the emulator, no real impressions are logged; only the AAB from `flutter build appbundle --release` carries the real IDs. The app ID (`APPLICATION_ID`) holds the real value in the AndroidManifest meta-data; only the ad unit IDs switch by build type.
 
-The iOS app is not registered in AdMob yet, so iOS uses test IDs in both debug and release.
+iOS has its own two banner ad units in AdMob, split the same way. Real iOS ads appear once the app is on the App Store.
 
 ## An unrelated bug: iOS stuck on the splash screen
 
@@ -130,14 +138,14 @@ kotlin {
 
 ## Release
 
-1.6.5 (build 45) was submitted to the Play Console closed testing (Alpha) track on 2 December 2026 and is in Google review.
+1.6.5 (build 45) was submitted to the Play Console closed testing (Alpha) track on 2 December 2026 and passed Google review the same day.
 
 1. Created the app and two ad units in AdMob (home bottom banner, to-do list banner).
 2. Declared "Contains ads" under App content in Play Console.
 3. Built an AAB obfuscated with `--obfuscate --split-debug-info` and signed it with the upload key.
 4. Wrote the release notes inside `<ko-KR>` tags and sent it for review.
 
-Still to do: register real iOS ad units, move to Built-in Kotlin, and consider a shorter banner.
+Still to do: release on the App Store, move to Built-in Kotlin, and consider a shorter banner.
 
 ## What I learned
 
