@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'mytodo', version: '1.6.5', date: '2026-12-02',
+    ko: ['홈 화면·할 일 목록 하단 배너 광고 (프로·베타·관리자·학생 등급은 광고 없음)', '광고 동의 팝업(UMP, 필요한 지역만)과 iPhone 추적 허용(ATT), 설정에서 광고 개인정보 설정 변경', '알림을 허용하지 않으면 iPhone 앱이 시작 화면에서 멈추던 문제 수정', 'Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4로 빌드 환경 업그레이드'],
+    en: ['Bottom banner ads on home and the to-do list (none for Pro, Beta, Admin and Student tiers)', 'Ad consent form (UMP, only where required) and the iPhone tracking prompt (ATT); ad privacy settings in Settings', 'Fixed the iPhone app freezing on the splash screen when notifications are denied', 'Build setup upgraded to Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4'],
+  },
+  {
     project: 'bible-praise', version: '1.6.3', date: '2026-11-29',
     ko: ['Firebase 라이브러리 메이저 업데이트 (firebase_core 5.2 · firebase_auth 7.1 · cloud_firestore 7.2)', '찬송가 악보 흑백 재인코딩으로 출시 파일 328.5MB → 304MB, 악보 보기 메모리 약 56% 절감', '서버 저장 규칙·외부 링크 보안 강화, 악보 넘기기 오류 수정', '성경 형광펜 수정 (불러오기 전에 칠하면 기존 형광펜이 지워질 수 있던 위험 제거, 검색 결과에도 형광펜 표시)', '로그인을 취소했을 때 오류 문구가 보이지 않게'],
     en: ['Major Firebase library update (firebase_core 5.2 · firebase_auth 7.1 · cloud_firestore 7.2)', 'Hymn scores re-encoded in greyscale: release file 328.5 MB → 304 MB, about 56% less memory when viewing scores', 'Tighter server rules and external-link security; fixed a page-turn error', 'Bible highlight fixes (no risk of wiping highlights by painting before they load; highlights shown in search results)', 'No error message when sign-in is cancelled'],

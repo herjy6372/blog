@@ -75,16 +75,24 @@ flutter run --dart-define=AD_CONSENT_DEBUG=eea
 개발 중에는 Google 테스트 광고, 출시 빌드에서만 실제 광고가 나오도록 광고 단위 ID를 `kDebugMode`로 나눴습니다. 개발자가 자기 앱의 실제 광고를 반복해서 보거나 누르면 AdMob 정책 위반으로 계정이 제한될 수 있기 때문입니다.
 
 ```dart
-String get homeBannerId => Platform.isAndroid
-    ? (kDebugMode
-        ? 'ca-app-pub-3940256099942544/9214589741' // Google 테스트
-        : 'ca-app-pub-XXXXXXXX/XXXXXXXX')          // 실제 광고 단위
-    : 'ca-app-pub-3940256099942544/2435281174';  // iOS: 아직 테스트 ID
+String get homeBannerId => _bannerId(
+      android: 'ca-app-pub-XXXXXXXX/XXXXXXXX',
+      ios: 'ca-app-pub-XXXXXXXX/XXXXXXXX',
+    );
+
+String _bannerId({required String android, required String ios}) {
+  if (kDebugMode) { // debug 빌드는 Google 테스트 광고
+    return Platform.isAndroid
+        ? 'ca-app-pub-3940256099942544/9214589741'
+        : 'ca-app-pub-3940256099942544/2435281174';
+  }
+  return Platform.isAndroid ? android : ios; // release 빌드만 실제 광고
+}
 ```
 
 이렇게 두면 에뮬레이터에서 `flutter run`을 몇 번 하든 실제 광고 노출이 잡히지 않고, `flutter build appbundle --release`로 만든 AAB에만 실제 ID가 들어갑니다. 앱 ID(`APPLICATION_ID`)는 AndroidManifest의 meta-data에 실제 값을 넣었고, 광고 단위 ID만 빌드 종류로 바꿉니다.
 
-iOS는 아직 AdMob에 앱을 등록하지 않아 debug·release 모두 테스트 ID를 쓰고 있습니다.
+iOS도 AdMob에 같은 이름의 배너 광고 단위 두 개를 만들어 같은 방식으로 나눴습니다. iOS 실제 광고는 App Store 출시 후에 노출됩니다.
 
 ## 광고와 상관없던 버그: iOS 시작 화면 멈춤
 
@@ -130,14 +138,14 @@ kotlin {
 
 ## 출시
 
-1.6.5(빌드 45)는 2026년 12월 2일 Play Console 비공개 테스트(Alpha) 트랙에 제출했고, 현재 Google 검토 중입니다.
+1.6.5(빌드 45)는 2026년 12월 2일 Play Console 비공개 테스트(Alpha) 트랙에 제출했고, 같은 날 Google 검토를 통과해 배포되었습니다.
 
 1. AdMob에서 앱과 광고 단위 두 개(홈 하단 배너, 할 일 목록 배너)를 만들었습니다.
 2. Play Console 앱 콘텐츠에서 "광고 포함"을 신고했습니다.
 3. `--obfuscate --split-debug-info`로 난독화한 AAB를 빌드해 업로드 키로 서명했습니다.
 4. 출시 노트를 `<ko-KR>` 태그 안에 쓰고 검토를 요청했습니다.
 
-남은 작업은 iOS 실제 광고 단위 등록, Built-in Kotlin 이전, 그리고 배너 높이를 더 낮출지 검토하는 것입니다.
+남은 작업은 iOS App Store 출시, Built-in Kotlin 이전, 그리고 배너 높이를 더 낮출지 검토하는 것입니다.
 
 ## 배운 점
 
