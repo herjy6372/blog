@@ -36,7 +36,7 @@ bool get _eligible {
 
 처음에는 할 일 목록에만 배너를 붙였는데, 로그인하지 않은 사용자에게는 광고가 전혀 보이지 않았습니다. 할 일 목록이 로그인 전에는 잠겨 있어 화면 자체에 들어갈 수 없었기 때문입니다. 그래서 로그인 없이도 보이는 홈 화면에 배너를 하나 더 두었습니다.
 
-배너 위젯(`AdBanner`)은 로그인·등급 변경을 듣고 있다가, 광고 대상이 아니게 되면 광고를 해제하고 `SizedBox.shrink()`로 자리를 비웁니다. 크기는 `AdSize.getLargeAnchoredAdaptiveBannerAdSize`로 화면 너비에 맞춘 적응형 배너를 씁니다.
+배너 위젯(`AdBanner`)은 로그인·등급 변경을 듣고 있다가, 광고 대상이 아니게 되면 광고를 해제하고 `SizedBox.shrink()`로 자리를 비웁니다. 크기는 처음에 `AdSize.getLargeAnchoredAdaptiveBannerAdSize`로 화면 너비에 맞춘 적응형 배너를 썼는데, 화면을 너무 많이 가려 1.6.6에서 320×50 표준 배너(`AdSize.banner`)로 바꿨습니다.
 
 ## 광고 동의 흐름: UMP → ATT → SDK 초기화
 
@@ -145,7 +145,7 @@ kotlin {
 3. `--obfuscate --split-debug-info`로 난독화한 AAB를 빌드해 업로드 키로 서명했습니다.
 4. 출시 노트를 `<ko-KR>` 태그 안에 쓰고 검토를 요청했습니다.
 
-남은 작업은 iOS App Store 출시, Built-in Kotlin 이전, 그리고 배너 높이를 더 낮출지 검토하는 것입니다.
+남은 작업은 iOS App Store 출시와 Built-in Kotlin 이전입니다. 배너 높이는 1.6.6에서 320×50 표준 배너로 낮췄습니다.
 
 ## 배운 점
 
