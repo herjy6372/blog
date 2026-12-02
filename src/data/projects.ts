@@ -121,7 +121,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'bible-praise',
     type: 'app',
-    version: '1.6.3',
+    version: '1.6.5',
     code: 'https://github.com/herjy6372/churchpraise-app',
     cover: { src: 'images/praise/compare-tablet.jpg', wide: true },
     shots: [
@@ -159,6 +159,7 @@ export const PROJECTS: Project[] = [
         '즐겨찾기·콘티·태그·형광펜을 Firestore로 백업·복원',
         '로그인 없이 내 악보 파일까지 .zip 하나로 저장하는 파일 백업·복원',
         '찬송가 악보 흑백 재인코딩으로 출시 파일 328.5MB → 304MB, 악보 보기 메모리 약 56% 절감',
+        'Google 재인증 후 서버 백업과 로그인 계정을 지우는 앱 내 계정 삭제',
       ],
       troubles: [
         {
@@ -192,6 +193,7 @@ export const PROJECTS: Project[] = [
         'Favourites, set lists, tags and highlights backed up to Firestore',
         'Backup to a single .zip file without signing in, including your own score files',
         'Hymn scores re-encoded in greyscale: release file 328.5 MB → 304 MB, about 56% less memory when viewing scores',
+        'In-app account deletion: re-authenticates with Google, then removes the cloud backup and the sign-in account',
       ],
       troubles: [
         {

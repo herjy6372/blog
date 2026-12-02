@@ -8,9 +8,19 @@ export const CHANGELOG: Entry[] = [
     en: ['Christmas icon: a Santa hat and snowflakes on the app icon, splash screen and Play Store icon', 'Bottom ads switched to the standard 320×50 banner so they cover less of the screen'],
   },
   {
+    project: 'bible-praise', version: '1.6.5', date: '2026-12-02',
+    ko: ['크리스마스 아이콘: 성경책은 그대로 두고 책 윗면의 눈·빨간 책갈피·호랑가시나무 열매·눈송이를 더함 (앱 아이콘·Play 스토어 아이콘)', '설정 → 앱 정보에 찬양 악보·음원·성경 출처 안내 추가'],
+    en: ['Christmas icon: the same Bible with snow on top, a red bookmark, holly berries and snowflakes (app icon and Play Store icon)', 'Settings → About now lists the sources of the hymn scores, recordings and Bible text'],
+  },
+  {
     project: 'mytodo', version: '1.6.5', date: '2026-12-02',
     ko: ['홈 화면·할 일 목록 하단 배너 광고 (프로·베타·관리자·학생 등급은 광고 없음)', '광고 동의 팝업(UMP, 필요한 지역만)과 iPhone 추적 허용(ATT), 설정에서 광고 개인정보 설정 변경', '알림을 허용하지 않으면 iPhone 앱이 시작 화면에서 멈추던 문제 수정', 'Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4로 빌드 환경 업그레이드'],
     en: ['Bottom banner ads on home and the to-do list (none for Pro, Beta, Admin and Student tiers)', 'Ad consent form (UMP, only where required) and the iPhone tracking prompt (ATT); ad privacy settings in Settings', 'Fixed the iPhone app freezing on the splash screen when notifications are denied', 'Build setup upgraded to Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.4', date: '2026-11-29',
+    ko: ['설정에 계정 삭제 추가: Google로 한 번 더 로그인한 뒤 서버 백업과 로그인 계정을 삭제 (기기 데이터는 유지)', 'Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4로 빌드 환경 업그레이드'],
+    en: ['Account deletion in Settings: sign in with Google once more, then the cloud backup and sign-in account are removed (data on the device stays)', 'Build setup upgraded to Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4'],
   },
   {
     project: 'bible-praise', version: '1.6.3', date: '2026-11-29',
