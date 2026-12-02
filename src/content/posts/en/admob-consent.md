@@ -36,7 +36,7 @@ bool get _eligible {
 
 At first the banner was only on the to-do list, and signed-out users never saw an ad. The to-do list is locked until you sign in, so they could not reach that screen at all. A second banner on the home screen, which works without signing in, fixed that.
 
-The `AdBanner` widget listens for sign-in and tier changes. When the user stops being eligible, it disposes the ad and collapses to `SizedBox.shrink()`. Its size comes from `AdSize.getLargeAnchoredAdaptiveBannerAdSize`, an adaptive banner that fits the screen width.
+The `AdBanner` widget listens for sign-in and tier changes. When the user stops being eligible, it disposes the ad and collapses to `SizedBox.shrink()`. At first its size came from `AdSize.getLargeAnchoredAdaptiveBannerAdSize`, an adaptive banner that fits the screen width. It covered too much of the screen, so 1.6.6 switched to the standard 320×50 banner (`AdSize.banner`).
 
 ## Consent flow: UMP → ATT → SDK start
 
@@ -145,7 +145,7 @@ kotlin {
 3. Built an AAB obfuscated with `--obfuscate --split-debug-info` and signed it with the upload key.
 4. Wrote the release notes inside `<ko-KR>` tags and sent it for review.
 
-Still to do: release on the App Store, move to Built-in Kotlin, and consider a shorter banner.
+Still to do: release on the App Store and move to Built-in Kotlin. The banner was cut down to the standard 320×50 size in 1.6.6.
 
 ## What I learned
 

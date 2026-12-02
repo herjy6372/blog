@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'mytodo', version: '1.6.6', date: '2026-12-02',
+    ko: ['크리스마스 아이콘: 앱 아이콘·시작 화면·Play 스토어 아이콘에 산타 모자와 눈송이를 더함', '화면 아래 광고를 320×50 표준 배너로 바꿔 화면을 덜 가리도록 함'],
+    en: ['Christmas icon: a Santa hat and snowflakes on the app icon, splash screen and Play Store icon', 'Bottom ads switched to the standard 320×50 banner so they cover less of the screen'],
+  },
+  {
     project: 'mytodo', version: '1.6.5', date: '2026-12-02',
     ko: ['홈 화면·할 일 목록 하단 배너 광고 (프로·베타·관리자·학생 등급은 광고 없음)', '광고 동의 팝업(UMP, 필요한 지역만)과 iPhone 추적 허용(ATT), 설정에서 광고 개인정보 설정 변경', '알림을 허용하지 않으면 iPhone 앱이 시작 화면에서 멈추던 문제 수정', 'Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4로 빌드 환경 업그레이드'],
     en: ['Bottom banner ads on home and the to-do list (none for Pro, Beta, Admin and Student tiers)', 'Ad consent form (UMP, only where required) and the iPhone tracking prompt (ATT); ad privacy settings in Settings', 'Fixed the iPhone app freezing on the splash screen when notifications are denied', 'Build setup upgraded to Gradle 9.5 · Android Gradle Plugin 9.3 · Kotlin 2.4'],
