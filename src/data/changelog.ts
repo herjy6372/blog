@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.2.0', date: '2026-12-04',
+    ko: ['GitHub 연동: 개발 부서 직원이 저장소를 읽고 새 브랜치에 커밋해 PR을 올림 (기본 브랜치 쓰기 금지, 허용 저장소만)', '게시판 업무 카드에 “직원이 처리하기” 버튼', '새 지도 사명대사공원(직지사 · 김밥축제), 정류장별 버스 노선, 서울역 기차는 김천역까지만'],
+    en: ['GitHub integration: development staff read repositories and open pull requests from a new branch (no writes to the default branch, allow-listed repos only)', '“Let staff handle it” button on task cards', 'New Samyeongdaesa Park map (Jikjisa temple, gimbap festival), per-stop bus routes, Seoul trains go to Gimcheon station only'],
+  },
+  {
     project: 'mytodo', version: '1.6.6', date: '2026-12-02',
     ko: ['크리스마스 아이콘: 앱 아이콘·시작 화면·Play 스토어 아이콘에 산타 모자와 눈송이를 더함', '화면 아래 광고를 320×50 표준 배너로 바꿔 화면을 덜 가리도록 함'],
     en: ['Christmas icon: a Santa hat and snowflakes on the app icon, splash screen and Play Store icon', 'Bottom ads switched to the standard 320×50 banner so they cover less of the screen'],

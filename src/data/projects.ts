@@ -30,6 +30,94 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: 'ai-office',
+    type: 'web',
+    version: '0.2.0',
+    live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
+    cover: { src: 'images/aioffice/cover.jpg', wide: true },
+    shots: [
+      { src: 'images/aioffice/board.jpg', ko: '업무 현황판 · 직원이 처리하기', en: 'Task board · hand off to staff', wide: true },
+      { src: 'images/aioffice/meeting.jpg', ko: '대회의실 전체 회의', en: 'All-hands meeting', wide: true },
+      { src: 'images/aioffice/jikji.jpg', ko: '사명대사공원 지도', en: 'Samyeongdaesa Park map', wide: true },
+      { src: 'images/aioffice/seoul.jpg', ko: '서울 명동 거리', en: 'Myeongdong, Seoul', wide: true },
+      { src: 'images/aioffice/dam.jpg', ko: '밤의 부항댐 출렁다리', en: 'Buhang Dam bridge at night', wide: true },
+      { src: 'images/aioffice/mobile.jpg', ko: '휴대폰 화면', en: 'On a phone', wide: true },
+    ],
+    tags: ['TypeScript', 'React 19', 'Canvas', 'Zustand', 'Hono', 'Claude API', 'GitHub API', 'Neon Postgres', 'Vitest', 'Playwright', 'Render'],
+    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 19곳 · 길찾기 · 충돌)
+   │  로그인 쿠키 · SSE 스트리밍
+Hono 서버
+   ├ /api/chat     직원 프롬프트 → Claude 도구 루프
+   │   ├ 게시판 도구   업무 등록 · 상태 변경 · 산출물 저장
+   │   └ GitHub 도구   목록 · 읽기 · PR   (대표 + 개발 직원만)
+   ├ /api/meeting  전체 회의
+   └ /api/save     기기 간 기록 합치기 (Neon Postgres)`,
+    ko: {
+      name: 'TeraBlack 스쿨 오피스',
+      kind: '웹앱 · AI 에이전트',
+      summary: 'AI 직원 21명이 일하는 2D 픽셀 학교 캠퍼스',
+      desc: '2D 픽셀 학교 캠퍼스를 걸어 다니며 AI 직원 21명(15개 부서)에게 말을 걸어 일을 맡기는 가상 오피스입니다. 직원은 Claude API의 도구 호출로 업무 게시판을 정리하고 결과물을 저장하며, 개발 부서 직원은 GitHub 저장소를 읽고 PR(변경 제안)까지 올립니다. Claude Code와 함께 기획부터 Render 배포까지 진행했습니다.',
+      period: '2026.12',
+      platform: 'PC · 모바일 웹',
+      status: '배포 중 · 코드 비공개',
+      features: [
+        'Claude API 스트리밍과 도구 루프: 직원이 업무를 등록하고 진행 중 → 검토로 옮기며 결과물을 업무에 묶어 저장',
+        '“직원이 처리하기” 버튼 하나로 담당 직원이 업무를 끝까지 처리',
+        'GitHub 연동: 새 브랜치 커밋 → PR만 생성, 기본 브랜치 쓰기 금지 · 허용 저장소 · 워크플로/비밀 파일 차단',
+        '직접 만든 Canvas 엔진으로 지도 19곳(캠퍼스 · 김천 시내 · 부항댐 · 사명대사공원 · 서울)과 버스 · 기차 이동',
+        '대회의실 전체 회의: 결정 사항과 담당 업무가 게시판에 바로 등록',
+        '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
+        '단위 테스트 327개 + Playwright 화면 테스트 75개 (PC · 모바일)',
+      ],
+      troubles: [
+        {
+          problem: '정류장 앞에 가도 버스 안내가 뜨지 않았습니다. 상호작용 지점이 걸을 수 없는 지붕 칸 안쪽에 있어 발이 닿지 않았습니다.',
+          solution: '지점을 인도 쪽으로 옮기고, 모든 지도의 모든 상호작용 지점에 실제로 설 수 있는 칸이 있는지 검사하는 테스트를 추가했습니다.',
+        },
+        {
+          problem: '부항댐에 도착하자 캐릭터가 꼼짝 못 했습니다. 지도를 옮겨도 이전 지도의 벽(충돌) 정보가 남아 있었습니다.',
+          solution: '벽 정보가 어느 지도의 것인지 기억해 지도가 바뀌면 다시 계산하도록 엔진을 고치고, 도착 직후 이동하는 화면 테스트를 추가했습니다.',
+        },
+        {
+          problem: 'AI 직원에게 GitHub 쓰기 권한을 주면 기본 브랜치나 CI 설정, 비밀 파일까지 바뀔 위험이 있었습니다.',
+          solution: '도구를 목록 · 읽기 · PR 3개로 좁히고, 서버에서 허용 저장소 · 경로를 검사하며, 항상 새 브랜치와 PR로만 제안하게 했습니다. 합치기는 사람이 결정합니다.',
+        },
+      ],
+    },
+    en: {
+      name: 'TeraBlack School Office',
+      kind: 'Web app · AI agents',
+      summary: 'A 2D pixel school campus where 21 AI staff do the work',
+      desc: 'A virtual office on a 2D pixel-art school campus: walk around, talk to 21 AI staff across 15 departments and hand them work. Staff use Claude API tool calls to manage the task board and save deliverables, and the development staff read GitHub repositories and open pull requests. Planned and shipped to Render together with Claude Code.',
+      period: '2026.12',
+      platform: 'Desktop and mobile web',
+      status: 'Live · source private',
+      features: [
+        'Claude API streaming with a tool loop: staff create tasks, move them from in progress to review and attach deliverables',
+        'One “Let staff handle it” button sends a task to its owner to finish end to end',
+        'GitHub integration: commits go to a new branch and a pull request, never the default branch; allow-listed repos, workflows and secret files blocked',
+        'A hand-built Canvas engine with 19 maps (campus, Gimcheon downtown, Buhang Dam, Samyeongdaesa Park, Seoul) and bus and train travel',
+        'All-hands meetings whose decisions and assignments land on the board',
+        'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
+        '327 unit tests and 75 Playwright end-to-end tests (desktop and mobile)',
+      ],
+      troubles: [
+        {
+          problem: 'Standing at a bus stop showed no prompt: the interaction point sat inside the shelter roof, on tiles you cannot walk on.',
+          solution: 'Moved the point onto the sidewalk and added a test that every interaction point on every map has a standable tile within reach.',
+        },
+        {
+          problem: 'Arriving at Buhang Dam left the character stuck: walls from the previous map were still in place.',
+          solution: 'The engine now remembers which map its walls belong to and rebuilds them on a map change; an end-to-end test walks around right after arriving.',
+        },
+        {
+          problem: 'Giving AI staff write access to GitHub risked changes to the default branch, CI settings or secret files.',
+          solution: 'Only three tools (list, read, open a PR), server-side checks on repos and paths, and every change goes to a new branch as a pull request. A person decides whether to merge.',
+        },
+      ],
+    },
+  },
+  {
     slug: 'mytodo',
     type: 'app',
     version: '1.6.6',

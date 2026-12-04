@@ -20,7 +20,7 @@ npm run preview    # 빌드 결과 미리보기
 src/
 ├── config.ts               GitHub·포트폴리오 주소, Giscus 댓글 설정
 ├── i18n.ts                 한국어·영어 문구와 링크 도우미
-├── data/projects.ts        프로젝트 7개 (설명·기능·문제 해결·스크린샷)
+├── data/projects.ts        프로젝트 8개 (설명·기능·문제 해결·스크린샷)
 ├── data/changelog.ts       업데이트 기록
 ├── content/posts/ko/*.md   한국어 글
 ├── content/posts/en/*.md   영어 글 (같은 파일 이름 = 같은 글)
