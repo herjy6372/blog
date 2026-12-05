@@ -30,6 +30,93 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: 'family-board',
+    type: 'web',
+    live: { url: 'https://family-board-f3dfe.web.app/?demo=1', ko: '예시 보드 체험', en: 'Try the demo board' },
+    cover: { src: 'images/familyboard/cover.jpg', wide: true },
+    shots: [
+      { src: 'images/familyboard/phone.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
+      { src: 'images/familyboard/me.jpg', ko: '상태 바꾸기', en: 'Changing my status' },
+      { src: 'images/familyboard/calendar.jpg', ko: '달력 · 픽업 담당', en: 'Calendar and pick-up duty', wide: true },
+      { src: 'images/familyboard/login.jpg', ko: '구글 로그인', en: 'Google sign-in', wide: true },
+      { src: 'images/familyboard/accounts.jpg', ko: '함께 쓰는 계정 · 내보내기', en: 'Shared accounts and removal', wide: true },
+    ],
+    tags: ['Vanilla JS', 'PWA', 'Firestore', 'Firebase Auth', 'Security Rules', 'Firebase Hosting', 'Playwright'],
+    arch: `거실 태블릿 · 휴대폰 · PC (PWA)
+   │  변경은 "경로 → 값" 묶음  { 'members.mom.status': … }
+   │  구글 로그인 (Firebase Auth)
+Cloud Firestore
+   └ familyBoards/{가족코드}   가족 보드 하나 = 문서 하나
+       members · events · messages …
+       uids[]  이 보드를 쓰는 구글 계정
+       banned{} 내보낸 계정
+보안 규칙  가족 계정만 · 자기 계정만 추가 · banned 차단 · 삭제 금지`,
+    ko: {
+      name: '언제 와요? 가족 보드',
+      kind: '웹앱 · PWA',
+      summary: '거실 태블릿 하나로 보는 가족 상태 · 일정 보드',
+      desc: '“엄마 언제 와요?”에 거실 태블릿 하나로 답하는 가족 상태 보드입니다. 가족마다 지금 어디 있는지, 언제 오는지, 오늘 일정을 한 화면에 보여 주고, 휴대폰에서 버튼 한 번으로 상태를 바꾸면 모든 기기에 바로 반영됩니다. 구글 로그인한 가족 계정만 보드를 볼 수 있도록 Firestore 보안 규칙을 설계하고 에뮬레이터로 검증했습니다.',
+      period: '2026.12',
+      platform: '태블릿 · 휴대폰 · PC 웹 (PWA)',
+      status: '배포 중 · 코드 비공개',
+      features: [
+        '가족마다 지금 상태 · “오후 6시 21분에 와요” 도착 진행 막대 · 오늘 일정을 한 줄로',
+        '휴대폰에서 상태 버튼과 “10분 뒤 · 1시간 뒤” 버튼으로 바로 바꾸기',
+        '달력: 가족 일정, 날마다 픽업 담당, D-day, 아이 루틴, 가족 메시지',
+        '거실 보드 모드: 전체 화면, 화면 꺼짐 방지, 밤에는 자동으로 어둡게',
+        'Firestore 실시간 동기화: 바뀐 항목만 경로로 보내 동시에 바꿔도 덮어쓰지 않음',
+        '구글 로그인 + 보안 규칙: 가족 계정만 읽기 · 쓰기, 가족 코드로는 자기 계정만 추가, 내보낸 계정 차단',
+        '규칙 테스트 39개 + Playwright 화면 테스트 25개 (Firebase 에뮬레이터)',
+      ],
+      troubles: [
+        {
+          problem: '익명 로그인 + 가족 코드 방식이라 코드만 알면 누구나 다른 가족의 보드를 읽고 바꿀 수 있었습니다. 규칙 테스트를 쓰다 발견했습니다.',
+          solution: '구글 로그인으로 바꾸고, 문서의 uids에 있는 계정만 읽고 쓰며 코드를 아는 사람은 자기 계정 하나만 더할 수 있게 규칙을 만들었습니다. 39가지 경우를 에뮬레이터에서 검사합니다.',
+        },
+        {
+          problem: '휴대폰에서 구글 로그인을 하면 redirect_uri_mismatch가 났습니다.',
+          solution: '로그인 도메인을 배포 주소로 맞춘 뒤 그 주소의 /__/auth/handler를 OAuth 리디렉션 URI에 등록했습니다(원본 칸에는 도메인만).',
+        },
+        {
+          problem: '가족이 많으면 거실 보드 전체 화면에서 아래가 잘렸습니다.',
+          solution: 'flex 항목에 min-height: 0을 주고 보드 모드의 크기 규칙을 고쳐 한 화면에 들어오게 했습니다.',
+        },
+      ],
+    },
+    en: {
+      name: 'When Are You Home? Family Board',
+      kind: 'Web app · PWA',
+      summary: 'A living-room tablet board for where the family is and when they get home',
+      desc: 'A family status board that answers “When is Mom coming home?” from one tablet in the living room. It shows where each family member is, when they will be home and today’s schedule on one screen; a tap on a phone updates every device at once. Firestore security rules, verified on the emulator, make sure only the family’s Google accounts can see the board.',
+      period: '2026.12',
+      platform: 'Tablet, phone and desktop web (PWA)',
+      status: 'Live · source private',
+      features: [
+        'One row per person: current status, an arrival progress bar (“Home at 6:21 PM”) and today’s events',
+        'Change your status from a phone with one tap, plus “in 10 minutes · in an hour” buttons',
+        'Calendar with family events, daily pick-up duty, countdowns, kids’ routines and family messages',
+        'Living-room mode: full screen, screen kept awake, dimmed automatically at night',
+        'Real-time Firestore sync that sends only changed fields by path, so simultaneous edits never overwrite each other',
+        'Google sign-in and security rules: only family accounts can read or write, a family code lets you add only yourself, removed accounts stay out',
+        '39 rules tests and 25 Playwright end-to-end checks on the Firebase emulator',
+      ],
+      troubles: [
+        {
+          problem: 'With anonymous sign-in and a family code, anyone who knew the code could read or change another family’s board. Writing rules tests revealed it.',
+          solution: 'Switched to Google sign-in; only accounts in the document’s uids can read or write, and someone with the code can add only their own account. 39 cases run on the emulator.',
+        },
+        {
+          problem: 'Google sign-in on phones failed with redirect_uri_mismatch.',
+          solution: 'After pointing the auth domain at the hosting address, registered its /__/auth/handler as an OAuth redirect URI (with only the domain under JavaScript origins).',
+        },
+        {
+          problem: 'With a large family, the bottom of the full-screen living-room board was cut off.',
+          solution: 'Gave the flex items min-height: 0 and fixed the sizing rules in board mode so everything fits on one screen.',
+        },
+      ],
+    },
+  },
+  {
     slug: 'ai-office',
     type: 'web',
     version: '0.3.0',
