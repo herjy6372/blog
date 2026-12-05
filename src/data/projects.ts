@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'family-board',
     type: 'web',
-    live: { url: 'https://family-board-f3dfe.web.app/?demo=1', ko: '예시 보드 체험', en: 'Try the demo board' },
+    live: { url: 'https://family-board-f3dfe.web.app', ko: '가족 보드 만들기', en: 'Create a family board' },
     cover: { src: 'images/familyboard/cover-2.jpg', wide: true },
     shots: [
       { src: 'images/familyboard/phone-2.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
