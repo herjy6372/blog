@@ -32,11 +32,13 @@ export const PROJECTS: Project[] = [
   {
     slug: 'family-board',
     type: 'web',
+    version: '1.3.0',
     live: { url: 'https://family-board-f3dfe.web.app', ko: '가족 보드 만들기', en: 'Create a family board' },
     cover: { src: 'images/familyboard/cover-2.jpg', wide: true },
     shots: [
       { src: 'images/familyboard/phone-2.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
       { src: 'images/familyboard/me.jpg', ko: '상태 바꾸기', en: 'Changing my status' },
+      { src: 'images/familyboard/trip.jpg', ko: '등교 · 출퇴근 · 장보기 이동 장면', en: 'Going-to-school, commute and shopping scenes', wide: true },
       { src: 'images/familyboard/calendar.jpg', ko: '달력 · 픽업 담당', en: 'Calendar and pick-up duty', wide: true },
       { src: 'images/familyboard/login.jpg', ko: '구글 로그인', en: 'Google sign-in', wide: true },
       { src: 'images/familyboard/accounts.jpg', ko: '함께 쓰는 계정 · 내보내기', en: 'Shared accounts and removal', wide: true },
@@ -66,7 +68,9 @@ Cloud Firestore
         '거실 보드 모드: 전체 화면, 화면 꺼짐 방지, 밤에는 자동으로 어둡게',
         'Firestore 실시간 동기화: 바뀐 항목만 경로로 보내 동시에 바꿔도 덮어쓰지 않음',
         '구글 로그인 + 보안 규칙: 가족 계정만 읽기 · 쓰기, 가족 코드로는 자기 계정만 추가, 내보낸 계정 차단',
-        '규칙 테스트 39개 + Playwright 화면 테스트 25개 (Firebase 에뮬레이터)',
+        '홈 화면에 추가: 기기별(아이폰 · 갤럭시 · PC) 안내 창과 앱 설치 버튼, 로그인하면 내 가족 보드 바로 열기',
+        '움직이는 그림: 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면',
+        '규칙 테스트 39개 + Playwright 화면 테스트 30개 (Firebase 에뮬레이터)',
       ],
       troubles: [
         {
@@ -98,7 +102,9 @@ Cloud Firestore
         'Living-room mode: full screen, screen kept awake, dimmed automatically at night',
         'Real-time Firestore sync that sends only changed fields by path, so simultaneous edits never overwrite each other',
         'Google sign-in and security rules: only family accounts can read or write, a family code lets you add only yourself, removed accounts stay out',
-        '39 rules tests and 25 Playwright end-to-end checks on the Firebase emulator',
+        'Add to Home Screen: a guide for each device (iPhone, Galaxy, desktop) and an install button; signing in opens your family board straight away',
+        'Moving pictures: when a status changes, a short scene plays — off to school, home from kindergarten, to work, home from work, off to the shops',
+        '39 rules tests and 30 Playwright end-to-end checks on the Firebase emulator',
       ],
       troubles: [
         {

@@ -3,6 +3,31 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'family-board', version: '1.3.0', date: '2026-12-06',
+    ko: ['홈 화면에 추가: 보드 위 안내 줄과 기기별 안내 창(아이폰 · 아이패드 공유 버튼, 갤럭시 크롬 · 삼성 인터넷, PC 크롬 · 엣지, 맥 사파리, 카카오톡 안 브라우저), 안드로이드 · PC는 ‘앱으로 설치’ 버튼', '앱을 열고 로그인하면 내 가족 보드가 하나뿐일 때 바로 열림', '움직이는 그림: 상태 아이콘이 상태에 맞게 움직이고, 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면 (설정에서 끄기 · 미리 보기)', '설정 화면에 버전 표시, 저장소에 CHANGELOG.md'],
+    en: ['Add to Home Screen: a banner on the board and a guide for the device in hand (iPhone/iPad share button, Galaxy Chrome and Samsung Internet, desktop Chrome and Edge, Mac Safari, in-app browsers), plus an install button on Android and desktop', 'Opening the app and signing in goes straight to your family board when you have just one', 'Moving pictures: status icons animate, and a status change plays a short scene — off to school, home from kindergarten, to work, home from work, off to the shops (can be turned off or previewed in Settings)', 'Version shown in Settings, CHANGELOG.md in the repository'],
+  },
+  {
+    project: 'family-board', version: '1.2.1', date: '2026-12-05',
+    ko: ['로그인 실패 이유를 화면에 표시, 로그아웃 뒤 탭 막대가 남던 문제 수정', '예시 보드 기능 삭제, 화면에서 실제 가족 이름 빼기', 'main에 올리면 Firebase Hosting에 자동 배포 (GitHub Actions)'],
+    en: ['Sign-in failures now explain why; fixed the tab bar lingering after sign-out', 'Removed the demo board and real family names from the screens', 'Pushing to main deploys to Firebase Hosting (GitHub Actions)'],
+  },
+  {
+    project: 'family-board', version: '1.2.0', date: '2026-12-05',
+    ko: ['설정에 함께 쓰는 계정 목록 · 내보내기 · 다시 허용 (내보낸 계정은 가족 코드로도 못 들어옴)'],
+    en: ['Settings lists the accounts sharing the board, with remove and let-back-in (removed accounts cannot rejoin with the family code)'],
+  },
+  {
+    project: 'family-board', version: '1.1.0', date: '2026-12-05',
+    ko: ['구글 로그인: 가족 계정만 보드를 읽고 쓰는 보안 규칙, 코드를 받은 사람은 자기 계정만 추가', '새 기기에서 로그인하면 내 가족 보드 목록'],
+    en: ['Google sign-in: security rules let only family accounts read and write; someone with the code can add only themselves', 'Signing in on a new device lists your family boards'],
+  },
+  {
+    project: 'family-board', version: '1.0.0', date: '2026-12-05',
+    ko: ['첫 공개: 가족 보드(지금 상태 · 언제 와요? · 오늘 일정), 상태 바꾸기, 달력 · 픽업 담당, 거실 보드 모드, Firestore 실시간 동기화'],
+    en: ['First release: family board (status, arrival time, today’s events), status changes, calendar with pick-up duty, living-room mode, real-time Firestore sync'],
+  },
+  {
     project: 'ai-office', version: '0.3.0', date: '2026-12-05',
     ko: ['손님 계정: 대표가 아닌 계정의 부탁은 대표 요청함에 올라가고, 승인 · 반려 · 완료 알림과 결과물을 “내 요청”에서 확인', '새 지역 부산 · 강릉: 김천역 · 서울역 · 부산역 · 강릉역이 서로 기차로 오감, 해변과 바다, 맛집 거리, 광안대교 밤 조명, 강릉 새벽 일출', '연말 행사장: 12월 25일까지 눈 덮인 크리스마스 광장과 큰 트리, 12월 26일~1월 1일 새해 맞이 무대 · 제야의 종 · 불꽃놀이', '국회 본회의장을 모든 계정에 개방, 청와대 · 국방부 헌병 2시간 교대식, 명동 · 사명대사공원 등을 오가는 시민 NPC'],
     en: ['Guest accounts: requests from anyone but the owner go to the owner’s inbox; approval, rejection, done notices and deliverables show up under “My requests”', 'New regions Busan and Gangneung: trains between Gimcheon, Seoul, Busan and Gangneung stations, beaches and sea, food streets, Gwangan Bridge lights at night and a sunrise in Gangneung', 'Year-end venues: a snowy Christmas plaza with a big tree until Dec 25, then a New Year stage, bell and fireworks from Dec 26 to Jan 1', 'National Assembly plenary hall open to every account, guard changes every two hours at the Blue House and Ministry of Defense, and citizens walking around Myeongdong, Samyeongdaesa Park and more'],
