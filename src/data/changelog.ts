@@ -13,6 +13,11 @@ export const CHANGELOG: Entry[] = [
     en: ['GitHub integration: development staff read repositories and open pull requests from a new branch (no writes to the default branch, allow-listed repos only)', '“Let staff handle it” button on task cards', 'New Samyeongdaesa Park map (Jikjisa temple, gimbap festival), per-stop bus routes, Seoul trains go to Gimcheon station only'],
   },
   {
+    project: 'ai-office', version: '0.1.0', date: '2026-12-04',
+    ko: ['첫 배포(Render): 캠퍼스 · 본교 3개 층과 부서별 AI 직원, 업무 게시판 · 산출물 보관함, Claude API 스트리밍과 도구 호출', '복지시설(급식실 · 기숙사 · 도서관 · 체육관 미니게임)과 팀 사기, 직원 일과표, 미니맵, 효과음 · 배경음, 대회의실 전체 회의', '김천 시내 · 부항댐 · 서울 지도와 버스 · 기차, 구글 로그인과 계정 등급, PC · 휴대폰 기록 동기화(Neon Postgres), 모바일 방향 패드', '정류장에서 버스를 탈 수 없던 문제, 지도를 옮기면 이전 지도의 벽이 남아 갇히던 문제 수정'],
+    en: ['First release on Render: the campus, three floors of the main building and AI staff in each department, a task board and deliverable archive, Claude API streaming with tool calls', 'Welfare facilities (cafeteria, dorms, library, gym mini-games) and team morale, staff daily schedules, a minimap, sound effects and music, all-hands meetings', 'Gimcheon downtown, Buhang Dam and Seoul maps with buses and trains, Google sign-in with account tiers, sync between desktop and phone (Neon Postgres), a mobile direction pad', 'Fixed bus stops you could not board from, and getting stuck because walls from the previous map stayed in place'],
+  },
+  {
     project: 'mytodo', version: '1.6.6', date: '2026-12-02',
     ko: ['크리스마스 아이콘: 앱 아이콘·시작 화면·Play 스토어 아이콘에 산타 모자와 눈송이를 더함', '화면 아래 광고를 320×50 표준 배너로 바꿔 화면을 덜 가리도록 함'],
     en: ['Christmas icon: a Santa hat and snowflakes on the app icon, splash screen and Play Store icon', 'Bottom ads switched to the standard 320×50 banner so they cover less of the screen'],
