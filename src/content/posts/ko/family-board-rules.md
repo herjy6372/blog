@@ -4,7 +4,7 @@ description: 거실 태블릿용 가족 보드를 익명 로그인 + 가족 코�
 date: 2026-12-05
 category: security
 project: family-board
-order: 17
+order: 18
 draft: false
 ---
 
