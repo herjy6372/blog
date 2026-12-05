@@ -32,11 +32,15 @@ export const PROJECTS: Project[] = [
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.2.0',
+    version: '0.3.0',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
       { src: 'images/aioffice/board.jpg', ko: '업무 현황판 · 직원이 처리하기', en: 'Task board · hand off to staff', wide: true },
+      { src: 'images/aioffice/gangneung.jpg', ko: '강릉 일출 전망대 (새벽 5~8시)', en: 'Sunrise deck in Gangneung (5–8 a.m.)', wide: true },
+      { src: 'images/aioffice/busan.jpg', ko: '밤의 해운대 해변과 광안대교', en: 'Haeundae beach and Gwangan Bridge at night', wide: true },
+      { src: 'images/aioffice/xmas.jpg', ko: '12월 크리스마스 광장', en: 'Christmas plaza in December', wide: true },
+      { src: 'images/aioffice/guards.jpg', ko: '청와대 앞 헌병 교대식', en: 'Guard change at the Blue House', wide: true },
       { src: 'images/aioffice/meeting.jpg', ko: '대회의실 전체 회의', en: 'All-hands meeting', wide: true },
       { src: 'images/aioffice/jikji.jpg', ko: '사명대사공원 지도', en: 'Samyeongdaesa Park map', wide: true },
       { src: 'images/aioffice/seoul.jpg', ko: '서울 명동 거리', en: 'Myeongdong, Seoul', wide: true },
@@ -44,12 +48,14 @@ export const PROJECTS: Project[] = [
       { src: 'images/aioffice/mobile.jpg', ko: '휴대폰 화면', en: 'On a phone', wide: true },
     ],
     tags: ['TypeScript', 'React 19', 'Canvas', 'Zustand', 'Hono', 'Claude API', 'GitHub API', 'Neon Postgres', 'Vitest', 'Playwright', 'Render'],
-    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 19곳 · 길찾기 · 충돌)
+    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 21곳 · 길찾기 · 충돌 · 시민 NPC)
    │  로그인 쿠키 · SSE 스트리밍
 Hono 서버
    ├ /api/chat     직원 프롬프트 → Claude 도구 루프
    │   ├ 게시판 도구   업무 등록 · 상태 변경 · 산출물 저장
    │   └ GitHub 도구   목록 · 읽기 · PR   (대표 + 개발 직원만)
+   │   └ 손님 대화     request_to_owner 하나만 → 대표 요청함
+   ├ /api/requests 손님 요청 (승인 · 반려 · 완료 알림)
    ├ /api/meeting  전체 회의
    └ /api/save     기기 간 기록 합치기 (Neon Postgres)`,
     ko: {
@@ -64,10 +70,12 @@ Hono 서버
         'Claude API 스트리밍과 도구 루프: 직원이 업무를 등록하고 진행 중 → 검토로 옮기며 결과물을 업무에 묶어 저장',
         '“직원이 처리하기” 버튼 하나로 담당 직원이 업무를 끝까지 처리',
         'GitHub 연동: 새 브랜치 커밋 → PR만 생성, 기본 브랜치 쓰기 금지 · 허용 저장소 · 워크플로/비밀 파일 차단',
-        '직접 만든 Canvas 엔진으로 지도 19곳(캠퍼스 · 김천 시내 · 부항댐 · 사명대사공원 · 서울)과 버스 · 기차 이동',
+        '손님 계정: 대표가 아닌 계정의 부탁은 대표 요청함에 올라가고, 승인해야 업무가 됨 (손님 직원 도구는 요청 올리기 하나뿐)',
+        '직접 만든 Canvas 엔진으로 지도 21곳(캠퍼스 · 김천 시내 · 부항댐 · 사명대사공원 · 서울 · 부산 · 강릉)과 버스 · 기차 이동 (김천역 · 서울역 · 부산역 · 강릉역)',
+        '날짜와 시각에 따라 바뀌는 세계: 12월 크리스마스 광장 · 연말 새해 행사장(불꽃놀이), 강릉 새벽 일출, 2시간마다 헌병 교대식, 돌아다니는 시민 NPC',
         '대회의실 전체 회의: 결정 사항과 담당 업무가 게시판에 바로 등록',
         '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
-        '단위 테스트 327개 + Playwright 화면 테스트 75개 (PC · 모바일)',
+        '단위 테스트 387개 + Playwright 화면 테스트 83개 (PC · 모바일)',
       ],
       troubles: [
         {
@@ -81,6 +89,14 @@ Hono 서버
         {
           problem: 'AI 직원에게 GitHub 쓰기 권한을 주면 기본 브랜치나 CI 설정, 비밀 파일까지 바뀔 위험이 있었습니다.',
           solution: '도구를 목록 · 읽기 · PR 3개로 좁히고, 서버에서 허용 저장소 · 경로를 검사하며, 항상 새 브랜치와 PR로만 제안하게 했습니다. 합치기는 사람이 결정합니다.',
+        },
+        {
+          problem: '프로 · 일반 계정으로 들어와도 직원이 “대표님”이라 부르며 부탁을 바로 업무로 만들었습니다.',
+          solution: '대표가 아닌 계정은 손님으로 대하고, 손님 대화에는 요청 올리기 도구 하나만 넘깁니다. 계정 등급은 서버가 요청마다 확인하고, 대표가 승인해야 업무가 됩니다.',
+        },
+        {
+          problem: '시민 NPC가 자기 구역을 벗어나는지 보는 테스트가 가끔만 실패했습니다. 길찾기가 목적지는 구역 안이어도 구역 밖으로 돌아가는 길을 고를 때가 있었습니다.',
+          solution: '구역 밖을 지나는 길은 고르지 않고 잠깐 쉬었다 다시 찾게 했습니다. 고친 뒤 테스트를 여러 번 반복 실행해 다시 실패하지 않는 것을 확인했습니다.',
         },
       ],
     },
@@ -96,10 +112,12 @@ Hono 서버
         'Claude API streaming with a tool loop: staff create tasks, move them from in progress to review and attach deliverables',
         'One “Let staff handle it” button sends a task to its owner to finish end to end',
         'GitHub integration: commits go to a new branch and a pull request, never the default branch; allow-listed repos, workflows and secret files blocked',
-        'A hand-built Canvas engine with 19 maps (campus, Gimcheon downtown, Buhang Dam, Samyeongdaesa Park, Seoul) and bus and train travel',
+        'Guest accounts: requests from anyone but the owner go to the owner’s inbox and become tasks only after approval (guest-facing staff have a single tool: file a request)',
+        'A hand-built Canvas engine with 21 maps (campus, Gimcheon downtown, Buhang Dam, Samyeongdaesa Park, Seoul, Busan, Gangneung) and bus and train travel (Gimcheon, Seoul, Busan and Gangneung stations)',
+        'A world that follows the date and time: a Christmas plaza in December, a New Year venue with fireworks, sunrise over the sea in Gangneung, a guard change every two hours and citizens walking around',
         'All-hands meetings whose decisions and assignments land on the board',
         'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
-        '327 unit tests and 75 Playwright end-to-end tests (desktop and mobile)',
+        '387 unit tests and 83 Playwright end-to-end tests (desktop and mobile)',
       ],
       troubles: [
         {
@@ -113,6 +131,14 @@ Hono 서버
         {
           problem: 'Giving AI staff write access to GitHub risked changes to the default branch, CI settings or secret files.',
           solution: 'Only three tools (list, read, open a PR), server-side checks on repos and paths, and every change goes to a new branch as a pull request. A person decides whether to merge.',
+        },
+        {
+          problem: 'Signed in as pro or general, visitors were still called “boss” and their requests became tasks right away.',
+          solution: 'Anyone but the owner is treated as a guest, and guest conversations get only the file-a-request tool. The server checks the account tier on every request, and the owner must approve before anything becomes a task.',
+        },
+        {
+          problem: 'A test checking that citizen NPCs stay in their area failed only now and then: pathfinding sometimes chose a detour outside the area even when the goal was inside.',
+          solution: 'Paths that leave the area are rejected and the citizen waits briefly before trying again. After the fix the test was run repeatedly to confirm it no longer fails.',
         },
       ],
     },

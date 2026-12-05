@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.3.0', date: '2026-12-05',
+    ko: ['손님 계정: 대표가 아닌 계정의 부탁은 대표 요청함에 올라가고, 승인 · 반려 · 완료 알림과 결과물을 “내 요청”에서 확인', '새 지역 부산 · 강릉: 김천역 · 서울역 · 부산역 · 강릉역이 서로 기차로 오감, 해변과 바다, 맛집 거리, 광안대교 밤 조명, 강릉 새벽 일출', '연말 행사장: 12월 25일까지 눈 덮인 크리스마스 광장과 큰 트리, 12월 26일~1월 1일 새해 맞이 무대 · 제야의 종 · 불꽃놀이', '국회 본회의장을 모든 계정에 개방, 청와대 · 국방부 헌병 2시간 교대식, 명동 · 사명대사공원 등을 오가는 시민 NPC'],
+    en: ['Guest accounts: requests from anyone but the owner go to the owner’s inbox; approval, rejection, done notices and deliverables show up under “My requests”', 'New regions Busan and Gangneung: trains between Gimcheon, Seoul, Busan and Gangneung stations, beaches and sea, food streets, Gwangan Bridge lights at night and a sunrise in Gangneung', 'Year-end venues: a snowy Christmas plaza with a big tree until Dec 25, then a New Year stage, bell and fireworks from Dec 26 to Jan 1', 'National Assembly plenary hall open to every account, guard changes every two hours at the Blue House and Ministry of Defense, and citizens walking around Myeongdong, Samyeongdaesa Park and more'],
+  },
+  {
     project: 'ai-office', version: '0.2.0', date: '2026-12-04',
     ko: ['GitHub 연동: 개발 부서 직원이 저장소를 읽고 새 브랜치에 커밋해 PR을 올림 (기본 브랜치 쓰기 금지, 허용 저장소만)', '게시판 업무 카드에 “직원이 처리하기” 버튼', '새 지도 사명대사공원(직지사 · 김밥축제), 정류장별 버스 노선, 서울역 기차는 김천역까지만'],
     en: ['GitHub integration: development staff read repositories and open pull requests from a new branch (no writes to the default branch, allow-listed repos only)', '“Let staff handle it” button on task cards', 'New Samyeongdaesa Park map (Jikjisa temple, gimbap festival), per-stop bus routes, Seoul trains go to Gimcheon station only'],
