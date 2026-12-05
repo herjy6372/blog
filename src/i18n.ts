@@ -19,11 +19,11 @@ const ko = {
   home: {
     eyebrow: 'Flutter · Firebase · 보안',
     title: '기획부터 스토어 출시까지, 혼자 만든 앱과 웹의 기록',
-    sub: 'Flutter 앱 5개와 웹 프로젝트 2개를 만들며 부딪힌 문제와 해결 과정을 정리합니다.',
+    sub: 'Flutter 앱 5개와 웹 프로젝트 4개를 만들며 부딪힌 문제와 해결 과정을 정리합니다.',
     ctaProjects: '프로젝트 보기',
     ctaPosts: '최근 글 읽기',
     stats: [
-      { v: '7', l: '프로젝트' },
+      { v: '9', l: '프로젝트' },
       { v: '5', l: 'Google Play 비공개 테스트' },
     ],
     postsStat: '글',
@@ -106,11 +106,11 @@ const en: typeof ko = {
   home: {
     eyebrow: 'Flutter · Firebase · Security',
     title: 'From idea to app store: notes from building apps and sites solo',
-    sub: 'What I ran into, and how I solved it, while building five Flutter apps and two web projects.',
+    sub: 'What I ran into, and how I solved it, while building five Flutter apps and four web projects.',
     ctaProjects: 'See projects',
     ctaPosts: 'Read recent posts',
     stats: [
-      { v: '7', l: 'Projects' },
+      { v: '9', l: 'Projects' },
       { v: '5', l: 'In Google Play closed testing' },
     ],
     postsStat: 'Posts',

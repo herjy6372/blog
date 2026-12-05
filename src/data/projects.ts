@@ -33,9 +33,9 @@ export const PROJECTS: Project[] = [
     slug: 'family-board',
     type: 'web',
     live: { url: 'https://family-board-f3dfe.web.app/?demo=1', ko: '예시 보드 체험', en: 'Try the demo board' },
-    cover: { src: 'images/familyboard/cover.jpg', wide: true },
+    cover: { src: 'images/familyboard/cover-2.jpg', wide: true },
     shots: [
-      { src: 'images/familyboard/phone.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
+      { src: 'images/familyboard/phone-2.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
       { src: 'images/familyboard/me.jpg', ko: '상태 바꾸기', en: 'Changing my status' },
       { src: 'images/familyboard/calendar.jpg', ko: '달력 · 픽업 담당', en: 'Calendar and pick-up duty', wide: true },
       { src: 'images/familyboard/login.jpg', ko: '구글 로그인', en: 'Google sign-in', wide: true },
