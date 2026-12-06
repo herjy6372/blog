@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.6.0', date: '2026-12-06',
+    ko: ['부서 개편: 비서실(하나 · 수아) · 기획&홍보부(민준 · 하준) · 웹 개발부(포트폴리오 · 블로그 · 김천침례교회 · AI 사무실 · 언제와요? · SNS) · 앱 개발부(나의 할 일 · 성경&찬양 · 루티니 · 나의 레시피 · 랜덤 여행)', '🏢 부서 현황 창: 부서 · 팀마다 설명, 진행 사항, 코드(저장소 · 기술 · 구조), 다음 진행 사항', '팀 지시: LIVE면 담당 직원이 게시판 업무로 받아 바로 처리, LIVE를 쓸 수 없으면(대표가 아닌 계정 · 인터넷 끊김 · 토큰 소진 · 오류) DEMO로 바꾸고 이유 안내', '비서실이 부서별 현황을 정리해 보고'],
+    en: ['Reorganized into four departments: secretariat, planning & promotion, web development (portfolio, blog, church site, AI office, family board, social media) and app development (My To-Do, Bible & Praise, Routiny, My Recipe, Random Travel)', 'Department board: each team’s description, progress, code (repo, stack, structure) and next steps', 'Team orders: in LIVE the assigned staff member takes it as a board task and finishes it right away; when LIVE is unavailable (non-owner account, offline, credits used up, errors) the app switches to DEMO and says why', 'The secretariat reports status across departments'],
+  },
+  {
     project: 'ai-office', version: '0.5.0', date: '2026-12-06',
     ko: ['앱으로 설치하기: 홈 화면 · 바탕화면 아이콘으로 주소창 없이 바로 실행 (픽셀 학교 아이콘)', '로그인 화면 · 게임 화면의 📲 버튼: 안드로이드 · PC 크롬/엣지는 바로 설치 창, 아이폰 · 아이패드 · 삼성 인터넷 · 맥 사파리는 기기별 안내, 카카오톡 등 앱 안 브라우저는 기본 브라우저로 열기', '서비스 워커: 새로 배포하면 바로 새 버전, 빌드 파일만 캐시하고 로그인 · AI · 기록 요청은 건드리지 않음'],
     en: ['Install as an app: launch from a home-screen or desktop icon without the address bar (pixel-art school icon)', 'A 📲 button on the sign-in and game screens: Android and desktop Chrome/Edge get the install prompt right away; iPhone, iPad, Samsung Internet and Mac Safari get device-specific steps; in-app browsers such as KakaoTalk get an “open in your browser” button', 'Service worker: new deploys show up right away, only build files are cached, and sign-in, AI and save requests are left alone'],
