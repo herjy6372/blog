@@ -76,9 +76,9 @@ const ko = {
   categories: { flutter: 'Flutter', native: '네이티브 연동', security: '보안', deploy: '배포·출시' } as Record<Category, string>,
   about: {
     title: '소개',
-    role: 'Flutter Developer',
+    role: 'App & Web Developer',
     intro:
-      '통신·네트워크 현장에서 4년간 일한 뒤 Flutter 개발자가 되었습니다. Claude·Gemini·ChatGPT Codex 같은 AI 도구를 활용해 기획부터 설계, 구현, 스토어 배포까지 혼자 진행합니다. 기능을 만든 뒤에는 스스로 보안 점검을 하고, 찾은 문제와 해결 과정을 이 블로그에 기록합니다.',
+      '통신·네트워크 현장에서 4년간 일한 뒤 Flutter 앱과 웹을 만드는 개발자가 되었습니다. Claude·Gemini·ChatGPT Codex 같은 AI 도구를 활용해 기획부터 설계, 구현, 스토어 배포까지 혼자 진행합니다. 기능을 만든 뒤에는 스스로 보안 점검을 하고, 찾은 문제와 해결 과정을 이 블로그에 기록합니다.',
     photoAlt: '산을 배경으로 선 허진영',
     skills: '기술',
     timeline: '경력 · 교육',
@@ -163,9 +163,9 @@ const en: typeof ko = {
   categories: { flutter: 'Flutter', native: 'Native', security: 'Security', deploy: 'Release' },
   about: {
     title: 'About',
-    role: 'Flutter Developer',
+    role: 'App & Web Developer',
     intro:
-      'After four years in telecom and network field work, I became a Flutter developer. I use AI tools such as Claude, Gemini and ChatGPT Codex to take each project from planning and design through to store release on my own. Once a feature works, I audit it for security, and I write up what I find here.',
+      'After four years in telecom and network field work, I became a developer building Flutter apps and websites. I use AI tools such as Claude, Gemini and ChatGPT Codex to take each project from planning and design through to store release on my own. Once a feature works, I audit it for security, and I write up what I find here.',
     photoAlt: 'Heo Jinyoung standing in front of a mountain',
     skills: 'Skills',
     timeline: 'Experience · Education',
