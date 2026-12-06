@@ -32,12 +32,13 @@ export const PROJECTS: Project[] = [
   {
     slug: 'family-board',
     type: 'web',
-    version: '1.3.0',
+    version: '1.4.0',
     live: { url: 'https://family-board-f3dfe.web.app', ko: '가족 보드 만들기', en: 'Create a family board' },
     cover: { src: 'images/familyboard/cover-2.jpg', wide: true },
     shots: [
       { src: 'images/familyboard/phone-2.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
       { src: 'images/familyboard/me.jpg', ko: '상태 바꾸기', en: 'Changing my status' },
+      { src: 'images/familyboard/roles.jpg', ko: '가족 호칭 고르기 · 기타', en: 'Choosing family roles, or typing your own' },
       { src: 'images/familyboard/trip.jpg', ko: '등교 · 출퇴근 · 장보기 이동 장면', en: 'Going-to-school, commute and shopping scenes', wide: true },
       { src: 'images/familyboard/calendar.jpg', ko: '달력 · 픽업 담당', en: 'Calendar and pick-up duty', wide: true },
       { src: 'images/familyboard/login.jpg', ko: '구글 로그인', en: 'Google sign-in', wide: true },
@@ -70,7 +71,8 @@ Cloud Firestore
         '구글 로그인 + 보안 규칙: 가족 계정만 읽기 · 쓰기, 가족 코드로는 자기 계정만 추가, 내보낸 계정 차단',
         '홈 화면에 추가: 기기별(아이폰 · 갤럭시 · PC) 안내 창과 앱 설치 버튼, 로그인하면 내 가족 보드 바로 열기',
         '움직이는 그림: 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면',
-        '규칙 테스트 39개 + Playwright 화면 테스트 30개 (Firebase 에뮬레이터)',
+        '가족 호칭: (외)할머니 · (외)할아버지 · 삼촌 · 이모 · 고모 · 고모부 · 아이들, 그 밖의 호칭은 ‘기타’로 직접 쓰기',
+        '규칙 테스트 39개 + Playwright 화면 테스트 36개 (Firebase 에뮬레이터)',
         'main에 올리면 GitHub Actions가 Firebase Hosting에 자동 배포 (배포 전용 서비스 계정, Hosting 권한만)',
       ],
       troubles: [
@@ -109,7 +111,8 @@ Cloud Firestore
         'Google sign-in and security rules: only family accounts can read or write, a family code lets you add only yourself, removed accounts stay out',
         'Add to Home Screen: a guide for each device (iPhone, Galaxy, desktop) and an install button; signing in opens your family board straight away',
         'Moving pictures: when a status changes, a short scene plays — off to school, home from kindergarten, to work, home from work, off to the shops',
-        '39 rules tests and 30 Playwright end-to-end checks on the Firebase emulator',
+        'Family roles: grandparents on both sides, uncles, aunts and kids, plus “Other” to type any title you use',
+        '39 rules tests and 36 Playwright end-to-end checks on the Firebase emulator',
         'Pushing to main deploys to Firebase Hosting through GitHub Actions (a deploy-only service account with Hosting rights alone)',
       ],
       troubles: [
