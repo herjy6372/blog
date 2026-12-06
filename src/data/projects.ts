@@ -125,7 +125,7 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.4.0',
+    version: '0.5.0',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
@@ -160,7 +160,7 @@ Hono 서버
       summary: 'AI 직원 21명이 일하는 2D 픽셀 학교 캠퍼스',
       desc: '2D 픽셀 학교 캠퍼스를 걸어 다니며 AI 직원 21명(15개 부서)에게 말을 걸어 일을 맡기는 가상 오피스입니다. 직원은 Claude API의 도구 호출로 업무 게시판을 정리하고 결과물을 저장하며, 개발 부서 직원은 GitHub 저장소를 읽고 PR(변경 제안)까지 올립니다. Claude Code와 함께 기획부터 Render 배포까지 진행했습니다.',
       period: '2026.12',
-      platform: 'PC · 모바일 웹',
+      platform: 'PC · 모바일 웹 (앱 설치 가능)',
       status: '배포 중 · 코드 비공개',
       features: [
         'Claude API 스트리밍과 도구 루프: 직원이 업무를 등록하고 진행 중 → 검토로 옮기며 결과물을 업무에 묶어 저장',
@@ -171,9 +171,10 @@ Hono 서버
         '날짜와 시각에 따라 바뀌는 세계: 12월 크리스마스 광장 · 연말 새해 행사장(불꽃놀이), 강릉 새벽 일출, 2시간마다 헌병 교대식, 돌아다니는 시민 NPC',
         '대회의실 전체 회의: 결정 사항과 담당 업무가 게시판에 바로 등록',
         '능동적인 직원: 평일 09~18시 아침 회의 → 회의에서 정한 일을 직접 걸어 다니며 처리, 점심 자율, 저녁 · 주말엔 버스 · 기차로 여행 (순간이동 없음)',
+        '웹에서 바로 쓰거나 앱으로 설치(PWA): 기기 · 브라우저별 설치 안내, 카카오톡 등 앱 안 브라우저는 기본 브라우저로 열기',
         '업무 시간 밖에는 📱 깨톡으로 일을 맡기고, 대표 이력을 알려 주는 고정 NPC와 서울 남산타워 · 국립중앙박물관 · 현충원',
         '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
-        '단위 테스트 395개 + Playwright 화면 테스트 84개 (PC · 모바일)',
+        '단위 테스트 412개 + Playwright 화면 테스트 87개 (PC · 모바일)',
       ],
       troubles: [
         {
@@ -208,7 +209,7 @@ Hono 서버
       summary: 'A 2D pixel school campus where 21 AI staff do the work',
       desc: 'A virtual office on a 2D pixel-art school campus: walk around, talk to 21 AI staff across 15 departments and hand them work. Staff use Claude API tool calls to manage the task board and save deliverables, and the development staff read GitHub repositories and open pull requests. Planned and shipped to Render together with Claude Code.',
       period: '2026.12',
-      platform: 'Desktop and mobile web',
+      platform: 'Desktop and mobile web (installable)',
       status: 'Live · source private',
       features: [
         'Claude API streaming with a tool loop: staff create tasks, move them from in progress to review and attach deliverables',
@@ -219,9 +220,10 @@ Hono 서버
         'A world that follows the date and time: a Christmas plaza in December, a New Year venue with fireworks, sunrise over the sea in Gangneung, a guard change every two hours and citizens walking around',
         'All-hands meetings whose decisions and assignments land on the board',
         'Proactive staff: weekday stand-ups at 9, then errands from the meeting done on foot, lunch on their own terms, and bus and train trips in the evenings and at weekends (no teleporting)',
+        'Use it on the web or install it as an app (PWA), with install steps for each device and browser and an “open in your browser” button inside in-app browsers',
         'After hours, work goes out by 📱 Kkaetalk; fixed NPCs tell the owner’s story, and Seoul gains Namsan Tower, the National Museum and the National Cemetery',
         'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
-        '395 unit tests and 84 Playwright end-to-end tests (desktop and mobile)',
+        '412 unit tests and 87 Playwright end-to-end tests (desktop and mobile)',
       ],
       troubles: [
         {

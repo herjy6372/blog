@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.5.0', date: '2026-12-06',
+    ko: ['앱으로 설치하기: 홈 화면 · 바탕화면 아이콘으로 주소창 없이 바로 실행 (픽셀 학교 아이콘)', '로그인 화면 · 게임 화면의 📲 버튼: 안드로이드 · PC 크롬/엣지는 바로 설치 창, 아이폰 · 아이패드 · 삼성 인터넷 · 맥 사파리는 기기별 안내, 카카오톡 등 앱 안 브라우저는 기본 브라우저로 열기', '서비스 워커: 새로 배포하면 바로 새 버전, 빌드 파일만 캐시하고 로그인 · AI · 기록 요청은 건드리지 않음'],
+    en: ['Install as an app: launch from a home-screen or desktop icon without the address bar (pixel-art school icon)', 'A 📲 button on the sign-in and game screens: Android and desktop Chrome/Edge get the install prompt right away; iPhone, iPad, Samsung Internet and Mac Safari get device-specific steps; in-app browsers such as KakaoTalk get an “open in your browser” button', 'Service worker: new deploys show up right away, only build files are cached, and sign-in, AI and save requests are left alone'],
+  },
+  {
     project: 'ai-office', version: '0.4.0', date: '2026-12-06',
     ko: ['능동적인 직원: 순간이동 없이 계단 · 문을 지나 걷고, 다른 지역은 정류장 · 역에서 기다렸다 버스 · 기차로 이동', '평일 09~18시만 근무: 층별 아침 회의 → 회의에서 정한 일(동료 자리 협의 · 도서관 조사 · 대표실 보고 등)을 직접 다니며 처리', '점심 12~13시는 각자 알아서, 저녁엔 운동 · 독서 · 산책 · 시내 나들이, 주말엔 부항댐 · 서울 · 부산 · 강릉 여행', '업무 시간 밖에는 가벼운 대화만, 📱 깨톡으로 일을 맡기면 자리로 나와 근무', '대표 이력을 알려 주는 고정 NPC(대표실 · 학교 정문 표지판 · 국방부 근무병), 서울에 남산타워 · 국립중앙박물관 · 국립서울현충원 추가'],
     en: ['Proactive staff: no teleporting — they walk through stairs and doors, and wait at stops and stations to take buses and trains to other regions', 'Work only on weekdays 9 to 6: floor stand-ups, then errands from the meeting (desk huddles, library research, reports to the CEO office) done on foot', 'Lunch from 12 to 1 is up to each person; evenings bring the gym, reading, walks and trips downtown, weekends trips to Buhang Dam, Seoul, Busan and Gangneung', 'Outside work hours chats stay casual; send work by 📱 Kkaetalk and the staff member heads back to their desk', 'Fixed NPCs telling the owner’s story (CEO office, school gate sign, Ministry of Defense guard), and Namsan Tower, the National Museum and the National Cemetery in Seoul'],
