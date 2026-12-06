@@ -24,8 +24,8 @@ export const CHANGELOG: Entry[] = [
   },
   {
     project: 'family-board', version: '1.2.1', date: '2026-12-05',
-    ko: ['로그인 실패 이유를 화면에 표시, 로그아웃 뒤 탭 막대가 남던 문제 수정', '예시 보드 기능 삭제, 화면에서 실제 가족 이름 빼기', 'main에 올리면 Firebase Hosting에 자동 배포 (GitHub Actions)'],
-    en: ['Sign-in failures now explain why; fixed the tab bar lingering after sign-out', 'Removed the demo board and real family names from the screens', 'Pushing to main deploys to Firebase Hosting (GitHub Actions)'],
+    ko: ['로그인 실패 이유를 화면에 표시, 로그아웃 뒤 탭 막대가 남던 문제 수정', '예시 보드 기능 삭제, 화면에서 실제 가족 이름 빼기', 'main에 올리면 Firebase Hosting에 자동 배포 (GitHub Actions, 2026-12-06 배포 키 등록 후 동작)'],
+    en: ['Sign-in failures now explain why; fixed the tab bar lingering after sign-out', 'Removed the demo board and real family names from the screens', 'Pushing to main deploys to Firebase Hosting (GitHub Actions, running since the deploy key was added on 2026-12-06)'],
   },
   {
     project: 'family-board', version: '1.2.0', date: '2026-12-05',
@@ -56,6 +56,16 @@ export const CHANGELOG: Entry[] = [
     project: 'ai-office', version: '0.1.0', date: '2026-12-04',
     ko: ['첫 배포(Render): 캠퍼스 · 본교 3개 층과 부서별 AI 직원, 업무 게시판 · 산출물 보관함, Claude API 스트리밍과 도구 호출', '복지시설(급식실 · 기숙사 · 도서관 · 체육관 미니게임)과 팀 사기, 직원 일과표, 미니맵, 효과음 · 배경음, 대회의실 전체 회의', '김천 시내 · 부항댐 · 서울 지도와 버스 · 기차, 구글 로그인과 계정 등급, PC · 휴대폰 기록 동기화(Neon Postgres), 모바일 방향 패드', '정류장에서 버스를 탈 수 없던 문제, 지도를 옮기면 이전 지도의 벽이 남아 갇히던 문제 수정'],
     en: ['First release on Render: the campus, three floors of the main building and AI staff in each department, a task board and deliverable archive, Claude API streaming with tool calls', 'Welfare facilities (cafeteria, dorms, library, gym mini-games) and team morale, staff daily schedules, a minimap, sound effects and music, all-hands meetings', 'Gimcheon downtown, Buhang Dam and Seoul maps with buses and trains, Google sign-in with account tiers, sync between desktop and phone (Neon Postgres), a mobile direction pad', 'Fixed bus stops you could not board from, and getting stuck because walls from the previous map stayed in place'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.7', date: '2026-12-06',
+    ko: ['(빌드 완료, 제출 예정) 홈 제목 옆 시즌 인사 배지: 12/1~25 베들레헴 별이 구유를 비추는 성탄 애니메이션(‘Merry Christmas’·‘기쁘다 구주 오셨네’), 12/26~1/15 불꽃놀이와 ‘Happy New Year 2027’', '배지를 누르면 말씀 표시 (누가복음 2:11 · 민수기 6:24), 애니메이션 끄기 설정·화면 읽기 지원'],
+    en: ['(Built, to be submitted) A seasonal badge next to the home title: Dec 1–25 a Christmas animation with the star of Bethlehem over the manger (“Merry Christmas”), Dec 26 – Jan 15 fireworks and “Happy New Year 2027”', 'Tap the badge for a Bible verse (Luke 2:11, Numbers 6:24); respects the reduce-animations setting and screen readers'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.6', date: '2026-12-06',
+    ko: ['(Google 검토 중) 서버 복원도 파일 복원과 같은 기준으로 검증: 정해진 항목만 반영, 읽을 수 없으면 원래 값 유지', '큰 파일을 추가·백업·복원할 때 화면이 멈추지 않도록 파일 복사를 백그라운드로', '내 악보 확장자 검사, 네트워크 오류에도 로그아웃이 확실히 되도록 수정'],
+    en: ['(In Google review) Cloud restores are validated like file restores: only known fields are applied, and unreadable data leaves existing values untouched', 'File copies for adding scores and saving/loading backups run in the background so large files don’t freeze the screen', 'Score file extensions are checked, and sign-out always completes even on network errors'],
   },
   {
     project: 'mytodo', version: '1.6.6', date: '2026-12-02',
