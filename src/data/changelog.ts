@@ -28,6 +28,11 @@ export const CHANGELOG: Entry[] = [
     en: ['Proactive staff: no teleporting — they walk through stairs and doors, and wait at stops and stations to take buses and trains to other regions', 'Work only on weekdays 9 to 6: floor stand-ups, then errands from the meeting (desk huddles, library research, reports to the CEO office) done on foot', 'Lunch from 12 to 1 is up to each person; evenings bring the gym, reading, walks and trips downtown, weekends trips to Buhang Dam, Seoul, Busan and Gangneung', 'Outside work hours chats stay casual; send work by 📱 Kkaetalk and the staff member heads back to their desk', 'Fixed NPCs telling the owner’s story (CEO office, school gate sign, Ministry of Defense guard), and Namsan Tower, the National Museum and the National Cemetery in Seoul'],
   },
   {
+    project: 'family-board', version: '1.5.0', date: '2026-12-06',
+    ko: ['👨‍👩‍👧 가족 초대: 초대 링크 · 가족 코드와 받은 사람이 할 일(링크 누르고 로그인 / 안 열리면 주소에서 코드 넣기)을 한 번에 보내기 · 복사', '🌐 웹사이트만 알려 주기: 가족 코드 없이 앱 주소만 보내기 · 복사', '보드를 만든 직후 창 · 설정 → 공유하기 · 로그인 전 첫 화면에서 공유, 휴대폰은 공유 창 · PC는 복사'],
+    en: ['👨‍👩‍👧 Family invite: send or copy the invite link and family code together with what to do next (tap and sign in, or enter the code on the website)', '🌐 Just the website: send or copy the app address without a family code', 'Sharing from the welcome window after creating a board, Settings → Share and the sign-in screen; the share sheet on phones, the clipboard on desktop'],
+  },
+  {
     project: 'family-board', version: '1.4.0', date: '2026-12-06',
     ko: ['가족 고르기에 외할머니 · 외할아버지 · 고모부, ‘✏️ 기타’로 큰이모 · 사촌 형처럼 호칭 직접 쓰기 (어른/아이 선택)', '‘이 기기는 누가 써요?’에 할아버지 · 할머니 · 삼촌 · 외할아버지 · 외할머니 · 기타가 늘 보이고, 고르면 가족에도 더해짐', '링크로 들어온 기기와 설정의 가족 더하기에서도 같은 호칭 · 기타', 'main에 합치자 GitHub Actions로 자동 배포된 첫 버전'],
     en: ['Grandparents on the mother’s side and an uncle by marriage join the family list, and “✏️ Other” lets you type any title, such as an older aunt or a cousin (adult or child)', '“Who uses this device?” always offers grandparents, an uncle and Other; picking one adds them to the family too', 'The same roles and Other appear on devices joining by link and under Settings → Add family', 'The first release deployed automatically by GitHub Actions on merge to main'],

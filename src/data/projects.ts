@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'family-board',
     type: 'web',
-    version: '1.4.0',
+    version: '1.5.0',
     live: { url: 'https://family-board-f3dfe.web.app', ko: '가족 보드 만들기', en: 'Create a family board' },
     cover: { src: 'images/familyboard/cover-2.jpg', wide: true },
     shots: [
@@ -72,7 +72,8 @@ Cloud Firestore
         '홈 화면에 추가: 기기별(아이폰 · 갤럭시 · PC) 안내 창과 앱 설치 버튼, 로그인하면 내 가족 보드 바로 열기',
         '움직이는 그림: 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면',
         '가족 호칭: (외)할머니 · (외)할아버지 · 삼촌 · 이모 · 고모 · 고모부 · 아이들, 그 밖의 호칭은 ‘기타’로 직접 쓰기',
-        '규칙 테스트 39개 + Playwright 화면 테스트 36개 (Firebase 에뮬레이터)',
+        '공유하기 두 가지: 가족 초대(웹사이트 + 가족 코드 + 받은 사람이 할 일) · 웹사이트만 알려 주기',
+        '규칙 테스트 39개 + Playwright 화면 테스트 40개 (Firebase 에뮬레이터)',
         'main에 올리면 GitHub Actions가 Firebase Hosting에 자동 배포 (배포 전용 서비스 계정, Hosting 권한만)',
       ],
       troubles: [
@@ -112,7 +113,8 @@ Cloud Firestore
         'Add to Home Screen: a guide for each device (iPhone, Galaxy, desktop) and an install button; signing in opens your family board straight away',
         'Moving pictures: when a status changes, a short scene plays — off to school, home from kindergarten, to work, home from work, off to the shops',
         'Family roles: grandparents on both sides, uncles, aunts and kids, plus “Other” to type any title you use',
-        '39 rules tests and 36 Playwright end-to-end checks on the Firebase emulator',
+        'Two ways to share: a family invite (website, family code and what to do next) or just the website',
+        '39 rules tests and 40 Playwright end-to-end checks on the Firebase emulator',
         'Pushing to main deploys to Firebase Hosting through GitHub Actions (a deploy-only service account with Hosting rights alone)',
       ],
       troubles: [
