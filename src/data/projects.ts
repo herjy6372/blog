@@ -266,7 +266,7 @@ Hono 서버
   {
     slug: 'mytodo',
     type: 'app',
-    version: '1.6.6',
+    version: '1.6.8',
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },
     shots: [
@@ -303,6 +303,7 @@ Hono 서버
         '메모 글 서식(flutter_quill)과 펜·형광펜·지우개 그림 그리기',
         '큰 글씨 모드·삭제 되돌리기·JSON 백업 파일로 전 연령 사용성 개선',
         '나라별 달력 주말 색 (한국·일본: 토 파랑·일 빨강, 필리핀·베트남: 일요일만, 미국: 구분 없음)',
+        'CustomPainter로 그린 홈 화면 KBO 응원단 애니메이션 (10개 구단별 동작, Beta)',
       ],
       troubles: [
         {
@@ -335,6 +336,7 @@ Hono 서버
         'Rich-text memos (flutter_quill) and drawing with pen, highlighter and eraser',
         'Large-text mode, undo delete and JSON backup files for users of all ages',
         'Weekend colours on the calendar follow each country (Korea/Japan: blue Sat, red Sun; Philippines/Vietnam: Sunday only; US: none)',
+        'A home-screen KBO cheer squad drawn with CustomPainter, with a move for each of the ten clubs (Beta)',
       ],
       troubles: [
         {
