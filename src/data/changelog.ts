@@ -8,6 +8,16 @@ export const CHANGELOG: Entry[] = [
     en: ['Reorganized into four departments: secretariat, planning & promotion, web development (portfolio, blog, church site, AI office, family board, social media) and app development (My To-Do, Bible & Praise, Routiny, My Recipe, Random Travel)', 'Department board: each team’s description, progress, code (repo, stack, structure) and next steps', 'Team orders: in LIVE the assigned staff member takes it as a board task and finishes it right away; when LIVE is unavailable (non-owner account, offline, credits used up, errors) the app switches to DEMO and says why', 'The secretariat reports status across departments'],
   },
   {
+    project: 'mytodo', version: '1.6.8', date: '2026-12-06',
+    ko: ['(Google 검토 중) 홈 화면 응원단 (Beta): "나의 할 일" 옆에서 움직이는 2D 응원단, 소리 없음', '설정 → 응원 팀에서 KBO 10개 구단 선택 (로그인 필요): 팀 색과 그 팀 응원 영상의 대표 동작, 고르지 않으면 응원봉 관중', '응원 동작 의견 · 참고 YouTube 링크 보내기, 거주 국가가 한국이 아니면 그 나라 말 한 줄 응원 메시지'],
+    en: ['(In Google review) Home-screen cheer squad (Beta): an animated 2D crowd next to “My To-Do”, no sound', 'Settings → Cheer team lets signed-in users pick one of the ten KBO clubs: team colours and a signature move from that team’s cheer videos; otherwise a light-stick crowd', 'Send feedback on the moves with a reference YouTube link; users living outside Korea see a one-line cheer in their own language instead'],
+  },
+  {
+    project: 'mytodo', version: '1.6.7', date: '2026-12-06',
+    ko: ['(1.6.8에 포함) 회원 탈퇴 후 프로필이 다시 생기던 문제 수정', '탈퇴할 때 요청 · 알림 · 예전 동기화 기록까지 삭제 (등급이 내려간 사용자 포함)', 'Firestore 보안 규칙 강화: 전화번호 등록 · 알림 필드 검사, 정지 계정 우회 차단, 운영자 이메일 인증 확인'],
+    en: ['(Shipped in 1.6.8) Fixed a profile reappearing after account deletion', 'Deleting an account also removes requests, notifications and old sync data (including users whose tier was lowered)', 'Tighter Firestore rules: phone registry and notification field checks, no bypassing a suspension, verified operator email'],
+  },
+  {
     project: 'ai-office', version: '0.5.0', date: '2026-12-06',
     ko: ['앱으로 설치하기: 홈 화면 · 바탕화면 아이콘으로 주소창 없이 바로 실행 (픽셀 학교 아이콘)', '로그인 화면 · 게임 화면의 📲 버튼: 안드로이드 · PC 크롬/엣지는 바로 설치 창, 아이폰 · 아이패드 · 삼성 인터넷 · 맥 사파리는 기기별 안내, 카카오톡 등 앱 안 브라우저는 기본 브라우저로 열기', '서비스 워커: 새로 배포하면 바로 새 버전, 빌드 파일만 캐시하고 로그인 · AI · 기록 요청은 건드리지 않음'],
     en: ['Install as an app: launch from a home-screen or desktop icon without the address bar (pixel-art school icon)', 'A 📲 button on the sign-in and game screens: Android and desktop Chrome/Edge get the install prompt right away; iPhone, iPad, Samsung Internet and Mac Safari get device-specific steps; in-app browsers such as KakaoTalk get an “open in your browser” button', 'Service worker: new deploys show up right away, only build files are cached, and sign-in, AI and save requests are left alone'],
