@@ -32,12 +32,13 @@ export const PROJECTS: Project[] = [
   {
     slug: 'family-board',
     type: 'web',
-    version: '1.3.0',
+    version: '1.4.0',
     live: { url: 'https://family-board-f3dfe.web.app', ko: '가족 보드 만들기', en: 'Create a family board' },
     cover: { src: 'images/familyboard/cover-2.jpg', wide: true },
     shots: [
       { src: 'images/familyboard/phone-2.jpg', ko: '휴대폰 가족 보드', en: 'Family board on a phone' },
       { src: 'images/familyboard/me.jpg', ko: '상태 바꾸기', en: 'Changing my status' },
+      { src: 'images/familyboard/roles.jpg', ko: '가족 호칭 고르기 · 기타', en: 'Choosing family roles, or typing your own' },
       { src: 'images/familyboard/trip.jpg', ko: '등교 · 출퇴근 · 장보기 이동 장면', en: 'Going-to-school, commute and shopping scenes', wide: true },
       { src: 'images/familyboard/calendar.jpg', ko: '달력 · 픽업 담당', en: 'Calendar and pick-up duty', wide: true },
       { src: 'images/familyboard/login.jpg', ko: '구글 로그인', en: 'Google sign-in', wide: true },
@@ -70,7 +71,8 @@ Cloud Firestore
         '구글 로그인 + 보안 규칙: 가족 계정만 읽기 · 쓰기, 가족 코드로는 자기 계정만 추가, 내보낸 계정 차단',
         '홈 화면에 추가: 기기별(아이폰 · 갤럭시 · PC) 안내 창과 앱 설치 버튼, 로그인하면 내 가족 보드 바로 열기',
         '움직이는 그림: 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면',
-        '규칙 테스트 39개 + Playwright 화면 테스트 30개 (Firebase 에뮬레이터)',
+        '가족 호칭: (외)할머니 · (외)할아버지 · 삼촌 · 이모 · 고모 · 고모부 · 아이들, 그 밖의 호칭은 ‘기타’로 직접 쓰기',
+        '규칙 테스트 39개 + Playwright 화면 테스트 36개 (Firebase 에뮬레이터)',
         'main에 올리면 GitHub Actions가 Firebase Hosting에 자동 배포 (배포 전용 서비스 계정, Hosting 권한만)',
       ],
       troubles: [
@@ -109,7 +111,8 @@ Cloud Firestore
         'Google sign-in and security rules: only family accounts can read or write, a family code lets you add only yourself, removed accounts stay out',
         'Add to Home Screen: a guide for each device (iPhone, Galaxy, desktop) and an install button; signing in opens your family board straight away',
         'Moving pictures: when a status changes, a short scene plays — off to school, home from kindergarten, to work, home from work, off to the shops',
-        '39 rules tests and 30 Playwright end-to-end checks on the Firebase emulator',
+        'Family roles: grandparents on both sides, uncles, aunts and kids, plus “Other” to type any title you use',
+        '39 rules tests and 36 Playwright end-to-end checks on the Firebase emulator',
         'Pushing to main deploys to Firebase Hosting through GitHub Actions (a deploy-only service account with Hosting rights alone)',
       ],
       troubles: [
@@ -135,10 +138,11 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.5.0',
+    version: '0.6.0',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
+      { src: 'images/aioffice/dept.jpg', ko: '🏢 부서 현황 · 팀 지시', en: 'Department board · team orders', wide: true },
       { src: 'images/aioffice/board.jpg', ko: '업무 현황판 · 직원이 처리하기', en: 'Task board · hand off to staff', wide: true },
       { src: 'images/aioffice/staff-walk.jpg', ko: '퇴근 후 교정을 산책하는 직원들', en: 'Staff taking an after-work walk on campus', wide: true },
       { src: 'images/aioffice/kakao.jpg', ko: '업무 시간 밖엔 📱 깨톡으로 일 맡기기', en: 'Sending work by 📱 Kkaetalk after hours', wide: true },
@@ -167,8 +171,8 @@ Hono 서버
     ko: {
       name: 'TeraBlack 스쿨 오피스',
       kind: '웹앱 · AI 에이전트',
-      summary: 'AI 직원 21명이 일하는 2D 픽셀 학교 캠퍼스',
-      desc: '2D 픽셀 학교 캠퍼스를 걸어 다니며 AI 직원 21명(15개 부서)에게 말을 걸어 일을 맡기는 가상 오피스입니다. 직원은 Claude API의 도구 호출로 업무 게시판을 정리하고 결과물을 저장하며, 개발 부서 직원은 GitHub 저장소를 읽고 PR(변경 제안)까지 올립니다. Claude Code와 함께 기획부터 Render 배포까지 진행했습니다.',
+      summary: 'AI 직원 15명이 4개 부서에서 일하는 2D 픽셀 학교 캠퍼스',
+      desc: '2D 픽셀 학교 캠퍼스를 걸어 다니며 AI 직원 15명(비서실 · 기획&홍보부 · 웹 개발부 · 앱 개발부, 13개 팀)에게 말을 걸어 일을 맡기는 가상 오피스입니다. 직원은 Claude API의 도구 호출로 업무 게시판을 정리하고 결과물을 저장하며, 웹 · 앱 개발부 직원은 GitHub 저장소를 읽고 PR(변경 제안)까지 올립니다. Claude Code와 함께 기획부터 Render 배포까지 진행했습니다.',
       period: '2026.12',
       platform: 'PC · 모바일 웹 (앱 설치 가능)',
       status: '배포 중 · 코드 비공개',
@@ -184,7 +188,8 @@ Hono 서버
         '웹에서 바로 쓰거나 앱으로 설치(PWA): 기기 · 브라우저별 설치 안내, 카카오톡 등 앱 안 브라우저는 기본 브라우저로 열기',
         '업무 시간 밖에는 📱 깨톡으로 일을 맡기고, 대표 이력을 알려 주는 고정 NPC와 서울 남산타워 · 국립중앙박물관 · 현충원',
         '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
-        '단위 테스트 412개 + Playwright 화면 테스트 87개 (PC · 모바일)',
+        '🏢 부서 현황: 팀마다 설명 · 진행 사항 · 코드 · 다음 진행 사항, 팀에 지시하면 LIVE로 바로 처리 (못 쓰면 DEMO로 바꾸고 이유 안내)',
+        '단위 테스트 424개 + Playwright 화면 테스트 90개 (PC · 모바일)',
       ],
       troubles: [
         {
@@ -216,8 +221,8 @@ Hono 서버
     en: {
       name: 'TeraBlack School Office',
       kind: 'Web app · AI agents',
-      summary: 'A 2D pixel school campus where 21 AI staff do the work',
-      desc: 'A virtual office on a 2D pixel-art school campus: walk around, talk to 21 AI staff across 15 departments and hand them work. Staff use Claude API tool calls to manage the task board and save deliverables, and the development staff read GitHub repositories and open pull requests. Planned and shipped to Render together with Claude Code.',
+      summary: 'A 2D pixel school campus where 15 AI staff in 4 departments do the work',
+      desc: 'A virtual office on a 2D pixel-art school campus: walk around, talk to 15 AI staff in four departments (secretariat, planning & promotion, web development, app development; 13 teams) and hand them work. Staff use Claude API tool calls to manage the task board and save deliverables, and the web and app developers read GitHub repositories and open pull requests. Planned and shipped to Render together with Claude Code.',
       period: '2026.12',
       platform: 'Desktop and mobile web (installable)',
       status: 'Live · source private',
@@ -233,7 +238,8 @@ Hono 서버
         'Use it on the web or install it as an app (PWA), with install steps for each device and browser and an “open in your browser” button inside in-app browsers',
         'After hours, work goes out by 📱 Kkaetalk; fixed NPCs tell the owner’s story, and Seoul gains Namsan Tower, the National Museum and the National Cemetery',
         'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
-        '412 unit tests and 87 Playwright end-to-end tests (desktop and mobile)',
+        'Department board: each team’s description, progress, code and next steps; orders to a team run right away in LIVE, and fall back to DEMO with the reason when LIVE is unavailable',
+        '424 unit tests and 90 Playwright end-to-end tests (desktop and mobile)',
       ],
       troubles: [
         {

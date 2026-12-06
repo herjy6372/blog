@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.6.0', date: '2026-12-06',
+    ko: ['부서 개편: 비서실(하나 · 수아) · 기획&홍보부(민준 · 하준) · 웹 개발부(포트폴리오 · 블로그 · 김천침례교회 · AI 사무실 · 언제와요? · SNS) · 앱 개발부(나의 할 일 · 성경&찬양 · 루티니 · 나의 레시피 · 랜덤 여행)', '🏢 부서 현황 창: 부서 · 팀마다 설명, 진행 사항, 코드(저장소 · 기술 · 구조), 다음 진행 사항', '팀 지시: LIVE면 담당 직원이 게시판 업무로 받아 바로 처리, LIVE를 쓸 수 없으면(대표가 아닌 계정 · 인터넷 끊김 · 토큰 소진 · 오류) DEMO로 바꾸고 이유 안내', '비서실이 부서별 현황을 정리해 보고'],
+    en: ['Reorganized into four departments: secretariat, planning & promotion, web development (portfolio, blog, church site, AI office, family board, social media) and app development (My To-Do, Bible & Praise, Routiny, My Recipe, Random Travel)', 'Department board: each team’s description, progress, code (repo, stack, structure) and next steps', 'Team orders: in LIVE the assigned staff member takes it as a board task and finishes it right away; when LIVE is unavailable (non-owner account, offline, credits used up, errors) the app switches to DEMO and says why', 'The secretariat reports status across departments'],
+  },
+  {
     project: 'mytodo', version: '1.6.8', date: '2026-12-06',
     ko: ['(Google 검토 중) 홈 화면 응원단 (Beta): "나의 할 일" 옆에서 움직이는 2D 응원단, 소리 없음', '설정 → 응원 팀에서 KBO 10개 구단 선택 (로그인 필요): 팀 색과 그 팀 응원 영상의 대표 동작, 고르지 않으면 응원봉 관중', '응원 동작 의견 · 참고 YouTube 링크 보내기, 거주 국가가 한국이 아니면 그 나라 말 한 줄 응원 메시지'],
     en: ['(In Google review) Home-screen cheer squad (Beta): an animated 2D crowd next to “My To-Do”, no sound', 'Settings → Cheer team lets signed-in users pick one of the ten KBO clubs: team colours and a signature move from that team’s cheer videos; otherwise a light-stick crowd', 'Send feedback on the moves with a reference YouTube link; users living outside Korea see a one-line cheer in their own language instead'],
@@ -21,6 +26,11 @@ export const CHANGELOG: Entry[] = [
     project: 'ai-office', version: '0.4.0', date: '2026-12-06',
     ko: ['능동적인 직원: 순간이동 없이 계단 · 문을 지나 걷고, 다른 지역은 정류장 · 역에서 기다렸다 버스 · 기차로 이동', '평일 09~18시만 근무: 층별 아침 회의 → 회의에서 정한 일(동료 자리 협의 · 도서관 조사 · 대표실 보고 등)을 직접 다니며 처리', '점심 12~13시는 각자 알아서, 저녁엔 운동 · 독서 · 산책 · 시내 나들이, 주말엔 부항댐 · 서울 · 부산 · 강릉 여행', '업무 시간 밖에는 가벼운 대화만, 📱 깨톡으로 일을 맡기면 자리로 나와 근무', '대표 이력을 알려 주는 고정 NPC(대표실 · 학교 정문 표지판 · 국방부 근무병), 서울에 남산타워 · 국립중앙박물관 · 국립서울현충원 추가'],
     en: ['Proactive staff: no teleporting — they walk through stairs and doors, and wait at stops and stations to take buses and trains to other regions', 'Work only on weekdays 9 to 6: floor stand-ups, then errands from the meeting (desk huddles, library research, reports to the CEO office) done on foot', 'Lunch from 12 to 1 is up to each person; evenings bring the gym, reading, walks and trips downtown, weekends trips to Buhang Dam, Seoul, Busan and Gangneung', 'Outside work hours chats stay casual; send work by 📱 Kkaetalk and the staff member heads back to their desk', 'Fixed NPCs telling the owner’s story (CEO office, school gate sign, Ministry of Defense guard), and Namsan Tower, the National Museum and the National Cemetery in Seoul'],
+  },
+  {
+    project: 'family-board', version: '1.4.0', date: '2026-12-06',
+    ko: ['가족 고르기에 외할머니 · 외할아버지 · 고모부, ‘✏️ 기타’로 큰이모 · 사촌 형처럼 호칭 직접 쓰기 (어른/아이 선택)', '‘이 기기는 누가 써요?’에 할아버지 · 할머니 · 삼촌 · 외할아버지 · 외할머니 · 기타가 늘 보이고, 고르면 가족에도 더해짐', '링크로 들어온 기기와 설정의 가족 더하기에서도 같은 호칭 · 기타', 'main에 합치자 GitHub Actions로 자동 배포된 첫 버전'],
+    en: ['Grandparents on the mother’s side and an uncle by marriage join the family list, and “✏️ Other” lets you type any title, such as an older aunt or a cousin (adult or child)', '“Who uses this device?” always offers grandparents, an uncle and Other; picking one adds them to the family too', 'The same roles and Other appear on devices joining by link and under Settings → Add family', 'The first release deployed automatically by GitHub Actions on merge to main'],
   },
   {
     project: 'family-board', version: '1.3.0', date: '2026-12-06',
