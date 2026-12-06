@@ -66,7 +66,7 @@
         statusBoxes.forEach(function (box) {
           var p = d.projects[box.getAttribute('data-status-key')];
           if (!p) return;
-          var badges = ['android', 'ios', 'web'].filter(function (k) { return p[k] && d.statuses[p[k]]; }).map(function (k) {
+          var badges = Object.keys(p).filter(function (k) { return d.statuses[p[k]]; }).map(function (k) {
             var st = d.statuses[p[k]];
             var b = document.createElement('span');
             b.className = 'st-badge st-' + p[k];
