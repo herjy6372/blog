@@ -125,11 +125,14 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.3.0',
+    version: '0.4.0',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
       { src: 'images/aioffice/board.jpg', ko: '업무 현황판 · 직원이 처리하기', en: 'Task board · hand off to staff', wide: true },
+      { src: 'images/aioffice/staff-walk.jpg', ko: '퇴근 후 교정을 산책하는 직원들', en: 'Staff taking an after-work walk on campus', wide: true },
+      { src: 'images/aioffice/kakao.jpg', ko: '업무 시간 밖엔 📱 깨톡으로 일 맡기기', en: 'Sending work by 📱 Kkaetalk after hours', wide: true },
+      { src: 'images/aioffice/namsan.jpg', ko: '서울 남산 N서울타워 (밤)', en: 'Namsan Tower, Seoul, at night', wide: true },
       { src: 'images/aioffice/gangneung.jpg', ko: '강릉 일출 전망대 (새벽 5~8시)', en: 'Sunrise deck in Gangneung (5–8 a.m.)', wide: true },
       { src: 'images/aioffice/busan.jpg', ko: '밤의 해운대 해변과 광안대교', en: 'Haeundae beach and Gwangan Bridge at night', wide: true },
       { src: 'images/aioffice/xmas.jpg', ko: '12월 크리스마스 광장', en: 'Christmas plaza in December', wide: true },
@@ -167,8 +170,10 @@ Hono 서버
         '직접 만든 Canvas 엔진으로 지도 21곳(캠퍼스 · 김천 시내 · 부항댐 · 사명대사공원 · 서울 · 부산 · 강릉)과 버스 · 기차 이동 (김천역 · 서울역 · 부산역 · 강릉역)',
         '날짜와 시각에 따라 바뀌는 세계: 12월 크리스마스 광장 · 연말 새해 행사장(불꽃놀이), 강릉 새벽 일출, 2시간마다 헌병 교대식, 돌아다니는 시민 NPC',
         '대회의실 전체 회의: 결정 사항과 담당 업무가 게시판에 바로 등록',
+        '능동적인 직원: 평일 09~18시 아침 회의 → 회의에서 정한 일을 직접 걸어 다니며 처리, 점심 자율, 저녁 · 주말엔 버스 · 기차로 여행 (순간이동 없음)',
+        '업무 시간 밖에는 📱 깨톡으로 일을 맡기고, 대표 이력을 알려 주는 고정 NPC와 서울 남산타워 · 국립중앙박물관 · 현충원',
         '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
-        '단위 테스트 387개 + Playwright 화면 테스트 83개 (PC · 모바일)',
+        '단위 테스트 395개 + Playwright 화면 테스트 84개 (PC · 모바일)',
       ],
       troubles: [
         {
@@ -186,6 +191,10 @@ Hono 서버
         {
           problem: '프로 · 일반 계정으로 들어와도 직원이 “대표님”이라 부르며 부탁을 바로 업무로 만들었습니다.',
           solution: '대표가 아닌 계정은 손님으로 대하고, 손님 대화에는 요청 올리기 도구 하나만 넘깁니다. 계정 등급은 서버가 요청마다 확인하고, 대표가 승인해야 업무가 됩니다.',
+        },
+        {
+          problem: '직원이 시간이 되면 다음 장소로 순간이동했고, 회의 시간에도 각자 방에 가만히 있었습니다. 실제 사람처럼 걸어 다니게 하려면 하루 일정과 이동 경로가 맞물려야 했습니다.',
+          solution: '하루 계획을 날짜마다 결정적으로 만들고, 장소가 바뀌는 구간마다 출입구 · 버스 · 기차를 잇는 최단 경로를 계산해 그 시간만큼 걷게 했습니다. 엔진은 남은 시간에 맞춰 걷는 속도를 조절하고, 테스트로 하루 내내 한 걸음이 2.5칸을 넘지 않는지(순간이동 없음) 확인합니다.',
         },
         {
           problem: '시민 NPC가 자기 구역을 벗어나는지 보는 테스트가 가끔만 실패했습니다. 길찾기가 목적지는 구역 안이어도 구역 밖으로 돌아가는 길을 고를 때가 있었습니다.',
@@ -209,8 +218,10 @@ Hono 서버
         'A hand-built Canvas engine with 21 maps (campus, Gimcheon downtown, Buhang Dam, Samyeongdaesa Park, Seoul, Busan, Gangneung) and bus and train travel (Gimcheon, Seoul, Busan and Gangneung stations)',
         'A world that follows the date and time: a Christmas plaza in December, a New Year venue with fireworks, sunrise over the sea in Gangneung, a guard change every two hours and citizens walking around',
         'All-hands meetings whose decisions and assignments land on the board',
+        'Proactive staff: weekday stand-ups at 9, then errands from the meeting done on foot, lunch on their own terms, and bus and train trips in the evenings and at weekends (no teleporting)',
+        'After hours, work goes out by 📱 Kkaetalk; fixed NPCs tell the owner’s story, and Seoul gains Namsan Tower, the National Museum and the National Cemetery',
         'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
-        '387 unit tests and 83 Playwright end-to-end tests (desktop and mobile)',
+        '395 unit tests and 84 Playwright end-to-end tests (desktop and mobile)',
       ],
       troubles: [
         {
@@ -228,6 +239,10 @@ Hono 서버
         {
           problem: 'Signed in as pro or general, visitors were still called “boss” and their requests became tasks right away.',
           solution: 'Anyone but the owner is treated as a guest, and guest conversations get only the file-a-request tool. The server checks the account tier on every request, and the owner must approve before anything becomes a task.',
+        },
+        {
+          problem: 'Staff teleported to the next place when the clock said so, and sat still in their rooms during meetings. Walking like real people needed the daily plan and the routes to fit together.',
+          solution: 'Each day’s plan is now deterministic, and every change of place gets the fastest route through doors, buses and trains, walked over exactly that time. The engine adjusts walking speed to the time left, and a test checks across the whole day that no single step jumps more than 2.5 tiles.',
         },
         {
           problem: 'A test checking that citizen NPCs stay in their area failed only now and then: pathfinding sometimes chose a detour outside the area even when the goal was inside.',

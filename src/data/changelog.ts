@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.4.0', date: '2026-12-06',
+    ko: ['능동적인 직원: 순간이동 없이 계단 · 문을 지나 걷고, 다른 지역은 정류장 · 역에서 기다렸다 버스 · 기차로 이동', '평일 09~18시만 근무: 층별 아침 회의 → 회의에서 정한 일(동료 자리 협의 · 도서관 조사 · 대표실 보고 등)을 직접 다니며 처리', '점심 12~13시는 각자 알아서, 저녁엔 운동 · 독서 · 산책 · 시내 나들이, 주말엔 부항댐 · 서울 · 부산 · 강릉 여행', '업무 시간 밖에는 가벼운 대화만, 📱 깨톡으로 일을 맡기면 자리로 나와 근무', '대표 이력을 알려 주는 고정 NPC(대표실 · 학교 정문 표지판 · 국방부 근무병), 서울에 남산타워 · 국립중앙박물관 · 국립서울현충원 추가'],
+    en: ['Proactive staff: no teleporting — they walk through stairs and doors, and wait at stops and stations to take buses and trains to other regions', 'Work only on weekdays 9 to 6: floor stand-ups, then errands from the meeting (desk huddles, library research, reports to the CEO office) done on foot', 'Lunch from 12 to 1 is up to each person; evenings bring the gym, reading, walks and trips downtown, weekends trips to Buhang Dam, Seoul, Busan and Gangneung', 'Outside work hours chats stay casual; send work by 📱 Kkaetalk and the staff member heads back to their desk', 'Fixed NPCs telling the owner’s story (CEO office, school gate sign, Ministry of Defense guard), and Namsan Tower, the National Museum and the National Cemetery in Seoul'],
+  },
+  {
     project: 'family-board', version: '1.3.0', date: '2026-12-06',
     ko: ['홈 화면에 추가: 보드 위 안내 줄과 기기별 안내 창(아이폰 · 아이패드 공유 버튼, 갤럭시 크롬 · 삼성 인터넷, PC 크롬 · 엣지, 맥 사파리, 카카오톡 안 브라우저), 안드로이드 · PC는 ‘앱으로 설치’ 버튼', '앱을 열고 로그인하면 내 가족 보드가 하나뿐일 때 바로 열림', '움직이는 그림: 상태 아이콘이 상태에 맞게 움직이고, 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면 (설정에서 끄기 · 미리 보기)', '설정 화면에 버전 표시, 저장소에 CHANGELOG.md'],
     en: ['Add to Home Screen: a banner on the board and a guide for the device in hand (iPhone/iPad share button, Galaxy Chrome and Samsung Internet, desktop Chrome and Edge, Mac Safari, in-app browsers), plus an install button on Android and desktop', 'Opening the app and signing in goes straight to your family board when you have just one', 'Moving pictures: status icons animate, and a status change plays a short scene — off to school, home from kindergarten, to work, home from work, off to the shops (can be turned off or previewed in Settings)', 'Version shown in Settings, CHANGELOG.md in the repository'],
