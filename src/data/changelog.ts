@@ -19,8 +19,8 @@ export const CHANGELOG: Entry[] = [
   },
   {
     project: 'family-board', version: '1.2.1', date: '2026-12-05',
-    ko: ['로그인 실패 이유를 화면에 표시, 로그아웃 뒤 탭 막대가 남던 문제 수정', '예시 보드 기능 삭제, 화면에서 실제 가족 이름 빼기', 'main에 올리면 Firebase Hosting에 자동 배포 (GitHub Actions)'],
-    en: ['Sign-in failures now explain why; fixed the tab bar lingering after sign-out', 'Removed the demo board and real family names from the screens', 'Pushing to main deploys to Firebase Hosting (GitHub Actions)'],
+    ko: ['로그인 실패 이유를 화면에 표시, 로그아웃 뒤 탭 막대가 남던 문제 수정', '예시 보드 기능 삭제, 화면에서 실제 가족 이름 빼기', 'main에 올리면 Firebase Hosting에 자동 배포 (GitHub Actions, 2026-12-06 배포 키 등록 후 동작)'],
+    en: ['Sign-in failures now explain why; fixed the tab bar lingering after sign-out', 'Removed the demo board and real family names from the screens', 'Pushing to main deploys to Firebase Hosting (GitHub Actions, running since the deploy key was added on 2026-12-06)'],
   },
   {
     project: 'family-board', version: '1.2.0', date: '2026-12-05',

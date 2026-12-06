@@ -43,7 +43,7 @@ export const PROJECTS: Project[] = [
       { src: 'images/familyboard/login.jpg', ko: '구글 로그인', en: 'Google sign-in', wide: true },
       { src: 'images/familyboard/accounts.jpg', ko: '함께 쓰는 계정 · 내보내기', en: 'Shared accounts and removal', wide: true },
     ],
-    tags: ['Vanilla JS', 'PWA', 'Firestore', 'Firebase Auth', 'Security Rules', 'Firebase Hosting', 'Playwright'],
+    tags: ['Vanilla JS', 'PWA', 'Firestore', 'Firebase Auth', 'Security Rules', 'Firebase Hosting', 'GitHub Actions', 'Playwright'],
     arch: `거실 태블릿 · 휴대폰 · PC (PWA)
    │  변경은 "경로 → 값" 묶음  { 'members.mom.status': … }
    │  구글 로그인 (Firebase Auth)
@@ -71,6 +71,7 @@ Cloud Firestore
         '홈 화면에 추가: 기기별(아이폰 · 갤럭시 · PC) 안내 창과 앱 설치 버튼, 로그인하면 내 가족 보드 바로 열기',
         '움직이는 그림: 상태가 바뀌면 등교 · 하원 · 출근 · 퇴근 · 장 보러 가기 이동 장면',
         '규칙 테스트 39개 + Playwright 화면 테스트 30개 (Firebase 에뮬레이터)',
+        'main에 올리면 GitHub Actions가 Firebase Hosting에 자동 배포 (배포 전용 서비스 계정, Hosting 권한만)',
       ],
       troubles: [
         {
@@ -84,6 +85,10 @@ Cloud Firestore
         {
           problem: '가족이 많으면 거실 보드 전체 화면에서 아래가 잘렸습니다.',
           solution: 'flex 항목에 min-height: 0을 주고 보드 모드의 크기 규칙을 고쳐 한 화면에 들어오게 했습니다.',
+        },
+        {
+          problem: '자동 배포를 켜자 Firebase 로그인 실패로 배포가 멈췄습니다. 기록에는 Secret 값이 JSON이 아니라는 오류가 남아 있었습니다.',
+          solution: '키 파일 내용 대신 복사 명령 글자가 들어가 있었습니다. 파일을 직접 열어 내용을 다시 넣어 해결했고, 배포 계정은 관리자 계정 대신 Hosting 권한만 가진 전용 계정으로 만들었습니다.',
         },
       ],
     },
@@ -105,6 +110,7 @@ Cloud Firestore
         'Add to Home Screen: a guide for each device (iPhone, Galaxy, desktop) and an install button; signing in opens your family board straight away',
         'Moving pictures: when a status changes, a short scene plays — off to school, home from kindergarten, to work, home from work, off to the shops',
         '39 rules tests and 30 Playwright end-to-end checks on the Firebase emulator',
+        'Pushing to main deploys to Firebase Hosting through GitHub Actions (a deploy-only service account with Hosting rights alone)',
       ],
       troubles: [
         {
@@ -118,6 +124,10 @@ Cloud Firestore
         {
           problem: 'With a large family, the bottom of the full-screen living-room board was cut off.',
           solution: 'Gave the flex items min-height: 0 and fixed the sizing rules in board mode so everything fits on one screen.',
+        },
+        {
+          problem: 'Once automatic deploys were switched on, they stopped at a Firebase sign-in error; the log said the secret was not valid JSON.',
+          solution: 'The secret held the text of the copy command instead of the key file. Pasting the file contents fixed it, and the deploy runs as a dedicated account with Hosting rights only, not the admin account.',
         },
       ],
     },
