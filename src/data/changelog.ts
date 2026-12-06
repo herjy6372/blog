@@ -53,6 +53,16 @@ export const CHANGELOG: Entry[] = [
     en: ['First release on Render: the campus, three floors of the main building and AI staff in each department, a task board and deliverable archive, Claude API streaming with tool calls', 'Welfare facilities (cafeteria, dorms, library, gym mini-games) and team morale, staff daily schedules, a minimap, sound effects and music, all-hands meetings', 'Gimcheon downtown, Buhang Dam and Seoul maps with buses and trains, Google sign-in with account tiers, sync between desktop and phone (Neon Postgres), a mobile direction pad', 'Fixed bus stops you could not board from, and getting stuck because walls from the previous map stayed in place'],
   },
   {
+    project: 'bible-praise', version: '1.6.7', date: '2026-12-06',
+    ko: ['(빌드 완료, 제출 예정) 홈 제목 옆 시즌 인사 배지: 12/1~25 베들레헴 별이 구유를 비추는 성탄 애니메이션(‘Merry Christmas’·‘기쁘다 구주 오셨네’), 12/26~1/15 불꽃놀이와 ‘Happy New Year 2027’', '배지를 누르면 말씀 표시 (누가복음 2:11 · 민수기 6:24), 애니메이션 끄기 설정·화면 읽기 지원'],
+    en: ['(Built, to be submitted) A seasonal badge next to the home title: Dec 1–25 a Christmas animation with the star of Bethlehem over the manger (“Merry Christmas”), Dec 26 – Jan 15 fireworks and “Happy New Year 2027”', 'Tap the badge for a Bible verse (Luke 2:11, Numbers 6:24); respects the reduce-animations setting and screen readers'],
+  },
+  {
+    project: 'bible-praise', version: '1.6.6', date: '2026-12-06',
+    ko: ['(Google 검토 중) 서버 복원도 파일 복원과 같은 기준으로 검증: 정해진 항목만 반영, 읽을 수 없으면 원래 값 유지', '큰 파일을 추가·백업·복원할 때 화면이 멈추지 않도록 파일 복사를 백그라운드로', '내 악보 확장자 검사, 네트워크 오류에도 로그아웃이 확실히 되도록 수정'],
+    en: ['(In Google review) Cloud restores are validated like file restores: only known fields are applied, and unreadable data leaves existing values untouched', 'File copies for adding scores and saving/loading backups run in the background so large files don’t freeze the screen', 'Score file extensions are checked, and sign-out always completes even on network errors'],
+  },
+  {
     project: 'mytodo', version: '1.6.6', date: '2026-12-02',
     ko: ['크리스마스 아이콘: 앱 아이콘·시작 화면·Play 스토어 아이콘에 산타 모자와 눈송이를 더함', '화면 아래 광고를 320×50 표준 배너로 바꿔 화면을 덜 가리도록 함'],
     en: ['Christmas icon: a Santa hat and snowflakes on the app icon, splash screen and Play Store icon', 'Bottom ads switched to the standard 320×50 banner so they cover less of the screen'],
