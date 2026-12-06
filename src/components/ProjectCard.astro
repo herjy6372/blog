@@ -16,7 +16,7 @@ const text = [x.name, x.summary, x.kind, ...p.tags].join(' ');
   <div class="card-body">
     <div class="card-meta">
       <span>{x.kind}{p.version && ` · v${p.version}`}</span>
-      {!compact && <span class="chip chip-outline">{x.status}</span>}
+      {!compact && <span class="st-row" data-status-key={p.slug}><span class="chip chip-outline">{x.status}</span></span>}
     </div>
     <H class="card-title"><a class="stretched" href={href(lang, `projects/${p.slug}/`)}>{x.name}</a></H>
     <p class="card-text">{compact ? x.summary : x.desc.split('. ')[0].replace(/\.?$/, '.')}</p>

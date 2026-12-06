@@ -55,6 +55,41 @@
     }
   });
 
+  // 출시 상태 배지: 포트폴리오의 status.json 하나를 읽어 그림 (못 읽으면 기존 글자 유지)
+  var statusBoxes = document.querySelectorAll('[data-status-key]');
+  if (statusBoxes.length && window.fetch) {
+    fetch('/portfolio/status.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.projects) return;
+        var lang = isKo ? 'ko' : 'en';
+        statusBoxes.forEach(function (box) {
+          var p = d.projects[box.getAttribute('data-status-key')];
+          if (!p) return;
+          var badges = ['android', 'ios', 'web'].filter(function (k) { return p[k] && d.statuses[p[k]]; }).map(function (k) {
+            var st = d.statuses[p[k]];
+            var b = document.createElement('span');
+            b.className = 'st-badge st-' + p[k];
+            b.title = st['desc_' + lang] || '';
+            var plat = document.createElement('span');
+            plat.className = 'st-plat';
+            plat.textContent = (d.platforms[k] && d.platforms[k][lang]) || k;
+            var dot = document.createElement('span');
+            dot.className = 'st-dot';
+            dot.setAttribute('aria-hidden', 'true');
+            b.appendChild(plat);
+            b.appendChild(dot);
+            b.appendChild(document.createTextNode(st[lang] || p[k]));
+            return b;
+          });
+          if (!badges.length) return;
+          box.textContent = '';
+          badges.forEach(function (b) { box.appendChild(b); });
+        });
+      })
+      .catch(function () {});
+  }
+
   // 코드 블록 복사 버튼
   document.querySelectorAll('.prose pre').forEach(function (pre) {
     var wrap = document.createElement('div');

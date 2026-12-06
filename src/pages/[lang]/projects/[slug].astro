@@ -31,7 +31,7 @@ const related = (await getPosts(lang)).filter((post) => post.data.project === p.
         <dt>{ui.projects.period}</dt><dd>{x.period}</dd>
         <dt>{ui.projects.platform}</dt><dd>{x.platform}</dd>
         {p.version && <><dt>{ui.projects.version}</dt><dd>{p.version}</dd></>}
-        <dt>{ui.projects.status}</dt><dd>{x.status}</dd>
+        <dt>{ui.projects.status}</dt><dd class="st-row" data-status-key={p.slug}>{x.status}</dd>
       </dl>
       <div class="btn-row">
         {p.live && <a class="btn btn-primary" href={p.live.url} rel="noopener noreferrer">{p.live[lang]}</a>}

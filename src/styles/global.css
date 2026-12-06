@@ -328,3 +328,15 @@ html { scroll-behavior: smooth; }
   .brand-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .brand img { height: 34px; }
 }
+
+/* ---------- 출시 상태 배지 (status.json) ---------- */
+:root { --st-green: #15803d; --st-green-bg: #ecfdf3; --st-blue: #1d4ed8; --st-blue-bg: #eff4ff; --st-red: #b91c1c; --st-red-bg: #fef2f2; }
+:root[data-theme='dark'] { --st-green: #4ade80; --st-green-bg: #0f2a1a; --st-blue: #93b4ff; --st-blue-bg: #17233f; --st-red: #fca5a5; --st-red-bg: #351616; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --st-green: #4ade80; --st-green-bg: #0f2a1a; --st-blue: #93b4ff; --st-blue-bg: #17233f; --st-red: #fca5a5; --st-red-bg: #351616; } }
+.st-row { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.st-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; line-height: 1; padding: 4px 9px 4px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.st-badge .st-plat { color: var(--text); font-weight: 600; }
+.st-badge .st-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.st-released { color: var(--st-green); background: var(--st-green-bg); }
+.st-beta { color: var(--st-blue); background: var(--st-blue-bg); }
+.st-private { color: var(--st-red); background: var(--st-red-bg); }
