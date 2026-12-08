@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.8.1', date: '2026-12-08',
+    ko: ['⚡ 업무 현황판에 올리면 담당 직원이 바로 처리해요: 할 일 · 진행 중에 들어온 업무(대표 · 직원 · 회의 · 손님 요청 · 팀 지시, 카드를 옮긴 것까지)를 처리해 산출물을 저장하고 검토로 넘겨요', '직원 한 명은 한 번에 한 업무, 동시에 최대 2명. 기다리는 카드에는 ⏳ 대기 표시', '현황판 위쪽 "⚡ 올리면 바로 처리"로 켜고 끄기. 검토 · 완료는 대표님이 확인하는 칸이라 자동 처리하지 않아요'],
+    en: ['⚡ Post a task on the board and the assigned staff member handles it right away: anything that lands in To do or In progress (from the owner, staff, meetings, guest requests or team orders, or a card you move there) is worked on, saved as a deliverable and moved to Review', 'One task per staff member at a time, at most two at once; waiting cards show ⏳ Waiting', 'Turn it on or off with “⚡ Handle on post” at the top of the board. Review and Done are for the owner to check, so they are not processed automatically'],
+  },
+  {
     project: 'ai-office', version: '0.8.0', date: '2026-12-08',
     ko: ['🌐 직원이 웹페이지를 직접 열어 확인해요: 대표님 블로그 · 포트폴리오 · 이 서비스 · GitHub 공개 페이지 (Claude API 웹페이지 도구)', '"포트폴리오 업데이트 기록 확인해 줘"처럼 맡기면 대화창에 여는 주소를 보여 주고, 어느 페이지에서 본 내용인지 함께 답해요', '대표 계정 업무 대화에서만, 허용한 주소만, 한 번에 최대 5페이지. 페이지 속 지시는 따르지 않아요'],
     en: ['🌐 Staff can now open web pages themselves: the owner’s blog and portfolio, this service, and public GitHub pages (Claude API web fetch tool)', 'Ask something like “check the portfolio update log” and the chat shows which address is being opened, and the answer says which page it came from', 'Only in the owner’s work chats, only allowed addresses, at most 5 pages per answer; instructions found inside a page are not followed'],
