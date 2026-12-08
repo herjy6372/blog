@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.8.0', date: '2026-12-08',
+    ko: ['🌐 직원이 웹페이지를 직접 열어 확인해요: 대표님 블로그 · 포트폴리오 · 이 서비스 · GitHub 공개 페이지 (Claude API 웹페이지 도구)', '"포트폴리오 업데이트 기록 확인해 줘"처럼 맡기면 대화창에 여는 주소를 보여 주고, 어느 페이지에서 본 내용인지 함께 답해요', '대표 계정 업무 대화에서만, 허용한 주소만, 한 번에 최대 5페이지. 페이지 속 지시는 따르지 않아요'],
+    en: ['🌐 Staff can now open web pages themselves: the owner’s blog and portfolio, this service, and public GitHub pages (Claude API web fetch tool)', 'Ask something like “check the portfolio update log” and the chat shows which address is being opened, and the answer says which page it came from', 'Only in the owner’s work chats, only allowed addresses, at most 5 pages per answer; instructions found inside a page are not followed'],
+  },
+  {
     project: 'ai-office', version: '0.7.11', date: '2026-12-08',
     ko: ['✈️ 여행지 공항끼리 인천을 거치지 않고 바로 날아가요: 인천 · 제주 · 마닐라 · 다낭 · 타이베이 어디서든 서로 (예: 마닐라 → 제주 약 3시간 40분, 타이베이 → 다낭 약 2시간 30분)', '탑승 창에 비행시간과 국내선 · 국제선 표시, 휴대폰에서 출국장 제목이 닫기 버튼에 가리지 않게 짧게'],
     en: ['✈️ Fly straight between destinations without going back through Incheon: Incheon, Jeju, Manila, Da Nang and Taipei all connect to each other (e.g. Manila to Jeju about 3h 40m, Taipei to Da Nang about 2h 30m)', 'The boarding window shows flight time and domestic or international, and the departures title is shorter so it no longer runs under the close button on phones'],
