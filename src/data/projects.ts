@@ -378,7 +378,7 @@ Hono 서버
   {
     slug: 'bible-praise',
     type: 'app',
-    version: '1.6.5',
+    version: '1.6.7',
     code: 'https://github.com/herjy6372/churchpraise-app',
     cover: { src: 'images/praise/compare-tablet.jpg', wide: true },
     shots: [
@@ -678,7 +678,7 @@ images/<연도>/<행사>/NN.jpg           사진 약 1,225장`,
   {
     slug: 'my-recipe',
     type: 'app',
-    version: '1.0.1',
+    version: '1.0.2',
     code: 'https://github.com/herjy6372/myrecipe',
     cover: { src: 'images/recipe/home.jpg' },
     shots: [{ src: 'images/recipe/home.jpg', ko: '레시피 검색', en: 'Recipe search' }],

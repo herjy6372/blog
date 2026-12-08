@@ -233,6 +233,11 @@ export const CHANGELOG: Entry[] = [
     en: ['Memos and alarms (wake-up, bedtime, general)', 'Nine Android and iOS home-screen widgets'],
   },
   {
+    project: 'my-recipe', version: '1.0.2', date: '2026-11-22',
+    ko: ['Play 앱 서명 키의 SHA-1을 Firebase에 등록해, Google Play에서 받은 앱에서도 Google 로그인이 되도록 설정 파일 교체'],
+    en: ['Registered the Play app-signing key’s SHA-1 with Firebase and updated the config so Google sign-in works in the app installed from Google Play'],
+  },
+  {
     project: 'bible-praise', version: '1.4.0', date: '2026-11-15',
     ko: ['색상 권 선택(구약 파랑·신약 빨강)과 절 선택', '여러 절 선택·복사·형광펜 4색', '2027 성경읽기표'],
     en: ['Colour-coded book picker and verse picker', 'Multi-verse select, copy and four highlight colours', '2027 reading plan'],
