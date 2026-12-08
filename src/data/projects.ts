@@ -140,10 +140,11 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.7.6',
+    version: '0.7.7',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
+      { src: 'images/aioffice/jeju-terminal.jpg', ko: '제주국제공항 터미널 안 (체크인 · 무인 기계 · 도착)', en: 'Inside Jeju International Airport (check-in, kiosks, arrivals)', wide: true },
       { src: 'images/aioffice/checkin.jpg', ko: '인천공항 체크인 카운터 직원 · 무인 체크인 기계', en: 'Check-in agents and self check-in kiosks at Incheon Airport', wide: true },
       { src: 'images/aioffice/airport.jpg', ko: '인천공항 제1여객터미널 정문 (국내선 · 국제선)', en: 'Main entrance of Incheon Airport Terminal 1 (domestic and international)', wide: true },
       { src: 'images/aioffice/hallasan.jpg', ko: '제주 한라산 정상 · 백록담 (12월 눈꽃)', en: 'Hallasan summit and Baengnokdam crater, Jeju (December snow)', wide: true },
@@ -164,7 +165,7 @@ Cloud Firestore
       { src: 'images/aioffice/mobile.jpg', ko: '휴대폰 화면', en: 'On a phone', wide: true },
     ],
     tags: ['TypeScript', 'React 19', 'Canvas', 'Zustand', 'Hono', 'Claude API', 'GitHub API', 'Neon Postgres', 'Vitest', 'Playwright', 'Render'],
-    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 27곳 · 길찾기 · 충돌 · 시민 NPC)
+    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 30곳 · 길찾기 · 충돌 · 시민 NPC)
    │  로그인 쿠키 · SSE 스트리밍
 Hono 서버
    ├ /api/chat     직원 프롬프트 → Claude 도구 루프

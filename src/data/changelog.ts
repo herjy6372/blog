@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.7', date: '2026-12-08',
+    ko: ['🛬 제주 · 다낭 · 타이베이 공항도 인천처럼 건물 정문으로 걸어 들어가서 비행기를 타요', '공항마다 실내 터미널: 유리창 너머 비행기와 인천행 탑승구 문 하나, 체크인 카운터 직원 · 무인 체크인 기계(손님이 와서 체크인), 입국장, 현지 가게(감귤 · 오메기떡 / 쌀국수 · 커피 / 펑리수 · 버블티)', '인천에서 돌아오는 비행기는 그 공항 입국장에 내리고, 바기오는 마닐라 공항에서 버스로 오가 버스터미널 그대로'],
+    en: ['🛬 At Jeju, Da Nang and Taipei you now walk in through the airport’s main door to fly, just like Incheon', 'Each airport has an indoor terminal: planes behind big windows and one gate door for Incheon, check-in agents and self check-in kiosks with travellers checking in, arrivals, and local shops (tangerines and omegi rice cakes / pho and coffee / pineapple cakes and bubble tea)', 'Flights from Incheon land in that airport’s arrivals hall; Baguio is still reached by bus from Manila airport, so it keeps its bus terminal'],
+  },
+  {
     project: 'ai-office', version: '0.7.6', date: '2026-12-08',
     ko: ['🧳 인천공항 체크인 카운터에 직원이 서서 일해요: 손님이 걸어와 책상 앞에 서면 말풍선을 주고받으며 체크인(여권 → 짐 저울 → 좌석 → 탑승권), 끝나면 돌아가고 다음 손님', '카운터를 닫힌 셔터처럼 보이던 그림 대신 안내판 · 모니터 · 짐 저울이 있는 열린 책상으로 (국내선 3명 · 국제선 A~D 8명)', '🖐 무인 체크인 기계 11대: 손님 혼자 여권 스캔 → 좌석 선택 → 탑승권, 기계 앞에서 A를 누르면 사용법 안내'],
     en: ['🧳 Check-in counters at Incheon now have staff at work: travellers walk up and check in through speech bubbles (passport, bag on the scale, seat, boarding pass), then leave for the next one', 'Counters that looked like closed shutters are now open desks with signs, monitors and bag scales (3 domestic agents, 8 at international islands A–D)', '🖐 Eleven self check-in kiosks where travellers scan a passport, pick a seat and print a boarding pass on their own; press A at a kiosk for how it works'],
