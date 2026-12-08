@@ -286,6 +286,7 @@ Hono 서버
     slug: 'mytodo',
     type: 'app',
     version: '1.7.0',
+    live: { url: 'https://play.google.com/store/apps/details?id=com.terablack.mytodo', ko: 'Google Play에서 받기', en: 'Get it on Google Play' },
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },
     shots: [
@@ -313,7 +314,7 @@ Hono 서버
       desc: '할 일 관리를 중심으로 캘린더·통계·가계부·기분 기록·알람·메모·타이머·세계시각까지 하나로 관리하는 올인원 라이프 관리 앱입니다. 기능이 늘어날수록 “누가 어떤 기능까지 쓸 수 있는가”를 명확히 하기 위해 5단계 등급별 권한 구조를 처음부터 설계에 넣었고, 10대부터 80대까지 쓰기 쉽도록 큰 글씨 모드와 삭제 되돌리기를 갖췄습니다.',
       period: '2026.04 ~ 진행 중',
       platform: 'Android · iOS',
-      status: 'Google Play 비공개 테스트',
+      status: 'Google Play 정식 출시 (Android)',
       features: [
         '5단계 등급별 권한(RBAC)을 UserRole enum 하나로 관리',
         'R8·Dart 난독화로 신규 설치 크기 19.7MB → 12.1MB (v1.6.2)',
@@ -323,7 +324,7 @@ Hono 서버
         '큰 글씨 모드·삭제 되돌리기·JSON 백업 파일로 전 연령 사용성 개선',
         '나라별 달력 주말 색 (한국·일본: 토 파랑·일 빨강, 필리핀·베트남: 일요일만, 미국: 구분 없음)',
         'CustomPainter로 그린 홈 화면 KBO 응원단 애니메이션 (10개 구단별 동작, Beta)',
-        '광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (v1.7.0, 12월 15일 이후 공개 예정)',
+        '광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (v1.7.0)',
       ],
       troubles: [
         {
@@ -347,7 +348,7 @@ Hono 서버
       desc: 'An all-in-one life manager built around to-dos, with a calendar, stats, ledger, mood log, alarms, memos, timers and world clocks. To keep “who can use what” clear as features grew, a five-tier access model was part of the design from day one, and large-text mode and undo-delete make it easy to use from teens to eighties.',
       period: 'Apr 2026 – present',
       platform: 'Android · iOS',
-      status: 'Google Play closed testing',
+      status: 'Released on Google Play (Android)',
       features: [
         'Five access tiers (RBAC) handled by a single UserRole enum',
         'Fresh install size 19.7 MB → 12.1 MB with R8 and Dart obfuscation (v1.6.2)',
@@ -357,7 +358,7 @@ Hono 서버
         'Large-text mode, undo delete and JSON backup files for users of all ages',
         'Weekend colours on the calendar follow each country (Korea/Japan: blue Sat, red Sun; Philippines/Vietnam: Sunday only; US: none)',
         'A home-screen KBO cheer squad drawn with CustomPainter, with a move for each of the ten clubs (Beta)',
-        'Watch one video ad to the end to hide banners for 24 hours (v1.7.0, planned for release on or after 15 Dec)',
+        'Watch one video ad to the end to hide banners for 24 hours (v1.7.0)',
       ],
       troubles: [
         {
