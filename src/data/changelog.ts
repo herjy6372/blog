@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.6', date: '2026-12-08',
+    ko: ['🧳 인천공항 체크인 카운터에 직원이 서서 일해요: 손님이 걸어와 책상 앞에 서면 말풍선을 주고받으며 체크인(여권 → 짐 저울 → 좌석 → 탑승권), 끝나면 돌아가고 다음 손님', '카운터를 닫힌 셔터처럼 보이던 그림 대신 안내판 · 모니터 · 짐 저울이 있는 열린 책상으로 (국내선 3명 · 국제선 A~D 8명)', '🖐 무인 체크인 기계 11대: 손님 혼자 여권 스캔 → 좌석 선택 → 탑승권, 기계 앞에서 A를 누르면 사용법 안내'],
+    en: ['🧳 Check-in counters at Incheon now have staff at work: travellers walk up and check in through speech bubbles (passport, bag on the scale, seat, boarding pass), then leave for the next one', 'Counters that looked like closed shutters are now open desks with signs, monitors and bag scales (3 domestic agents, 8 at international islands A–D)', '🖐 Eleven self check-in kiosks where travellers scan a passport, pick a seat and print a boarding pass on their own; press A at a kiosk for how it works'],
+  },
+  {
     project: 'ai-office', version: '0.7.5', date: '2026-12-08',
     ko: ['🐞 인천공항 터미널 입국장 벽 바로 아래에 서면 캐릭터가 벽 그림 뒤로 숨던 문제 수정 (탑승구 벽 · 전광판 · 화분도 함께)', '걷는 길 위에서 캐릭터를 덮던 글자(입국장 · 국내선 체크인 · 출입구 · 전망대)를 벽 안내판과 난간 위로 옮김'],
     en: ['🐞 Fixed the character hiding behind the arrivals wall in the Incheon terminal when standing right below it (same for the gate wall, departures board and plants)', 'Name labels that covered the character on walkways (arrivals, domestic check-in, exit, observation deck) moved onto wall signs and railings'],
