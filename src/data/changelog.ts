@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.11', date: '2026-12-08',
+    ko: ['✈️ 여행지 공항끼리 인천을 거치지 않고 바로 날아가요: 인천 · 제주 · 마닐라 · 다낭 · 타이베이 어디서든 서로 (예: 마닐라 → 제주 약 3시간 40분, 타이베이 → 다낭 약 2시간 30분)', '탑승 창에 비행시간과 국내선 · 국제선 표시, 휴대폰에서 출국장 제목이 닫기 버튼에 가리지 않게 짧게'],
+    en: ['✈️ Fly straight between destinations without going back through Incheon: Incheon, Jeju, Manila, Da Nang and Taipei all connect to each other (e.g. Manila to Jeju about 3h 40m, Taipei to Da Nang about 2h 30m)', 'The boarding window shows flight time and domestic or international, and the departures title is shorter so it no longer runs under the close button on phones'],
+  },
+  {
     project: 'ai-office', version: '0.7.10', date: '2026-12-08',
     ko: ['🐞 공항 가게 간판 글자가 검은 간판 띠 아래로 내려와 있던 문제 수정 (인천공항 한식 · 라면 · 면세점 · 기념품, 제주 · 마닐라 · 다낭 · 타이베이 공항 가게, 바기오 하숙집)'],
     en: ['🐞 Fixed shop names sitting below the black sign band at airports (Incheon food court and duty-free, the Jeju, Manila, Da Nang and Taipei airport shops, and the Baguio boarding house)'],
