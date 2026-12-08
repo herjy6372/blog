@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.4', date: '2026-12-08',
+    ko: ['✈️ 인천공항 터미널 안 국내선 · 국제선 탑승구를 문 하나씩으로: 맨 위 큰 유리창 너머로 계류장 비행기가 보이고, 탑승교로 이어진 탑승구 문', '🛬 입국장도 여러 문 대신 가운데 자동문 하나, 비행기에서 내리면 그 문 바로 아래', '📱 휴대폰 세로 화면에서 맵 맨 위 줄이 위쪽 버튼에 가리지 않게 카메라를 조금 더 올려 줌'],
+    en: ['✈️ Domestic and international boarding in the Incheon terminal now have one gate door each, with big windows at the top showing planes on the apron and a jet bridge to the gate', '🛬 Arrivals is a single sliding door too, and you step off the plane right below it', '📱 On phones in portrait, the camera scrolls a little higher at the top of a map so the top row is not hidden under the buttons'],
+  },
+  {
     project: 'ai-office', version: '0.7.3', date: '2026-12-08',
     ko: ['🚪 인천공항 제1여객터미널 출입구 4곳을 가운데 정문 하나로 통일 (국내선 · 국제선 공통, 들어가서 왼쪽 국내선 · 오른쪽 국제선)', '정문을 캐노피 · 유리 자동문 · 화살표 매트로 꾸미고, 그림 속 문 바로 앞에서 들어가지게 맞춤 (공항철도역 → 가운데 횡단보도 → 정문 일직선)', '건물 그림이 문턱에서 끝나 문 앞 캐릭터가 가리지 않게, 건물 벽 위 번호판 · 보도 위 글자 · 철길 위 관제탑처럼 겹치던 곳 정리', '제주 · 다낭 · 타이베이 공항 건물도 탑승 지점 바로 위에 문 하나'],
     en: ['🚪 Incheon Airport Terminal 1’s four entrances merged into one main door for both domestic and international (domestic to the left inside, international to the right)', 'The main door now has a canopy, glass sliding doors and an arrow mat, and you enter right at the door you see (AREX station, centre crosswalk and main door in one straight line)', 'The building drawing ends at the threshold so a character at the door is never hidden, and overlaps were cleaned up: number signs on the wall, text on the sidewalk, the control tower over the tracks', 'The Jeju, Da Nang and Taipei airport buildings also get a single door right above the boarding spot'],

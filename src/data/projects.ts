@@ -140,7 +140,7 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.7.3',
+    version: '0.7.4',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
