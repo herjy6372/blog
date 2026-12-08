@@ -278,7 +278,7 @@ Hono 서버
   {
     slug: 'mytodo',
     type: 'app',
-    version: '1.6.8',
+    version: '1.7.0',
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },
     shots: [
@@ -296,7 +296,7 @@ Hono 서버
     arch: `lib/
 ├── models/      user_profile.dart — UserRole enum (등급별 기능 getter)
 ├── data/        도메인별 Repository (Todo · Ledger · Mood · Profile · …)
-├── services/    sync · notification · holiday · permission
+├── services/    ad · backup · notification · holiday · permission
 ├── screens/     23개 화면
 └── widgets/`,
     ko: {
@@ -316,6 +316,7 @@ Hono 서버
         '큰 글씨 모드·삭제 되돌리기·JSON 백업 파일로 전 연령 사용성 개선',
         '나라별 달력 주말 색 (한국·일본: 토 파랑·일 빨강, 필리핀·베트남: 일요일만, 미국: 구분 없음)',
         'CustomPainter로 그린 홈 화면 KBO 응원단 애니메이션 (10개 구단별 동작, Beta)',
+        '광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (v1.7.0, 12월 15일 이후 공개 예정)',
       ],
       troubles: [
         {
@@ -328,7 +329,7 @@ Hono 서버
         },
         {
           problem: '로컬에서 지운 항목이 클라우드 백업과 병합되며 다시 살아났습니다.',
-          solution: '로컬에 없는 원격 문서도 배치 삭제하도록 동기화 로직을 고치고, 변경 2초 뒤 자동 백업되도록 디바운스를 적용했습니다.',
+          solution: '로컬에 없는 원격 문서도 배치 삭제하도록 동기화 로직을 고치고, 변경 2초 뒤 자동 백업되도록 디바운스를 적용했습니다. (동기화는 1.7.0에서 종료)',
         },
       ],
     },
@@ -349,6 +350,7 @@ Hono 서버
         'Large-text mode, undo delete and JSON backup files for users of all ages',
         'Weekend colours on the calendar follow each country (Korea/Japan: blue Sat, red Sun; Philippines/Vietnam: Sunday only; US: none)',
         'A home-screen KBO cheer squad drawn with CustomPainter, with a move for each of the ten clubs (Beta)',
+        'Watch one video ad to the end to hide banners for 24 hours (v1.7.0, planned for release on or after 15 Dec)',
       ],
       troubles: [
         {
@@ -361,7 +363,7 @@ Hono 서버
         },
         {
           problem: 'Items deleted locally came back after merging with the cloud backup.',
-          solution: 'Sync now batch-deletes remote documents that no longer exist locally, and backs up automatically two seconds after a change.',
+          solution: 'Sync now batch-deletes remote documents that no longer exist locally, and backs up automatically two seconds after a change. (Sync was retired in 1.7.0.)',
         },
       ],
     },

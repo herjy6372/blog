@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'mytodo', version: '1.7.0', date: '2026-12-08',
+    ko: ['(출시 준비 완료, 12월 15일 이후 공개 예정) 설치 감사 배너와 사용 방법 · 오류 제보 안내', '설정에서 짧은 광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (Android)', '클라우드 동기화(베타 · 관리자용)와 응원 의견 보내기 종료, 기기를 바꿀 때는 기록 백업 파일 사용', '열리지 않던 개인정보처리방침 링크와 작은 화면의 로그인 화면 수정'],
+    en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
+  },
+  {
     project: 'ai-office', version: '0.7.1', date: '2026-12-08',
     ko: ['🚄 서울역 공항철도(AREX) 타는 곳을 역 오른쪽 광장에 크게: 지하 계단 · 파란 안내판 · 불빛, 역 앞 방향 표지판', '🚪 인천공항 제1여객터미널을 실내 맵으로: 공항철도역에서 횡단보도를 건너 출입구 4곳(1번 국내선 · 2~4번 국제선, 문 위 번호판)으로 들어가기', '터미널 안 왼쪽 국내선(제주) 체크인 · 탑승구, 오른쪽 국제선 A~D 체크인 · 출국장(필리핀 · 베트남 · 대만), 출발 전광판, 입국장 · 푸드코트 · 면세점', '돌아오는 비행기는 터미널 입국장에 내리고, 지도 버튼으로 비행기 타기는 터미널 안에서만'],
     en: ['🚄 A much more visible airport-rail (AREX) entrance on the plaza right of Seoul Station: stairs down, a big blue sign and lights, plus a direction sign in front of the station', '🚪 Incheon Airport Terminal 1 is now an indoor map: cross from the AREX station and enter through four doors (door 1 domestic, doors 2–4 international, numbered signs above)', 'Inside: domestic (Jeju) check-in and gate on the left, international check-in islands A–D and departures on the right (Philippines, Vietnam, Taiwan), a departures board, and arrivals, food court and duty-free', 'Return flights land in the arrivals hall, and the map’s flight buttons only work inside the terminal'],

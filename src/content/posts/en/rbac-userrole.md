@@ -8,6 +8,8 @@ order: 1
 draft: false
 ---
 
+> **Added 2026-12-08:** cloud sync and `canSync`, used as examples here, were retired in [1.7.0](/blog/en/posts/mytodo-updates-1-7-0/). The app still keeps its tier checks in the enum.
+
 ## The problem
 
 My To-Do started as a to-do list, then grew a ledger, a mood log, cloud sync and announcements. Not every feature could be open to everyone:
