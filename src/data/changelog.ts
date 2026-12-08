@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.5', date: '2026-12-08',
+    ko: ['🐞 인천공항 터미널 입국장 벽 바로 아래에 서면 캐릭터가 벽 그림 뒤로 숨던 문제 수정 (탑승구 벽 · 전광판 · 화분도 함께)', '걷는 길 위에서 캐릭터를 덮던 글자(입국장 · 국내선 체크인 · 출입구 · 전망대)를 벽 안내판과 난간 위로 옮김'],
+    en: ['🐞 Fixed the character hiding behind the arrivals wall in the Incheon terminal when standing right below it (same for the gate wall, departures board and plants)', 'Name labels that covered the character on walkways (arrivals, domestic check-in, exit, observation deck) moved onto wall signs and railings'],
+  },
+  {
     project: 'ai-office', version: '0.7.4', date: '2026-12-08',
     ko: ['✈️ 인천공항 터미널 안 국내선 · 국제선 탑승구를 문 하나씩으로: 맨 위 큰 유리창 너머로 계류장 비행기가 보이고, 탑승교로 이어진 탑승구 문', '🛬 입국장도 여러 문 대신 가운데 자동문 하나, 비행기에서 내리면 그 문 바로 아래', '📱 휴대폰 세로 화면에서 맵 맨 위 줄이 위쪽 버튼에 가리지 않게 카메라를 조금 더 올려 줌'],
     en: ['✈️ Domestic and international boarding in the Incheon terminal now have one gate door each, with big windows at the top showing planes on the apron and a jet bridge to the gate', '🛬 Arrivals is a single sliding door too, and you step off the plane right below it', '📱 On phones in portrait, the camera scrolls a little higher at the top of a map so the top row is not hidden under the buttons'],
