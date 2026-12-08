@@ -3,9 +3,9 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
-    project: 'mytodo', version: '1.7.0', date: '2026-12-08',
-    ko: ['(출시 준비 완료, 12월 15일 이후 공개 예정) 설치 감사 배너와 사용 방법 · 오류 제보 안내', '설정에서 짧은 광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (Android)', '클라우드 동기화(베타 · 관리자용)와 응원 의견 보내기 종료, 기기를 바꿀 때는 기록 백업 파일 사용', '열리지 않던 개인정보처리방침 링크와 작은 화면의 로그인 화면 수정'],
-    en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
+    project: 'mytodo', version: '1.7.0', date: '2026-12-09',
+    ko: ['🎉 Google Play 정식 출시 (한국 · 미국 · 일본 · 필리핀 · 베트남)', '설치 감사 배너와 사용 방법 · 오류 제보 안내', '설정에서 짧은 광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (Android)', '클라우드 동기화(베타 · 관리자용)와 응원 의견 보내기 종료, 기기를 바꿀 때는 기록 백업 파일 사용', '열리지 않던 개인정보처리방침 링크와 작은 화면의 로그인 화면 수정, 쓰지 않는 사진 · 저장소 권한 제거'],
+    en: ['🎉 Public release on Google Play (Korea, US, Japan, Philippines, Vietnam)', 'A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays; removed unused photo and storage permissions'],
   },
   {
     project: 'ai-office', version: '0.8.1', date: '2026-12-08',
@@ -84,8 +84,8 @@ export const CHANGELOG: Entry[] = [
   },
   {
     project: 'mytodo', version: '1.6.8', date: '2026-12-06',
-    ko: ['(Google 검토 중) 홈 화면 응원단 (Beta): "나의 할 일" 옆에서 움직이는 2D 응원단, 소리 없음', '설정 → 응원 팀에서 KBO 10개 구단 선택 (로그인 필요): 팀 색과 그 팀 응원 영상의 대표 동작, 고르지 않으면 응원봉 관중', '응원 동작 의견 · 참고 YouTube 링크 보내기, 거주 국가가 한국이 아니면 그 나라 말 한 줄 응원 메시지'],
-    en: ['(In Google review) Home-screen cheer squad (Beta): an animated 2D crowd next to “My To-Do”, no sound', 'Settings → Cheer team lets signed-in users pick one of the ten KBO clubs: team colours and a signature move from that team’s cheer videos; otherwise a light-stick crowd', 'Send feedback on the moves with a reference YouTube link; users living outside Korea see a one-line cheer in their own language instead'],
+    ko: ['홈 화면 응원단 (Beta): "나의 할 일" 옆에서 움직이는 2D 응원단, 소리 없음', '설정 → 응원 팀에서 KBO 10개 구단 선택 (로그인 필요): 팀 색과 그 팀 응원 영상의 대표 동작, 고르지 않으면 응원봉 관중', '응원 동작 의견 · 참고 YouTube 링크 보내기, 거주 국가가 한국이 아니면 그 나라 말 한 줄 응원 메시지'],
+    en: ['Home-screen cheer squad (Beta): an animated 2D crowd next to “My To-Do”, no sound', 'Settings → Cheer team lets signed-in users pick one of the ten KBO clubs: team colours and a signature move from that team’s cheer videos; otherwise a light-stick crowd', 'Send feedback on the moves with a reference YouTube link; users living outside Korea see a one-line cheer in their own language instead'],
   },
   {
     project: 'mytodo', version: '1.6.7', date: '2026-12-06',

@@ -10,7 +10,7 @@ draft: false
 
 ## Introduction
 
-Following [1.6.7 – 1.6.8](/blog/en/posts/mytodo-updates-1-6-8/), this version prepares the app for its public release. It adds guidance for new users and retires features that only a few people could use.
+Following [1.6.7 – 1.6.8](/blog/en/posts/mytodo-updates-1-6-8/), this is the **first public release on Google Play**. It adds guidance for new users and retires features that only a few people could use.
 
 | Type | Changes |
 |---|---|
@@ -18,7 +18,7 @@ Following [1.6.7 – 1.6.8](/blog/en/posts/mytodo-updates-1-6-8/), this version 
 | Retired | Cloud sync, cheer feedback |
 | Fixed | Privacy-policy link, sign-in screen on small displays |
 
-1.7.0 (build 49) is **not public yet**. It is waiting for Google's production access approval, with release planned for 15 December 2026 or later.
+It went live on 9 December 2026 in Korea, the US, Japan, the Philippines and Vietnam. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.terablack.mytodo)
 
 ## A thank-you banner and a guide
 
@@ -60,6 +60,12 @@ Removing the screens wasn't enough:
 - A dead privacy-policy link on the sign-in, onboarding and profile screens
 - A sign-in screen that was cut off on small displays (it now scrolls)
 
+## A photo permission that blocked the release
+
+When build 49 was submitted to production, Google's pre-review checks flagged the `READ_MEDIA_IMAGES` permission. The same file had passed in closed testing, so I hadn't noticed.
+
+Profile photos are chosen with the **system photo picker** that `image_picker` opens, so the permission was never needed. I removed the photo and storage permissions and the gallery item from the first-launch guide, and build 50 passed.
+
 ## What was checked, and what wasn't
 
 All 12 tests pass, and I checked the app signed out on an Android emulator, updating from 1.6.4, with Google's test ads. **Real ads and the signed-in screens haven't been checked yet.**
@@ -68,6 +74,7 @@ All 12 tests pass, and I checked the app signed out on an Android emulator, upda
 
 - Offer a reward only **when you can deliver it**.
 - Assume the clock can change, and **range-check stored times**.
+- Before release, check that each manifest permission is **actually used**.
 - When you retire a feature, keep **a way to delete its data**.
 
 The full version history is on the [changelog](/blog/en/changelog/).
