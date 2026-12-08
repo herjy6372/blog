@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.8', date: '2026-12-08',
+    ko: ['🇵🇭 필리핀 마닐라 공항(니노이 아키노 국제공항) 새로: 바기오엔 국제공항이 없어서 인천 비행기는 마닐라까지', '마닐라 공항 바깥(정문 · 횡단보도 · 지프니 · 야자수 · 마닐라 만)과 실내 터미널(체크인 직원 · 무인 기계 · 인천행 탑승구 · 입국장 · 말린 망고 · 할로할로 가게)', '🚌 공항 옆 빅토리 라이너 정류장에서 버스 타고 바기오까지(약 5시간), 바기오 버스터미널에서는 마닐라 공항행 버스'],
+    en: ['🇵🇭 New Manila airport (Ninoy Aquino International): Baguio has no international airport, so flights from Incheon now go to Manila', 'Outside the airport (main door, crosswalks, jeepneys, palms, Manila Bay) and an indoor terminal (check-in agents, kiosks, gate for Incheon, arrivals, dried mango and halo-halo shops)', '🚌 Take the Victory Liner bus from the stop next to the airport to Baguio (about 5 hours); from Baguio’s bus terminal the bus goes back to Manila airport'],
+  },
+  {
     project: 'ai-office', version: '0.7.7', date: '2026-12-08',
     ko: ['🛬 제주 · 다낭 · 타이베이 공항도 인천처럼 건물 정문으로 걸어 들어가서 비행기를 타요', '공항마다 실내 터미널: 유리창 너머 비행기와 인천행 탑승구 문 하나, 체크인 카운터 직원 · 무인 체크인 기계(손님이 와서 체크인), 입국장, 현지 가게(감귤 · 오메기떡 / 쌀국수 · 커피 / 펑리수 · 버블티)', '인천에서 돌아오는 비행기는 그 공항 입국장에 내리고, 바기오는 마닐라 공항에서 버스로 오가 버스터미널 그대로'],
     en: ['🛬 At Jeju, Da Nang and Taipei you now walk in through the airport’s main door to fly, just like Incheon', 'Each airport has an indoor terminal: planes behind big windows and one gate door for Incheon, check-in agents and self check-in kiosks with travellers checking in, arrivals, and local shops (tangerines and omegi rice cakes / pho and coffee / pineapple cakes and bubble tea)', 'Flights from Incheon land in that airport’s arrivals hall; Baguio is still reached by bus from Manila airport, so it keeps its bus terminal'],
