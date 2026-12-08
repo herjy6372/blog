@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'mytodo', version: '1.7.0', date: '2026-12-08',
+    ko: ['(출시 준비 완료, 12월 15일 이후 공개 예정) 설치 감사 배너와 사용 방법 · 오류 제보 안내', '설정에서 짧은 광고 영상을 끝까지 보면 24시간 동안 배너 숨김 (Android)', '클라우드 동기화(베타 · 관리자용)와 응원 의견 보내기 종료, 기기를 바꿀 때는 기록 백업 파일 사용', '열리지 않던 개인정보처리방침 링크와 작은 화면의 로그인 화면 수정'],
+    en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
+  },
+  {
     project: 'ai-office', version: '0.7.2', date: '2026-12-08',
     ko: ['업데이트로 맵 배치가 바뀌어 저장된 자리가 건물 속이 되면, 캐릭터가 건물 그림 뒤에 가려 안 보이던 문제 수정 (모바일에서 인천공항 터미널 앞)', '게임을 시작할 때 저장된 자리에 설 수 없으면 가장 가까운 길로 옮겨 줌'],
     en: ['Fixed the player character hiding behind a building when an update moved things and the saved spot ended up inside it (seen on mobile in front of the Incheon Airport terminal)', 'On start, a saved spot you can no longer stand on is moved to the nearest walkable spot'],
