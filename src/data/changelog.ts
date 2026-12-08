@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.3', date: '2026-12-08',
+    ko: ['🚪 인천공항 제1여객터미널 출입구 4곳을 가운데 정문 하나로 통일 (국내선 · 국제선 공통, 들어가서 왼쪽 국내선 · 오른쪽 국제선)', '정문을 캐노피 · 유리 자동문 · 화살표 매트로 꾸미고, 그림 속 문 바로 앞에서 들어가지게 맞춤 (공항철도역 → 가운데 횡단보도 → 정문 일직선)', '건물 그림이 문턱에서 끝나 문 앞 캐릭터가 가리지 않게, 건물 벽 위 번호판 · 보도 위 글자 · 철길 위 관제탑처럼 겹치던 곳 정리', '제주 · 다낭 · 타이베이 공항 건물도 탑승 지점 바로 위에 문 하나'],
+    en: ['🚪 Incheon Airport Terminal 1’s four entrances merged into one main door for both domestic and international (domestic to the left inside, international to the right)', 'The main door now has a canopy, glass sliding doors and an arrow mat, and you enter right at the door you see (AREX station, centre crosswalk and main door in one straight line)', 'The building drawing ends at the threshold so a character at the door is never hidden, and overlaps were cleaned up: number signs on the wall, text on the sidewalk, the control tower over the tracks', 'The Jeju, Da Nang and Taipei airport buildings also get a single door right above the boarding spot'],
+  },
+  {
     project: 'ai-office', version: '0.7.2', date: '2026-12-08',
     ko: ['업데이트로 맵 배치가 바뀌어 저장된 자리가 건물 속이 되면, 캐릭터가 건물 그림 뒤에 가려 안 보이던 문제 수정 (모바일에서 인천공항 터미널 앞)', '게임을 시작할 때 저장된 자리에 설 수 없으면 가장 가까운 길로 옮겨 줌'],
     en: ['Fixed the player character hiding behind a building when an update moved things and the saved spot ended up inside it (seen on mobile in front of the Incheon Airport terminal)', 'On start, a saved spot you can no longer stand on is moved to the nearest walkable spot'],
