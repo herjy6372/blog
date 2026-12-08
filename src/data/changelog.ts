@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.7.2', date: '2026-12-08',
+    ko: ['업데이트로 맵 배치가 바뀌어 저장된 자리가 건물 속이 되면, 캐릭터가 건물 그림 뒤에 가려 안 보이던 문제 수정 (모바일에서 인천공항 터미널 앞)', '게임을 시작할 때 저장된 자리에 설 수 없으면 가장 가까운 길로 옮겨 줌'],
+    en: ['Fixed the player character hiding behind a building when an update moved things and the saved spot ended up inside it (seen on mobile in front of the Incheon Airport terminal)', 'On start, a saved spot you can no longer stand on is moved to the nearest walkable spot'],
+  },
+  {
     project: 'ai-office', version: '0.7.1', date: '2026-12-08',
     ko: ['🚄 서울역 공항철도(AREX) 타는 곳을 역 오른쪽 광장에 크게: 지하 계단 · 파란 안내판 · 불빛, 역 앞 방향 표지판', '🚪 인천공항 제1여객터미널을 실내 맵으로: 공항철도역에서 횡단보도를 건너 출입구 4곳(1번 국내선 · 2~4번 국제선, 문 위 번호판)으로 들어가기', '터미널 안 왼쪽 국내선(제주) 체크인 · 탑승구, 오른쪽 국제선 A~D 체크인 · 출국장(필리핀 · 베트남 · 대만), 출발 전광판, 입국장 · 푸드코트 · 면세점', '돌아오는 비행기는 터미널 입국장에 내리고, 지도 버튼으로 비행기 타기는 터미널 안에서만'],
     en: ['🚄 A much more visible airport-rail (AREX) entrance on the plaza right of Seoul Station: stairs down, a big blue sign and lights, plus a direction sign in front of the station', '🚪 Incheon Airport Terminal 1 is now an indoor map: cross from the AREX station and enter through four doors (door 1 domestic, doors 2–4 international, numbered signs above)', 'Inside: domestic (Jeju) check-in and gate on the left, international check-in islands A–D and departures on the right (Philippines, Vietnam, Taiwan), a departures board, and arrivals, food court and duty-free', 'Return flights land in the arrivals hall, and the map’s flight buttons only work inside the terminal'],

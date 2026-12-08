@@ -140,7 +140,7 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.7.1',
+    version: '0.7.2',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
@@ -194,7 +194,7 @@ Hono 서버
         '업무 시간 밖에는 📱 깨톡으로 일을 맡기고, 대표 이력을 알려 주는 고정 NPC와 서울 남산타워 · 국립중앙박물관 · 현충원',
         '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
         '🏢 부서 현황: 팀마다 설명 · 진행 사항 · 코드 · 다음 진행 사항, 팀에 지시하면 LIVE로 바로 처리 (못 쓰면 DEMO로 바꾸고 이유 안내)',
-        '단위 테스트 494개 + Playwright 화면 테스트 92개 (PC · 모바일)',
+        '단위 테스트 497개 + Playwright 화면 테스트 92개 (PC · 모바일)',
       ],
       troubles: [
         {
@@ -245,7 +245,7 @@ Hono 서버
         'After hours, work goes out by 📱 Kkaetalk; fixed NPCs tell the owner’s story, and Seoul gains Namsan Tower, the National Museum and the National Cemetery',
         'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
         'Department board: each team’s description, progress, code and next steps; orders to a team run right away in LIVE, and fall back to DEMO with the reason when LIVE is unavailable',
-        '494 unit tests and 92 Playwright end-to-end tests (desktop and mobile)',
+        '497 unit tests and 92 Playwright end-to-end tests (desktop and mobile)',
       ],
       troubles: [
         {
