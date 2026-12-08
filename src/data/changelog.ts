@@ -8,6 +8,11 @@ export const CHANGELOG: Entry[] = [
     en: ['(Ready, planned for release on or after 15 Dec) A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays'],
   },
   {
+    project: 'ai-office', version: '0.7.10', date: '2026-12-08',
+    ko: ['🐞 공항 가게 간판 글자가 검은 간판 띠 아래로 내려와 있던 문제 수정 (인천공항 한식 · 라면 · 면세점 · 기념품, 제주 · 마닐라 · 다낭 · 타이베이 공항 가게, 바기오 하숙집)'],
+    en: ['🐞 Fixed shop names sitting below the black sign band at airports (Incheon food court and duty-free, the Jeju, Manila, Da Nang and Taipei airport shops, and the Baguio boarding house)'],
+  },
+  {
     project: 'ai-office', version: '0.7.9', date: '2026-12-08',
     ko: ['🚏 해외 여행지에 시내버스 정류장: 바기오(지프니 · 시내버스 9곳) · 다낭(7곳) · 타이베이(6곳)', '정류장 표지판 앞에서 A를 누르고 내릴 곳을 고르면 버스를 타고 그 정류장으로 (공항 · 시장 · 해변 · 호이안 · 지우펀 · BSU · 딸기 농장 등, 대략 걸리는 시간 표시)'],
     en: ['🚏 City bus stops abroad: Baguio (jeepney and city bus, 9 stops), Da Nang (7) and Taipei (6)', 'Press A at a stop sign and pick where to get off to ride there (airport, markets, beach, Hoi An, Jiufen, BSU, strawberry farm and more, with a rough travel time)'],
