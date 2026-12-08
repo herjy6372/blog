@@ -140,12 +140,13 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.7.8',
+    version: '0.7.9',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
       { src: 'images/aioffice/jeju-terminal.jpg', ko: '제주국제공항 터미널 안 (체크인 · 무인 기계 · 도착)', en: 'Inside Jeju International Airport (check-in, kiosks, arrivals)', wide: true },
       { src: 'images/aioffice/manila.jpg', ko: '마닐라 공항 앞 빅토리 라이너 정류장 (바기오행 버스)', en: 'Victory Liner stop outside Manila airport (bus to Baguio)', wide: true },
+      { src: 'images/aioffice/citybus.jpg', ko: '다낭 시내버스 정류장 (내릴 정류장 고르기)', en: 'Da Nang city bus stop (pick where to get off)', wide: true },
       { src: 'images/aioffice/checkin.jpg', ko: '인천공항 체크인 카운터 직원 · 무인 체크인 기계', en: 'Check-in agents and self check-in kiosks at Incheon Airport', wide: true },
       { src: 'images/aioffice/airport.jpg', ko: '인천공항 제1여객터미널 정문 (국내선 · 국제선)', en: 'Main entrance of Incheon Airport Terminal 1 (domestic and international)', wide: true },
       { src: 'images/aioffice/hallasan.jpg', ko: '제주 한라산 정상 · 백록담 (12월 눈꽃)', en: 'Hallasan summit and Baengnokdam crater, Jeju (December snow)', wide: true },
