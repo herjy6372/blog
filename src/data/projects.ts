@@ -140,10 +140,12 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.6.0',
+    version: '0.7.0',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
+      { src: 'images/aioffice/hallasan.jpg', ko: '제주 한라산 정상 · 백록담 (12월 눈꽃)', en: 'Hallasan summit and Baengnokdam crater, Jeju (December snow)', wide: true },
+      { src: 'images/aioffice/bsu.jpg', ko: '필리핀 벵궷 주립대학교 (대표 어학연수 2016)', en: 'Benguet State University, the Philippines (owner’s 2016 language course)', wide: true },
       { src: 'images/aioffice/dept.jpg', ko: '🏢 부서 현황 · 팀 지시', en: 'Department board · team orders', wide: true },
       { src: 'images/aioffice/board.jpg', ko: '업무 현황판 · 직원이 처리하기', en: 'Task board · hand off to staff', wide: true },
       { src: 'images/aioffice/staff-walk.jpg', ko: '퇴근 후 교정을 산책하는 직원들', en: 'Staff taking an after-work walk on campus', wide: true },
@@ -160,7 +162,7 @@ Cloud Firestore
       { src: 'images/aioffice/mobile.jpg', ko: '휴대폰 화면', en: 'On a phone', wide: true },
     ],
     tags: ['TypeScript', 'React 19', 'Canvas', 'Zustand', 'Hono', 'Claude API', 'GitHub API', 'Neon Postgres', 'Vitest', 'Playwright', 'Render'],
-    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 21곳 · 길찾기 · 충돌 · 시민 NPC)
+    arch: `브라우저  React 19 UI + Canvas 엔진 (지도 26곳 · 길찾기 · 충돌 · 시민 NPC)
    │  로그인 쿠키 · SSE 스트리밍
 Hono 서버
    ├ /api/chat     직원 프롬프트 → Claude 도구 루프
@@ -183,7 +185,8 @@ Hono 서버
         '“직원이 처리하기” 버튼 하나로 담당 직원이 업무를 끝까지 처리',
         'GitHub 연동: 새 브랜치 커밋 → PR만 생성, 기본 브랜치 쓰기 금지 · 허용 저장소 · 워크플로/비밀 파일 차단',
         '손님 계정: 대표가 아닌 계정의 부탁은 대표 요청함에 올라가고, 승인해야 업무가 됨 (손님 직원 도구는 요청 올리기 하나뿐)',
-        '직접 만든 Canvas 엔진으로 지도 21곳(캠퍼스 · 김천 시내 · 부항댐 · 사명대사공원 · 서울 · 부산 · 강릉)과 버스 · 기차 이동 (김천역 · 서울역 · 부산역 · 강릉역)',
+        '직접 만든 Canvas 엔진으로 지도 26곳(캠퍼스 · 김천 시내 · 부항댐 · 사명대사공원 · 서울 · 부산 · 강릉 · 인천공항 · 제주 · 필리핀 바기오 · 베트남 다낭 · 대만 타이베이)과 버스 · 기차 · 공항철도 · 비행기 이동',
+        '✈️ 서울역 공항철도 직통열차 → 인천국제공항 → 제주(한라산 정상 · 백록담) · 필리핀 바기오(벵궷 주립대 · 대표 2016년 어학연수) · 베트남 다낭 · 대만 타이베이, 지역마다 숙소와 대표 여행지',
         '날짜와 시각에 따라 바뀌는 세계: 12월 크리스마스 광장 · 연말 새해 행사장(불꽃놀이), 강릉 새벽 일출, 2시간마다 헌병 교대식, 돌아다니는 시민 NPC',
         '대회의실 전체 회의: 결정 사항과 담당 업무가 게시판에 바로 등록',
         '능동적인 직원: 평일 09~18시 아침 회의 → 회의에서 정한 일을 직접 걸어 다니며 처리, 점심 자율, 저녁 · 주말엔 버스 · 기차로 여행 (순간이동 없음)',
@@ -191,7 +194,7 @@ Hono 서버
         '업무 시간 밖에는 📱 깨톡으로 일을 맡기고, 대표 이력을 알려 주는 고정 NPC와 서울 남산타워 · 국립중앙박물관 · 현충원',
         '구글 로그인 · 계정 등급(대표 · 프로 · 일반), PC · 휴대폰 기록 동기화, API 키 없이 도는 DEMO 모드',
         '🏢 부서 현황: 팀마다 설명 · 진행 사항 · 코드 · 다음 진행 사항, 팀에 지시하면 LIVE로 바로 처리 (못 쓰면 DEMO로 바꾸고 이유 안내)',
-        '단위 테스트 424개 + Playwright 화면 테스트 90개 (PC · 모바일)',
+        '단위 테스트 482개 + Playwright 화면 테스트 92개 (PC · 모바일)',
       ],
       troubles: [
         {
@@ -233,7 +236,8 @@ Hono 서버
         'One “Let staff handle it” button sends a task to its owner to finish end to end',
         'GitHub integration: commits go to a new branch and a pull request, never the default branch; allow-listed repos, workflows and secret files blocked',
         'Guest accounts: requests from anyone but the owner go to the owner’s inbox and become tasks only after approval (guest-facing staff have a single tool: file a request)',
-        'A hand-built Canvas engine with 21 maps (campus, Gimcheon downtown, Buhang Dam, Samyeongdaesa Park, Seoul, Busan, Gangneung) and bus and train travel (Gimcheon, Seoul, Busan and Gangneung stations)',
+        'A hand-built Canvas engine with 26 maps (campus, Gimcheon downtown, Buhang Dam, Samyeongdaesa Park, Seoul, Busan, Gangneung, Incheon Airport, Jeju, Baguio, Da Nang, Taipei) and bus, train, airport-rail and flight travel',
+        '✈️ Airport express from Seoul Station to Incheon Airport, then flights to Jeju (Hallasan summit), Baguio in the Philippines (Benguet State University, where the owner studied English in 2016), Da Nang and Taipei, each with places to stay and top sights',
         'A world that follows the date and time: a Christmas plaza in December, a New Year venue with fireworks, sunrise over the sea in Gangneung, a guard change every two hours and citizens walking around',
         'All-hands meetings whose decisions and assignments land on the board',
         'Proactive staff: weekday stand-ups at 9, then errands from the meeting done on foot, lunch on their own terms, and bus and train trips in the evenings and at weekends (no teleporting)',
@@ -241,7 +245,7 @@ Hono 서버
         'After hours, work goes out by 📱 Kkaetalk; fixed NPCs tell the owner’s story, and Seoul gains Namsan Tower, the National Museum and the National Cemetery',
         'Google sign-in with owner, pro and general tiers, sync between desktop and phone, and a DEMO mode that runs without an API key',
         'Department board: each team’s description, progress, code and next steps; orders to a team run right away in LIVE, and fall back to DEMO with the reason when LIVE is unavailable',
-        '424 unit tests and 90 Playwright end-to-end tests (desktop and mobile)',
+        '482 unit tests and 92 Playwright end-to-end tests (desktop and mobile)',
       ],
       troubles: [
         {
