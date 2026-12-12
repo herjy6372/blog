@@ -285,7 +285,7 @@ Hono 서버
   {
     slug: 'mytodo',
     type: 'app',
-    version: '1.7.0',
+    version: '1.7.1',
     live: { url: 'https://play.google.com/store/apps/details?id=com.terablack.mytodo', ko: 'Google Play에서 받기', en: 'Get it on Google Play' },
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },
