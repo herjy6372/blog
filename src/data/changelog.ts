@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.8.2', date: '2026-12-12',
+    ko: ['📰 DEMO에서도 직원에게 "최신 버전 알려 줘" · "요즘 근황 어때?"라고 물으면 담당 프로젝트의 최신 버전 · 상태 · 최근 변경을 블로그 업데이트 기록 그대로 알려 줘요 (블로그에 새 버전을 적으면 따라옴)', '🏢 부서 현황의 진행 사항과 비서실 보고 표도 최신 기록으로, 각 팀 앱 버전을 GitHub · 포트폴리오 · 블로그와 맞춤', '대표실 대표 이름을 "TeraBlack 대표"로 바꾸고 이력에서 개인 정보를 뺌', 'LIVE를 잠시 멈춰 두면(서버 설정) 모든 계정이 DEMO로 동작한다는 안내를 알기 쉽게'],
+    en: ['📰 Even in DEMO, ask a staff member “what’s the latest version?” or “how is it going?” and they answer with their project’s latest version, status and recent changes straight from the blog’s update log (new versions on the blog show up automatically)', '🏢 Department progress and the secretary’s report use the same latest records, and every team’s app version now matches GitHub, the portfolio and the blog', 'The owner in the CEO office is now “TeraBlack 대표”, with personal details removed from the profile', 'Clearer notice when LIVE is paused on the server and every account runs in DEMO'],
+  },
+  {
     project: 'mytodo', version: '1.7.2', date: '2026-12-12',
     ko: ['일부 기기에서 한 번 실패한 배너 광고가 다시 나오지 않던 문제 개선 (잠시 뒤 최대 3번 다시 시도)', 'Pro 등급 신청을 설문 참여 방식으로 변경: 응답을 확인한 뒤 7일 이내 지급, 2026년 12월 31일까지 이용', '관리자 화면에서 Pro 신청 일괄 승인 · 거절, 회원 여러 명 선택(이메일 붙여넣기 포함) 후 등급 변경 · 탈퇴 처리'],
     en: ['Fixed banner ads that never came back after one failure on some devices (now retries up to three times)', 'Pro requests now go through a short survey: granted within 7 days after review, usable until December 31, 2026', 'Admin screen: bulk approve or reject Pro requests, and select several members (including by pasting emails) to change roles or deactivate'],
