@@ -19,7 +19,7 @@ These are the two versions shipped in the two days after the public release in [
 | 1.7.2 | Change | Pro requests now go through a survey |
 | 1.7.2 | New | Bulk approve, reject, role change and deactivation for the admin |
 
-1.7.1 shipped on December 11, 2026, and 1.7.2 was sent to Google review on December 12. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.terablack.mytodo)
+1.7.1 shipped on December 11, 2026, and 1.7.2 was approved and shipped on December 12. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.terablack.mytodo)
 
 ## Banner ads back (1.7.1 and 1.7.2)
 
@@ -106,7 +106,7 @@ The single-member buttons wrap this function with a dialog and a message; the bu
 
 - All 12 tests pass and the analyzer reports no new warnings.
 - A release build on the Android emulator showed the banner again (a test ad).
-- **Not yet checked:** whether retrying brings the banner back on a real device, and the Pro request and admin screens, which need a signed-in account. These will be checked once 1.7.2 is live.
+- **Not yet checked:** whether retrying brings the banner back on a real device, and the Pro request and admin screens, which need a signed-in account. These will be checked now that 1.7.2 is live.
 
 ## Takeaways
 
