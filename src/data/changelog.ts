@@ -18,6 +18,11 @@ export const CHANGELOG: Entry[] = [
     en: ['🎉 Public release on Google Play (Korea, US, Japan, Philippines, Vietnam)', 'A thank-you banner that opens a how-to and problem-report guide', 'Watch a short video ad to the end from Settings to hide banners for 24 hours (Android)', 'Cloud sync (beta and admin only) and cheer feedback retired; use a backup file when changing devices', 'Fixed a dead privacy-policy link and the sign-in screen on small displays; removed unused photo and storage permissions'],
   },
   {
+    project: 'bible-praise', version: '1.6.8', date: '2026-12-09',
+    ko: ['🐞 악보를 빠르게 넘길 때 필기가 다음 곡의 필기를 덮어쓰던 문제 수정', '휴대폰에서 필기 도구 버튼이 잘리던 문제, 악보 형광펜이 펜처럼 그려지던 문제 수정', '저장 데이터가 손상돼도 앱이 시작되도록, 서버 백업 · 복원의 오프라인 처리와 안내 보완'],
+    en: ['🐞 Fixed annotations overwriting the next song’s annotations when flipping scores quickly', 'Fixed annotation tool buttons being cut off on phones and the score highlighter drawing like a pen', 'The app now starts even if saved data is damaged; better offline handling and messages for cloud backup and restore'],
+  },
+  {
     project: 'ai-office', version: '0.8.1', date: '2026-12-08',
     ko: ['⚡ 업무 현황판에 올리면 담당 직원이 바로 처리해요: 할 일 · 진행 중에 들어온 업무(대표 · 직원 · 회의 · 손님 요청 · 팀 지시, 카드를 옮긴 것까지)를 처리해 산출물을 저장하고 검토로 넘겨요', '직원 한 명은 한 번에 한 업무, 동시에 최대 2명. 기다리는 카드에는 ⏳ 대기 표시', '현황판 위쪽 "⚡ 올리면 바로 처리"로 켜고 끄기. 검토 · 완료는 대표님이 확인하는 칸이라 자동 처리하지 않아요'],
     en: ['⚡ Post a task on the board and the assigned staff member handles it right away: anything that lands in To do or In progress (from the owner, staff, meetings, guest requests or team orders, or a card you move there) is worked on, saved as a deliverable and moved to Review', 'One task per staff member at a time, at most two at once; waiting cards show ⏳ Waiting', 'Turn it on or off with “⚡ Handle on post” at the top of the board. Review and Done are for the owner to check, so they are not processed automatically'],
@@ -164,13 +169,13 @@ export const CHANGELOG: Entry[] = [
   },
   {
     project: 'bible-praise', version: '1.6.7', date: '2026-12-06',
-    ko: ['(빌드 완료, 제출 예정) 홈 제목 옆 시즌 인사 배지: 12/1~25 베들레헴 별이 구유를 비추는 성탄 애니메이션(‘Merry Christmas’·‘기쁘다 구주 오셨네’), 12/26~1/15 불꽃놀이와 ‘Happy New Year 2027’', '배지를 누르면 말씀 표시 (누가복음 2:11 · 민수기 6:24), 애니메이션 끄기 설정·화면 읽기 지원'],
-    en: ['(Built, to be submitted) A seasonal badge next to the home title: Dec 1–25 a Christmas animation with the star of Bethlehem over the manger (“Merry Christmas”), Dec 26 – Jan 15 fireworks and “Happy New Year 2027”', 'Tap the badge for a Bible verse (Luke 2:11, Numbers 6:24); respects the reduce-animations setting and screen readers'],
+    ko: ['홈 제목 옆 시즌 인사 배지: 12/1~25 베들레헴 별이 구유를 비추는 성탄 애니메이션(‘Merry Christmas’·‘기쁘다 구주 오셨네’), 12/26~1/15 불꽃놀이와 ‘Happy New Year 2027’', '배지를 누르면 말씀 표시 (누가복음 2:11 · 민수기 6:24), 애니메이션 끄기 설정·화면 읽기 지원'],
+    en: ['A seasonal badge next to the home title: Dec 1–25 a Christmas animation with the star of Bethlehem over the manger (“Merry Christmas”), Dec 26 – Jan 15 fireworks and “Happy New Year 2027”', 'Tap the badge for a Bible verse (Luke 2:11, Numbers 6:24); respects the reduce-animations setting and screen readers'],
   },
   {
     project: 'bible-praise', version: '1.6.6', date: '2026-12-06',
-    ko: ['(Google 검토 중) 서버 복원도 파일 복원과 같은 기준으로 검증: 정해진 항목만 반영, 읽을 수 없으면 원래 값 유지', '큰 파일을 추가·백업·복원할 때 화면이 멈추지 않도록 파일 복사를 백그라운드로', '내 악보 확장자 검사, 네트워크 오류에도 로그아웃이 확실히 되도록 수정'],
-    en: ['(In Google review) Cloud restores are validated like file restores: only known fields are applied, and unreadable data leaves existing values untouched', 'File copies for adding scores and saving/loading backups run in the background so large files don’t freeze the screen', 'Score file extensions are checked, and sign-out always completes even on network errors'],
+    ko: ['서버 복원도 파일 복원과 같은 기준으로 검증: 정해진 항목만 반영, 읽을 수 없으면 원래 값 유지', '큰 파일을 추가·백업·복원할 때 화면이 멈추지 않도록 파일 복사를 백그라운드로', '내 악보 확장자 검사, 네트워크 오류에도 로그아웃이 확실히 되도록 수정'],
+    en: ['Cloud restores are validated like file restores: only known fields are applied, and unreadable data leaves existing values untouched', 'File copies for adding scores and saving/loading backups run in the background so large files don’t freeze the screen', 'Score file extensions are checked, and sign-out always completes even on network errors'],
   },
   {
     project: 'mytodo', version: '1.6.6', date: '2026-12-02',

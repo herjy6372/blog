@@ -379,7 +379,7 @@ Hono 서버
   {
     slug: 'bible-praise',
     type: 'app',
-    version: '1.6.7',
+    version: '1.6.8',
     code: 'https://github.com/herjy6372/churchpraise-app',
     cover: { src: 'images/praise/compare-tablet.jpg', wide: true },
     shots: [
