@@ -3,9 +3,9 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
-    project: 'mytodo', version: '1.7.2',
-    ko: ['⏳ Google 검토 중 (2026-12-12 제출)', '일부 기기에서 한 번 실패한 배너 광고가 다시 나오지 않던 문제 개선 (잠시 뒤 최대 3번 다시 시도)', 'Pro 등급 신청을 설문 참여 방식으로 변경: 응답을 확인한 뒤 7일 이내 지급, 2026년 12월 31일까지 이용', '관리자 화면에서 Pro 신청 일괄 승인 · 거절, 회원 여러 명 선택(이메일 붙여넣기 포함) 후 등급 변경 · 탈퇴 처리'],
-    en: ['⏳ In Google review (submitted 2026-12-12)', 'Fixed banner ads that never came back after one failure on some devices (now retries up to three times)', 'Pro requests now go through a short survey: granted within 7 days after review, usable until December 31, 2026', 'Admin screen: bulk approve or reject Pro requests, and select several members (including by pasting emails) to change roles or deactivate'],
+    project: 'mytodo', version: '1.7.2', date: '2026-12-12',
+    ko: ['일부 기기에서 한 번 실패한 배너 광고가 다시 나오지 않던 문제 개선 (잠시 뒤 최대 3번 다시 시도)', 'Pro 등급 신청을 설문 참여 방식으로 변경: 응답을 확인한 뒤 7일 이내 지급, 2026년 12월 31일까지 이용', '관리자 화면에서 Pro 신청 일괄 승인 · 거절, 회원 여러 명 선택(이메일 붙여넣기 포함) 후 등급 변경 · 탈퇴 처리'],
+    en: ['Fixed banner ads that never came back after one failure on some devices (now retries up to three times)', 'Pro requests now go through a short survey: granted within 7 days after review, usable until December 31, 2026', 'Admin screen: bulk approve or reject Pro requests, and select several members (including by pasting emails) to change roles or deactivate'],
   },
   {
     project: 'mytodo', version: '1.7.1', date: '2026-12-11',

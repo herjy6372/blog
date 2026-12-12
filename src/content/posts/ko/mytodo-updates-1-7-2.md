@@ -19,7 +19,7 @@ draft: false
 | 1.7.2 | 변경 | Pro 등급 신청을 설문 참여 방식으로 |
 | 1.7.2 | 추가 | 관리자 화면의 일괄 승인 · 거절 · 등급 변경 · 탈퇴 처리 |
 
-1.7.1은 2026년 12월 11일에 배포했고, 1.7.2는 12월 12일 Google 검토에 제출했습니다. [Google Play에서 받기](https://play.google.com/store/apps/details?id=com.terablack.mytodo)
+1.7.1은 2026년 12월 11일에 배포했고, 1.7.2는 12월 12일 검토 승인 후 배포했습니다. [Google Play에서 받기](https://play.google.com/store/apps/details?id=com.terablack.mytodo)
 
 ## 배너 광고 복구 (1.7.1 · 1.7.2)
 
@@ -106,7 +106,7 @@ Future<void> _applyRole(Map<String, dynamic> user, String newRole,
 
 - 테스트 12개가 통과했고, 분석 도구에서 새 경고는 나오지 않았습니다.
 - 출시용 빌드를 Android 에뮬레이터에 설치해, 배너가 다시 나오는 것(테스트 광고)을 확인했습니다.
-- **아직 확인하지 못한 것:** 실제 기기에서 다시 시도로 배너가 살아나는지, 그리고 로그인해야 보이는 Pro 신청 화면과 관리자 화면은 1.7.2가 공개된 뒤 직접 확인할 예정입니다.
+- **아직 확인하지 못한 것:** 실제 기기에서 다시 시도로 배너가 살아나는지, 그리고 로그인해야 보이는 Pro 신청 화면과 관리자 화면은 1.7.2 공개 후 직접 확인할 예정입니다.
 
 ## 정리
 
