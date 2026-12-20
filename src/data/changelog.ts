@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.8.3', date: '2026-12-20',
+    ko: ['📰 직원 최신 소식 다듬기: 버전마다 바뀐 점을 한 줄씩 보여 주고, 블로그에 변경 기록이 없는 팀(교회 홈페이지 · 루티니)은 출처를 나눠서 정확히 표시', '블로그 · 포트폴리오 팀은 최근에 기록한 업데이트 3개를 알려 주고, 비서실 보고 표는 한눈에 보이게 짧게'],
+    en: ['📰 Polished staff news: each version’s changes are listed line by line, and teams without update logs on the blog (church site, Routiny) now name their sources accurately', 'The blog and portfolio teams report the three most recently recorded updates, and the secretary’s report table is shorter and easier to scan'],
+  },
+  {
     project: 'ai-office', version: '0.8.2', date: '2026-12-12',
     ko: ['📰 DEMO에서도 직원에게 "최신 버전 알려 줘" · "요즘 근황 어때?"라고 물으면 담당 프로젝트의 최신 버전 · 상태 · 최근 변경을 블로그 업데이트 기록 그대로 알려 줘요 (블로그에 새 버전을 적으면 따라옴)', '🏢 부서 현황의 진행 사항과 비서실 보고 표도 최신 기록으로, 각 팀 앱 버전을 GitHub · 포트폴리오 · 블로그와 맞춤', '대표실 대표 이름을 "TeraBlack 대표"로 바꾸고 이력에서 개인 정보를 뺌', 'LIVE를 잠시 멈춰 두면(서버 설정) 모든 계정이 DEMO로 동작한다는 안내를 알기 쉽게'],
     en: ['📰 Even in DEMO, ask a staff member “what’s the latest version?” or “how is it going?” and they answer with their project’s latest version, status and recent changes straight from the blog’s update log (new versions on the blog show up automatically)', '🏢 Department progress and the secretary’s report use the same latest records, and every team’s app version now matches GitHub, the portfolio and the blog', 'The owner in the CEO office is now “TeraBlack 대표”, with personal details removed from the profile', 'Clearer notice when LIVE is paused on the server and every account runs in DEMO'],
