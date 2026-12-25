@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.1', date: '2026-12-25',
+    ko: ['🗣 새 직원 7명에게 모두 물어 확인한 뒤 다듬기: 법무 · 재무 · 고객지원 · 디자인 · QA · 기획 · 홍보마다 역할에 맞는 DEMO 예시 결과물 (법무 점검표는 전문가 확인 안내, 비용표 금액은 빈칸)', '기획 · 홍보 · 경영지원 · 디자인&품질 팀에게 "요즘 근황 어때?" · "최신 버전 알려줘"라고 물으면 팀 진행 상황과 회사 프로젝트 최신 버전 표로 답해요', '이름 뒤 조사를 받침에 맞게 (정우가 · 지안이)'],
+    en: ['🗣 Polished after asking all seven new staff: Legal, Finance, Support, Design, QA, Planning and PR now give role-specific DEMO samples (legal checklists recommend expert review, cost sheets leave amounts blank)', 'Ask the planning, PR, management support or design & quality teams “how is it going?” or “what’s the latest version?” and they answer with their team’s progress plus a table of the latest version of every project', 'Korean name particles now follow the final consonant'],
+  },
+  {
     project: 'ai-office', version: '0.9.0', date: '2026-12-25',
     ko: ['👥 팀 확장: 본교가 4층이 되고 경영지원부(법무팀 · 재무팀 · 고객지원팀)와 디자인&품질부(디자인팀 · QA팀)가 새로 생겼어요', '기획&홍보부를 기획팀 · 홍보팀으로 나누고 팀마다 한 명씩 더해, 두 사람이 한 방을 나란히 써요 (직원 15명 → 22명)', '층별 아침 회의는 15분씩 네 번, 신 기숙사 침대는 11개로 늘었어요', 'DEMO에서도 약관 · 비용 · 리뷰 답글 · 아이콘 · 버그 · 카드뉴스 같은 말로 새 팀에 업무가 나눠져요'],
     en: ['👥 Bigger team: the main building now has a 4th floor with a new Management Support division (Legal, Finance, Customer Support) and a Design & Quality division (Design, QA)', 'Planning & PR split into a Planning team and a PR team, each with one new member sharing the room side by side (15 → 22 staff)', 'Morning floor meetings are now four 15-minute sessions, and the dorm has 11 bunk beds', 'In DEMO, words like terms, costs, review replies, icons, bugs or card news route work to the new teams'],
