@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.3', date: '2026-12-25',
+    ko: ['👥 새 팀 직원 일과 확인 후 다듬기: "보람와 협의 중"처럼 나오던 조사를 받침에 맞게 (보람과 · 지안과 · 은호와)', '카페 · 도서관이 꽉 차 다른 곳으로 옮기면 메모도 맞게 ("라운지에서 샌드위치로 점심", "도서관 자리가 꽉 차서 산책 중")', '직원 22명에 맞춰 도서관 열람석을 12자리로'],
+    en: ['👥 Polished the new staff’s daily routines: Korean particles after names now match the final consonant', 'When the café or library is full and someone goes elsewhere, the note now says where they really are', 'The library now has 12 reading seats for 22 staff'],
+  },
+  {
     project: 'ai-office', version: '0.9.2', date: '2026-12-25',
     ko: ['🗂 새 팀 회의 확인 후 다듬기: 4층(경영지원부 · 디자인&품질부)은 09:45에 대회의실에서 아침 회의를 하고, 전체 회의는 안건에 맞춰 새 팀 직원까지 최대 5명을 추천해요', '예시 안건 「스토어 출시 준비 (약관 · 비용 · 리뷰 답글)」 추가', '"보람이(가)"처럼 나오던 이름 · 안건 뒤 조사를 받침에 맞게 (보람이 · 정우가, 준비는)'],
     en: ['🗂 Polished meetings after checking the new teams: the 4th floor (Management Support, Design & Quality) holds its morning meeting at 09:45 in the main meeting room, and all-hands meetings now recommend up to five attendees, including new team members, based on the agenda', 'Added a sample agenda for store-launch preparation (terms, costs, review replies)', 'Korean particles after names and agendas now match the final consonant'],
