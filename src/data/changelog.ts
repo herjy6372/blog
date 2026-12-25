@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.2', date: '2026-12-25',
+    ko: ['🗂 새 팀 회의 확인 후 다듬기: 4층(경영지원부 · 디자인&품질부)은 09:45에 대회의실에서 아침 회의를 하고, 전체 회의는 안건에 맞춰 새 팀 직원까지 최대 5명을 추천해요', '예시 안건 「스토어 출시 준비 (약관 · 비용 · 리뷰 답글)」 추가', '"보람이(가)"처럼 나오던 이름 · 안건 뒤 조사를 받침에 맞게 (보람이 · 정우가, 준비는)'],
+    en: ['🗂 Polished meetings after checking the new teams: the 4th floor (Management Support, Design & Quality) holds its morning meeting at 09:45 in the main meeting room, and all-hands meetings now recommend up to five attendees, including new team members, based on the agenda', 'Added a sample agenda for store-launch preparation (terms, costs, review replies)', 'Korean particles after names and agendas now match the final consonant'],
+  },
+  {
     project: 'ai-office', version: '0.9.1', date: '2026-12-25',
     ko: ['🗣 새 직원 7명에게 모두 물어 확인한 뒤 다듬기: 법무 · 재무 · 고객지원 · 디자인 · QA · 기획 · 홍보마다 역할에 맞는 DEMO 예시 결과물 (법무 점검표는 전문가 확인 안내, 비용표 금액은 빈칸)', '기획 · 홍보 · 경영지원 · 디자인&품질 팀에게 "요즘 근황 어때?" · "최신 버전 알려줘"라고 물으면 팀 진행 상황과 회사 프로젝트 최신 버전 표로 답해요', '이름 뒤 조사를 받침에 맞게 (정우가 · 지안이)'],
     en: ['🗣 Polished after asking all seven new staff: Legal, Finance, Support, Design, QA, Planning and PR now give role-specific DEMO samples (legal checklists recommend expert review, cost sheets leave amounts blank)', 'Ask the planning, PR, management support or design & quality teams “how is it going?” or “what’s the latest version?” and they answer with their team’s progress plus a table of the latest version of every project', 'Korean name particles now follow the final consonant'],
