@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.0', date: '2026-12-25',
+    ko: ['👥 팀 확장: 본교가 4층이 되고 경영지원부(법무팀 · 재무팀 · 고객지원팀)와 디자인&품질부(디자인팀 · QA팀)가 새로 생겼어요', '기획&홍보부를 기획팀 · 홍보팀으로 나누고 팀마다 한 명씩 더해, 두 사람이 한 방을 나란히 써요 (직원 15명 → 22명)', '층별 아침 회의는 15분씩 네 번, 신 기숙사 침대는 11개로 늘었어요', 'DEMO에서도 약관 · 비용 · 리뷰 답글 · 아이콘 · 버그 · 카드뉴스 같은 말로 새 팀에 업무가 나눠져요'],
+    en: ['👥 Bigger team: the main building now has a 4th floor with a new Management Support division (Legal, Finance, Customer Support) and a Design & Quality division (Design, QA)', 'Planning & PR split into a Planning team and a PR team, each with one new member sharing the room side by side (15 → 22 staff)', 'Morning floor meetings are now four 15-minute sessions, and the dorm has 11 bunk beds', 'In DEMO, words like terms, costs, review replies, icons, bugs or card news route work to the new teams'],
+  },
+  {
     project: 'ai-office', version: '0.8.3', date: '2026-12-20',
     ko: ['📰 직원 최신 소식 다듬기: 버전마다 바뀐 점을 한 줄씩 보여 주고, 블로그에 변경 기록이 없는 팀(교회 홈페이지 · 루티니)은 출처를 나눠서 정확히 표시', '블로그 · 포트폴리오 팀은 최근에 기록한 업데이트 3개를 알려 주고, 비서실 보고 표는 한눈에 보이게 짧게'],
     en: ['📰 Polished staff news: each version’s changes are listed line by line, and teams without update logs on the blog (church site, Routiny) now name their sources accurately', 'The blog and portfolio teams report the three most recently recorded updates, and the secretary’s report table is shorter and easier to scan'],
