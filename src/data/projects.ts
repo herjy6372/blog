@@ -379,7 +379,8 @@ Hono 서버
   {
     slug: 'bible-praise',
     type: 'app',
-    version: '1.6.8',
+    version: '1.7.1',
+    live: { url: 'https://play.google.com/store/apps/details?id=com.terablack.churchpraise', ko: 'Google Play에서 받기', en: 'Get it on Google Play' },
     code: 'https://github.com/herjy6372/churchpraise-app',
     cover: { src: 'images/praise/compare-tablet.jpg', wide: true },
     shots: [
@@ -407,11 +408,11 @@ Hono 서버
       desc: '종이 악보집과 여러 앱을 번갈아 쓰던 불편을 덜기 위해 만든 예배 앱입니다. 새찬송가 645곡 악보 뷰어와 필기, 콘티(세트리스트) 관리로 시작해, 성경 66권 오프라인 열람·역본 비교·형광펜·2027 성경읽기표·교독문까지 담은 통합 예배 앱으로 넓혔습니다.',
       period: '2026.06 ~ 진행 중',
       platform: 'Android · iOS',
-      status: 'Google Play 비공개 테스트',
+      status: 'Google Play 정식 출시 (Android)',
       features: [
         '펜·형광펜·지우개·실행 취소 필기를 외부 패키지 없이 CustomPainter로 구현',
         'MethodChannel로 Android(Kotlin)·iOS(Swift) 파일 선택기를 직접 연동해 내 악보 업로드',
-        '성경 66권 오프라인 탑재, 개역개정·개역한글·KJV 전환과 두 역본 비교 보기',
+        '성경 66권 오프라인 탑재, 개역개정·개역한글·KJV와 퍼블릭 도메인 영어 성경 WEB·ASV 전환, 두 역본 비교 보기',
         'compute()(Isolate)로 큰 성경 JSON을 파싱해 화면 끊김 방지',
         '1,189장을 365일에 나눈 2027 성경읽기표와 진도 체크',
         '즐겨찾기·콘티·태그·형광펜을 Firestore로 백업·복원',
@@ -432,6 +433,10 @@ Hono 서버
           problem: '“요 3:16”을 검색하면 요엘·요나·요한1서까지 함께 나왔습니다.',
           solution: '약어가 정확히 일치하는 책을 먼저 고르도록 검색 규칙을 고치고, 역본별 검색 테스트를 추가했습니다.',
         },
+        {
+          problem: '광고를 붙인 1.7.0을 Play에서 받으면 앱이 켜지자마자 종료됐습니다. 디버그 빌드에서는 정상이었습니다.',
+          solution: '광고 SDK가 쓰는 WorkManager의 Room DB 생성자를 출시 빌드의 R8이 지운 것이 원인이었습니다. proguard-rules.pro에 생성자 keep 규칙을 넣고, 규칙 없이 재현·넣고 정상을 출시 빌드로 확인했습니다.',
+        },
       ],
     },
     en: {
@@ -441,11 +446,11 @@ Hono 서버
       desc: 'A worship app built to replace juggling paper hymnals and several apps. It began as a viewer for 645 hymn scores with handwriting and set-list management, and grew to include the full Bible offline, translation comparison, highlights, a 2027 reading plan and responsive readings.',
       period: 'Jun 2026 – present',
       platform: 'Android · iOS',
-      status: 'Google Play closed testing',
+      status: 'Released on Google Play (Android)',
       features: [
         'Pen, highlighter, eraser and undo built with CustomPainter, no packages',
         'Native file pickers on Android (Kotlin) and iOS (Swift) via MethodChannel for your own scores',
-        'All 66 books offline, three translations and side-by-side comparison',
+        'All 66 books offline, with Korean translations, the KJV and the public-domain WEB and ASV, plus side-by-side comparison',
         'Large Bible JSON parsed with compute() (an Isolate) to avoid dropped frames',
         'A 2027 reading plan spreading 1,189 chapters across 365 days',
         'Favourites, set lists, tags and highlights backed up to Firestore',
@@ -465,6 +470,10 @@ Hono 서버
         {
           problem: 'Searching “요 3:16” also matched Joel, Jonah and 1 John.',
           solution: 'Exact abbreviation matches now win first, with per-translation search tests to lock it in.',
+        },
+        {
+          problem: 'Version 1.7.0, which added ads, closed right after launch when installed from Play, though debug builds were fine.',
+          solution: 'R8 in the release build had removed the constructor of the WorkManager Room database used by the ad SDK. A keep rule for that constructor in proguard-rules.pro fixed it, verified on release builds: crashes without the rule, runs with it.',
         },
       ],
     },
