@@ -24,7 +24,8 @@ const ko = {
     ctaPosts: '최근 글 읽기',
     stats: [
       { v: '9', l: '프로젝트' },
-      { v: '5', l: 'Google Play 비공개 테스트' },
+      { v: '2', l: 'Google Play 정식 출시' },
+      { v: '3', l: '비공개 베타' },
     ],
     postsStat: '글',
     projects: '프로젝트',
@@ -111,7 +112,8 @@ const en: typeof ko = {
     ctaPosts: 'Read recent posts',
     stats: [
       { v: '9', l: 'Projects' },
-      { v: '5', l: 'In Google Play closed testing' },
+      { v: '2', l: 'Released on Google Play' },
+      { v: '3', l: 'In private beta' },
     ],
     postsStat: 'Posts',
     projects: 'Projects',
