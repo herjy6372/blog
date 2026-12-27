@@ -55,7 +55,7 @@ I verified the whole path — submit, appear in the admin list, delete — and a
 
 ## Privacy and visibility
 
-The site holds about 1,225 photos of real members, so **who can see it** mattered more than technical polish.
+The site holds 2,036 photos of real members, so **who can see it** mattered more than technical polish.
 
 - Photos are resized for the web (~1600 px) before upload and organised by year and event.
 - An image-upload board would need Firebase Storage on a paid plan, so it was left out. Fewer features can mean less personal data handled.

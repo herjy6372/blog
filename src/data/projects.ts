@@ -491,7 +491,7 @@ Hono 서버
     arch: `index · intro · history · album        정적 HTML
 login · signup · member · admin       Firebase Auth + Firestore
 auth-nav.js                           로그인 상태에 따라 메뉴만 전환
-images/<연도>/<행사>/NN.jpg           사진 약 1,225장`,
+images/<연도>/<행사>/NN.jpg           사진 2,036장`,
     ko: {
       name: '교회 홈페이지',
       kind: '웹사이트',
@@ -502,7 +502,7 @@ images/<연도>/<행사>/NN.jpg           사진 약 1,225장`,
       status: '운영 중',
       features: [
         '서버 없이 정적 HTML 위에 Firebase 회원제(가입·관리자 승인·등급) 결합',
-        '사진 약 1,225장을 ~1600px로 줄이고 연도·행사별 폴더로 정리',
+        '사진 2,036장을 ~1600px로 줄이고 연도·행사별 폴더로 정리',
         '성경&찬양 앱 비공개 테스트 신청서 (로그인 없이, 같은 계정은 한 번만)',
         '관리자 페이지: 회원 승인, 등급, 공지, 테스트 신청 목록',
         '무료 요금제 안에서 기능 범위 결정 (이미지 첨부 게시판 제외)',
@@ -528,7 +528,7 @@ images/<연도>/<행사>/NN.jpg           사진 약 1,225장`,
       status: 'Live',
       features: [
         'Firebase membership (sign-up, admin approval, tiers) on top of static HTML',
-        'About 1,225 photos resized to ~1600 px and sorted by year and event',
+        '2,036 photos resized to ~1600 px and sorted by year and event',
         'A no-login sign-up form for app testers, one entry per account',
         'Admin page: member approval, tiers, notices and tester requests',
         'Scope chosen to fit the free plan (no image-upload board)',
