@@ -19,6 +19,8 @@ export type Project = {
   type: 'app' | 'web';
   version?: string;
   code?: string;
+  /** true면 코드 링크도 '코드 비공개' 표시도 보이지 않음 */
+  hideCode?: boolean;
   live?: { url: string; ko: string; en: string };
   cover: { src: string; wide?: boolean };
   shots: Shot[];
@@ -481,8 +483,10 @@ Hono 서버
   {
     slug: 'church-website',
     type: 'web',
-    cover: { src: 'images/church/home.jpg', wide: true },
-    shots: [{ src: 'images/church/home.jpg', ko: '메인 화면', en: 'Home page', wide: true }],
+    hideCode: true,
+    // 접속 정보를 싣지 않는 프로젝트라 실제 화면 대신 그림을 씁니다 (docs/SECURITY.md)
+    cover: { src: 'images/church/cover.jpg', wide: true },
+    shots: [],
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Firebase Auth', 'Firestore', 'GitHub Pages'],
     arch: `index · intro · history · album        정적 HTML
 login · signup · member · admin       Firebase Auth + Firestore
@@ -495,7 +499,7 @@ images/<연도>/<행사>/NN.jpg           사진 약 1,225장`,
       desc: '예배 안내·교회 소개·연혁·사진 앨범을 담은 정적 웹사이트에 Firebase 기반 교인 전용 회원 시스템(가입·승인·등급·관리자)을 더했습니다. 별도 서버 없이 GitHub Pages만으로 운영하며, 실제 성도 사진이 많은 만큼 개인정보 보호를 우선해 공개 범위를 계속 다시 검토하고 있습니다.',
       period: '2026.08',
       platform: 'Web (GitHub Pages)',
-      status: '운영 중 · 개인정보 보호로 코드 비공개',
+      status: '운영 중',
       features: [
         '서버 없이 정적 HTML 위에 Firebase 회원제(가입·관리자 승인·등급) 결합',
         '사진 약 1,225장을 ~1600px로 줄이고 연도·행사별 폴더로 정리',
@@ -521,7 +525,7 @@ images/<연도>/<행사>/NN.jpg           사진 약 1,225장`,
       desc: 'A static site with service times, history and a photo album, plus a Firebase members-only system (sign-up, admin approval, tiers, admin page). It runs on GitHub Pages with no server. Because it holds many photos of real members, privacy comes first and its visibility is reviewed regularly.',
       period: 'Aug 2026',
       platform: 'Web (GitHub Pages)',
-      status: 'Live · code private for members’ privacy',
+      status: 'Live',
       features: [
         'Firebase membership (sign-up, admin approval, tiers) on top of static HTML',
         'About 1,225 photos resized to ~1600 px and sorted by year and event',

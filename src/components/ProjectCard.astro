@@ -26,7 +26,7 @@ const text = [x.name, x.summary, x.kind, ...p.tags].join(' ');
         <div class="card-actions">
           {p.code ? (
             <a class="btn" href={p.code} rel="noopener noreferrer">{ui.projects.code}</a>
-          ) : (
+          ) : !p.hideCode && (
             <span class="chip chip-outline">{ui.projects.codePrivate}</span>
           )}
           {p.live && <a class="btn" href={p.live.url} rel="noopener noreferrer">{p.live[lang]}</a>}

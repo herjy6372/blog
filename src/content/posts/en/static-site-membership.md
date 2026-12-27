@@ -33,7 +33,7 @@ The tester form had to work without signing in. A collection anyone can write to
 - **Format checks**: email and phone by regex, name 1–30 characters, consent required.
 - **Status must be `pending`** and the timestamp must be the **server time**, so applicants can't mark themselves approved.
 
-The skeleton looks like this (the real fields and regexes live in the site's repository):
+The skeleton looks like this (simplified for this post):
 
 ```js
 match /testerRequests/{email} {
@@ -59,7 +59,7 @@ The site holds about 1,225 photos of real members, so **who can see it** mattere
 
 - Photos are resized for the web (~1600 px) before upload and organised by year and event.
 - An image-upload board would need Firebase Storage on a paid plan, so it was left out. Fewer features can mean less personal data handled.
-- The site's visibility is reviewed regularly, and its code is not public, even in the portfolio.
+- The site's visibility is reviewed regularly.
 
 ## Takeaways
 

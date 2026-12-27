@@ -37,7 +37,7 @@ const related = (await getPosts(lang)).filter((post) => post.data.project === p.
         {p.live && <a class="btn btn-primary" href={p.live.url} rel="noopener noreferrer">{p.live[lang]}</a>}
         {p.code ? (
           <a class:list={['btn', { 'btn-primary': !p.live }]} href={p.code} rel="noopener noreferrer">{ui.projects.code}</a>
-        ) : (
+        ) : !p.hideCode && (
           <span class="chip chip-outline">{ui.projects.codePrivate}</span>
         )}
       </div>
