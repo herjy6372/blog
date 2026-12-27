@@ -33,6 +33,16 @@ export const CHANGELOG: Entry[] = [
     en: ['📰 Even in DEMO, ask a staff member “what’s the latest version?” or “how is it going?” and they answer with their project’s latest version, status and recent changes straight from the blog’s update log (new versions on the blog show up automatically)', '🏢 Department progress and the secretary’s report use the same latest records, and every team’s app version now matches GitHub, the portfolio and the blog', 'The owner in the CEO office is now “TeraBlack 대표”, with personal details removed from the profile', 'Clearer notice when LIVE is paused on the server and every account runs in DEMO'],
   },
   {
+    project: 'bible-praise', version: '1.7.1', date: '2026-12-14',
+    ko: ['🐞 Google Play에서 받은 앱이 켜자마자 종료되던 문제 수정 (출시 빌드에서 광고 SDK가 쓰는 데이터베이스가 지워지지 않도록 R8 규칙 추가)', '🎉 Google Play 정식 출시 (대한민국, 전체 출시)'],
+    en: ['🐞 Fixed the app from Google Play closing right after launch (added an R8 rule so the release build keeps the database used by the ad SDK)', '🎉 Public release on Google Play (Korea, full rollout)'],
+  },
+  {
+    project: 'bible-praise', version: '1.7.0', date: '2026-12-13',
+    ko: ['📖 영어 성경 WEB · ASV 추가 (퍼블릭 도메인), 영어 역본에서는 "John 3:16" 같은 영어 장절 검색', '앱을 새로 켤 때만 나오는 광고 (설치 첫날은 없음, 4시간에 한 번까지, 악보 · 성경을 보는 중이나 다른 앱에서 돌아올 때는 나오지 않음)', '홈 화면에 정식 출시 안내 배너 (✕를 누르면 다시 보이지 않음)'],
+    en: ['📖 Added the English WEB and ASV Bibles (public domain), with English reference search like “John 3:16”', 'An ad only when the app is freshly opened (none on the first day, at most once every four hours, never while viewing scores or the Bible or when returning from another app)', 'A launch notice banner on the home screen (tap ✕ to hide it for good)'],
+  },
+  {
     project: 'mytodo', version: '1.7.2', date: '2026-12-12',
     ko: ['일부 기기에서 한 번 실패한 배너 광고가 다시 나오지 않던 문제 개선 (잠시 뒤 최대 3번 다시 시도)', 'Pro 등급 신청을 설문 참여 방식으로 변경: 응답을 확인한 뒤 7일 이내 지급, 2026년 12월 31일까지 이용', '관리자 화면에서 Pro 신청 일괄 승인 · 거절, 회원 여러 명 선택(이메일 붙여넣기 포함) 후 등급 변경 · 탈퇴 처리'],
     en: ['Fixed banner ads that never came back after one failure on some devices (now retries up to three times)', 'Pro requests now go through a short survey: granted within 7 days after review, usable until December 31, 2026', 'Admin screen: bulk approve or reject Pro requests, and select several members (including by pasting emails) to change roles or deactivate'],
