@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.6",
-    "astro": "5.18.2",
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "astro": "7.5.3",
     "typescript": "5.9.3"
   }
 }

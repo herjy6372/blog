@@ -3,7 +3,7 @@
 Flutter 앱과 웹사이트를 혼자 기획하고 만들며 배운 것을 기록하는 블로그입니다. 한국어·영어, 라이트·다크 모드를 지원합니다.
 
 - 주소: https://herjy6372.github.io/blog/
-- 만든 도구: [Astro](https://astro.build) 5 (정적 사이트), GitHub Pages, GitHub Actions
+- 만든 도구: [Astro](https://astro.build) 7 (정적 사이트), GitHub Pages, GitHub Actions
 
 ## 로컬에서 실행
 
