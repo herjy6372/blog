@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { getProject, PROJECTS } from './data/projects';
 
 const posts = defineCollection({
   // src/content/posts/ko/slug.md → id 'ko/slug'
@@ -9,7 +10,10 @@ const posts = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     category: z.enum(['flutter', 'native', 'security', 'deploy']),
-    project: z.string(),
+    // data/projects.ts에 없는 slug면 빌드를 멈춥니다
+    project: z.string().refine((slug) => getProject(slug), (slug) => ({
+      message: `'${slug}' 프로젝트가 없습니다. 쓸 수 있는 값: ${PROJECTS.map((p) => p.slug).join(', ')}`,
+    })),
     order: z.number(),
     draft: z.boolean().default(false),
   }),

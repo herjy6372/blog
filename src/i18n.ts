@@ -62,7 +62,7 @@ const ko = {
     sub: '만들면서 배운 것을 문제 → 원인 → 해결 → 배운 점 순서로 씁니다.',
     all: '전체',
     search: '글 검색',
-    searchPlaceholder: '제목이나 내용으로 찾기',
+    searchPlaceholder: '제목이나 요약으로 찾기',
     empty: '조건에 맞는 글이 없습니다.',
     draft: '초안',
     draftNote: '이 글은 저장소와 포트폴리오 내용을 바탕으로 작성한 초안입니다. 검토 후 내용이 바뀔 수 있습니다.',
