@@ -40,10 +40,12 @@ So Pro was redefined as a **time-limited trial**.
 
 - Benefits: try new features first, use the app without ads
 - Recruiting: December 12–31, 2026 (not first come, first served)
-- Lasts until: December 31, 2026, then back to the normal tier
+- Lasts until: ~~December 31, 2026, then back to the normal tier~~ → kept with no end date (changed December 28, 2026)
 - Condition: take a short user survey
 
 Giving away ad-free use forever would cut ad revenue, so a fixed period made more sense.
+
+> **Changed on December 28, 2026:** recruiting has closed, and people who already have Pro keep it with no end date. They do not go back to the normal tier on December 31.
 
 ### Staying within policy
 
