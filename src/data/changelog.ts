@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.6', date: '2026-12-28',
+    ko: ['📨 손님 요청 결과물 다듬기: 승인한 손님 요청을 처리한 결과물에서 [손님] 표시 · 팀 내부 현황 · 회사가 쓰는 서비스 이름을 빼고 일반 항목으로', '손님 인사 "건우예요 · 지안이에요"처럼 이름 받침에 맞게'],
+    en: ['📨 Guest request results no longer include the [Guest] tag, internal team status or the names of services the company uses', 'Guest greetings now use the right Korean ending after each staff name'],
+  },
+  {
     project: 'ai-office', version: '0.9.5', date: '2026-12-28',
     ko: ['👩‍💼 하나에게 "각 팀 최신 버전 알려줘"처럼 물으면 업무로 올리지 않고 프로젝트별 버전 표로 답해요'],
     en: ['👩‍💼 Asking Hana for every team’s latest version now returns a version table instead of filing a task'],
