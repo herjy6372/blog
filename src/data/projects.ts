@@ -142,7 +142,7 @@ Cloud Firestore
   {
     slug: 'ai-office',
     type: 'web',
-    version: '0.9.3',
+    version: '0.9.4',
     live: { url: 'https://terablack-school-office.onrender.com', ko: '체험하기 (구글 로그인)', en: 'Try it (Google sign-in)' },
     cover: { src: 'images/aioffice/cover.jpg', wide: true },
     shots: [
@@ -287,7 +287,7 @@ Hono 서버
   {
     slug: 'mytodo',
     type: 'app',
-    version: '1.7.2',
+    version: '1.7.3',
     live: { url: 'https://play.google.com/store/apps/details?id=com.terablack.mytodo', ko: 'Google Play에서 받기', en: 'Get it on Google Play' },
     code: 'https://github.com/herjy6372/mytodo',
     cover: { src: 'images/mytodo/feature.png', wide: true },

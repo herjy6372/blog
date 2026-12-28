@@ -3,6 +3,16 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.4', date: '2026-12-28',
+    ko: ['🗂 부서 현황 최신화: 나의 할 일 v1.7.3, 성경&찬양 Google Play 정식 출시(v1.7.1 · v1.7.2 검토 제출)', '교회 홈페이지 팀: 교회 이름을 빼고 사진 2,036장 · 최근 작업 반영'],
+    en: ['🗂 Department status refreshed: My To-Do v1.7.3, Bible & Praise on Google Play (v1.7.1, v1.7.2 in review)', 'Church website team: church name removed, 2,036 photos and recent work added'],
+  },
+  {
+    project: 'mytodo', version: '1.7.3', date: '2026-12-25',
+    ko: ['🎆 새해 앱 아이콘 · 시작 화면 ("2027" 배지와 불꽃놀이)', '2026년 12월 26일 ~ 2027년 1월 9일 홈 화면에 "Happy New Year!" 인사 (기간이 지나면 저절로 사라짐)'],
+    en: ['🎆 New Year app icon and splash screen (a "2027" badge with fireworks)', 'A "Happy New Year!" greeting on the home screen from Dec 26, 2026 to Jan 9, 2027 (disappears on its own)'],
+  },
+  {
     project: 'ai-office', version: '0.9.3', date: '2026-12-25',
     ko: ['👥 새 팀 직원 일과 확인 후 다듬기: "보람와 협의 중"처럼 나오던 조사를 받침에 맞게 (보람과 · 지안과 · 은호와)', '카페 · 도서관이 꽉 차 다른 곳으로 옮기면 메모도 맞게 ("라운지에서 샌드위치로 점심", "도서관 자리가 꽉 차서 산책 중")', '직원 22명에 맞춰 도서관 열람석을 12자리로'],
     en: ['👥 Polished the new staff’s daily routines: Korean particles after names now match the final consonant', 'When the café or library is full and someone goes elsewhere, the note now says where they really are', 'The library now has 12 reading seats for 22 staff'],
