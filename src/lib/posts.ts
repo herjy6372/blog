@@ -4,7 +4,7 @@ import type { Lang } from '../i18n';
 export type Post = CollectionEntry<'posts'>;
 
 export const postSlug = (p: Post) => p.id.split('/').slice(1).join('/');
-export const postLang = (p: Post) => p.id.split('/')[0] as Lang;
+const postLang = (p: Post) => p.id.split('/')[0] as Lang;
 
 /** 한 언어의 글을 최신(order 큰 것) 순으로 */
 export async function getPosts(lang: Lang) {

@@ -2,13 +2,11 @@ export const LANGS = ['ko', 'en'] as const;
 export type Lang = (typeof LANGS)[number];
 
 export const CATEGORIES = ['flutter', 'native', 'security', 'deploy'] as const;
-export type Category = (typeof CATEGORIES)[number];
+type Category = (typeof CATEGORIES)[number];
 
 const ko = {
   htmlLang: 'ko',
-  langName: '한국어',
   otherLangLabel: 'EN',
-  otherLangName: 'English',
   siteName: 'TeraBlack의 개발 블로그',
   siteDescription: 'Flutter 앱과 웹사이트를 혼자 기획하고 만들며 배운 것을 기록합니다.',
   author: 'TeraBlack',
@@ -38,7 +36,6 @@ const ko = {
     all: '전체',
     app: 'Flutter 앱',
     web: '웹',
-    detail: '자세히 보기',
     code: 'GitHub 코드',
     codePrivate: '코드 비공개',
     period: '개발 기간',
@@ -94,9 +91,7 @@ const ko = {
 
 const en: typeof ko = {
   htmlLang: 'en',
-  langName: 'English',
   otherLangLabel: '한국어',
-  otherLangName: '한국어',
   siteName: 'TeraBlack Dev Blog',
   siteDescription: 'Notes from planning and building Flutter apps and websites on my own.',
   author: 'TeraBlack',
@@ -126,7 +121,6 @@ const en: typeof ko = {
     all: 'All',
     app: 'Flutter apps',
     web: 'Web',
-    detail: 'View details',
     code: 'Code on GitHub',
     codePrivate: 'Code private',
     period: 'Timeline',
