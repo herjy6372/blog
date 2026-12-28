@@ -3,6 +3,11 @@ type Entry = { project: string; version: string; date?: string; ko: string[]; en
 /** 최신이 위. date는 확인된 것만 적습니다. */
 export const CHANGELOG: Entry[] = [
   {
+    project: 'ai-office', version: '0.9.5', date: '2026-12-28',
+    ko: ['👩‍💼 하나에게 "각 팀 최신 버전 알려줘"처럼 물으면 업무로 올리지 않고 프로젝트별 버전 표로 답해요'],
+    en: ['👩‍💼 Asking Hana for every team’s latest version now returns a version table instead of filing a task'],
+  },
+  {
     project: 'ai-office', version: '0.9.4', date: '2026-12-28',
     ko: ['🗂 부서 현황 최신화: 나의 할 일 v1.7.3, 성경&찬양 Google Play 정식 출시(v1.7.1 · v1.7.2 검토 제출)', '교회 홈페이지 팀: 교회 이름을 빼고 사진 2,036장 · 최근 작업 반영'],
     en: ['🗂 Department status refreshed: My To-Do v1.7.3, Bible & Praise on Google Play (v1.7.1, v1.7.2 in review)', 'Church website team: church name removed, 2,036 photos and recent work added'],
